@@ -1,9 +1,39 @@
 {
-  "updated": "2026-11-28T15:59:46Z",
+  "updated": "2026-11-28T22:27:44Z",
   "source": "Public RSS — international outlets (strict filter)",
-  "feedsOk": 12,
+  "feedsOk": 13,
   "feedsTotal": 15,
   "items": [
+    {
+      "id": "al -36226212355e",
+      "title": "Dozens reported killed in series of Myanmar air attacks",
+      "description": "A wedding party, school, monastery, market and camp for displaced people were bombed.",
+      "url": "https://www.aljazeera.com/news/2026/11/28/dozens-reported-killed-in-series-of-myanmar-air-attacks?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "2026-11-28T17:29:28Z",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/afp_6b0b0154c98b-1795883348.jpg?resize=1920%2C1440",
+      "categories": [
+        "conflict"
+      ],
+      "relevanceScore": 10,
+      "isAnalysis": false,
+      "tags": []
+    },
+    {
+      "id": "ans-ddd7fbf51df1",
+      "title": "'Melania Trump potrebbe ambire al Nobel per la pace dopo la tregua in Ucraina'",
+      "description": "Per gli esperti è una candidata 'più solida' del marito",
+      "url": "https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/11/28/melania-trump-potrebbe-ambire-al-nobel-per-la-pace-dopo-la-tregua-in-ucraina_49586e9d-9bcb-47bf-b1c3-9871dfa2dc99.html",
+      "source": "ANSA",
+      "publishedAt": "2026-11-28T16:36:44Z",
+      "image": "https://www.ansa.it/webimages/img_1280x720/2026/11/23/7bd3a03e9dd5d050ac90f671e2ebab4e.jpg",
+      "categories": [
+        "conflict"
+      ],
+      "relevanceScore": 4,
+      "isAnalysis": false,
+      "tags": []
+    },
     {
       "id": "kyi-3c8bc8154f1c",
       "title": "Russian Forces Kill Last Resident of Kherson Village Tiahynka",
@@ -31,21 +61,6 @@
         "conflict"
       ],
       "relevanceScore": 9,
-      "isAnalysis": false,
-      "tags": []
-    },
-    {
-      "id": "al -2ec7b89be3ed",
-      "title": "Iran points to Europe’s war role after Italians killed in Kuwait strike",
-      "description": "Italy and Kuwait say an Iranian drone was involved, but Tehran says the US and Israel may be looking to escalate war.",
-      "url": "https://www.aljazeera.com/news/2026/11/28/iran-points-to-europes-war-role-after-italians-killed-in-kuwait-strike?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "2026-11-28T13:42:53Z",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/ap_6b0855ffcdbc7-1795708415.jpg?resize=1920%2C1440",
-      "categories": [
-        "conflict"
-      ],
-      "relevanceScore": 7,
       "isAnalysis": false,
       "tags": []
     },
@@ -111,6 +126,23 @@
       "tags": []
     },
     {
+      "id": "rfe-d0800acd45d8",
+      "title": "'I Missed My Mom': More Ukrainian Children From Russian-Occupied Areas Reunited With Families",
+      "description": "Nine more Ukrainian children have been reunited with family members after being evacuated from Russian-occupied areas of Ukraine. They made the long journey from Ukraine's southern Kherson and Zaporizhzhya regions and the Crimean Peninsula through Russia and Belarus before crossing the border back into Ukraine for the …",
+      "url": "https://www.rferl.org/a/ukrainian-children-reunited-with-families/33907182.html",
+      "source": "RFE/RL",
+      "publishedAt": "2026-11-27T18:51:59Z",
+      "image": "https://gdb.rferl.org/d2395d98-49a1-4165-3087-08df407f9921_tv_w800_h450.jpg",
+      "categories": [
+        "conflict",
+        "humanitarian",
+        "analysis"
+      ],
+      "relevanceScore": 9,
+      "isAnalysis": true,
+      "tags": []
+    },
+    {
       "id": "un -2117cc9140c3",
       "title": "16 Days of Activism: UNHCR warns over deep funding cuts to vital protection work",
       "description": "Serious funding cuts are severely weakening protection for refugee and stateless women and girls and others at risk of gender-based violence (GBV), like Mariam, who survived a decade of captivity and rape at the hands of Boko Haram militia.&nbsp;",
@@ -169,22 +201,6 @@
       ],
       "relevanceScore": 10,
       "isAnalysis": false,
-      "tags": []
-    },
-    {
-      "id": "rfe-5972a16e3588",
-      "title": "'We Became A Target': RFE/RL Reporter On Being Hunted By Russian Drones",
-      "description": "RFE/RL war correspondent Maryan Kushnir describes how drone warfare has transformed Ukraine’s front line, the growing danger of Russian attacks on Kyiv, his own experience of surviving an attack, and the families searching for missing loved ones.",
-      "url": "https://www.rferl.org/a/ukrainian-reporter-on-being-hunted-by-russian-drones/33905817.html",
-      "source": "RFE/RL",
-      "publishedAt": "2026-11-25T16:54:27Z",
-      "image": "https://gdb.rferl.org/b65b0c5d-ea5f-40fa-1883-08df407f9918_tv_w800_h450.jpg",
-      "categories": [
-        "conflict",
-        "analysis"
-      ],
-      "relevanceScore": 14,
-      "isAnalysis": true,
       "tags": []
     }
   ]

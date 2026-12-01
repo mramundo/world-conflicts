@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30T14:58:55Z",
+  "updated": "2026-12-01T05:40:31Z",
   "source": "curated seed + live Wikipedia infobox scrape + news cross-reference",
   "wikipediaListRevision": "2026-11-29T21:49:58Z",
   "items": [
@@ -22,9 +22,9 @@
         "Interstate conflict"
       ],
       "wikipediaPage": "Russo-Ukrainian_War",
-      "lastUpdate": "2026-11-29",
-      "wikipediaRevision": "2026-11-29T03:07:52Z",
-      "recentNewsCount": 6
+      "lastUpdate": "2026-11-30",
+      "wikipediaRevision": "2026-11-30T21:40:24Z",
+      "recentNewsCount": 8
     },
     {
       "id": "il-ps",
@@ -47,7 +47,7 @@
       "wikipediaPage": "Gaza_war",
       "lastUpdate": "2026-11-29",
       "wikipediaRevision": "2026-11-29T13:04:04Z",
-      "recentNewsCount": 1
+      "recentNewsCount": 2
     },
     {
       "id": "sd-war",
@@ -89,7 +89,7 @@
       ],
       "wikipediaPage": "Myanmar_civil_war_(2021%E2%80%93present)",
       "lastUpdate": "2026-04-21",
-      "recentNewsCount": 0
+      "recentNewsCount": 2
     },
     {
       "id": "ye-war",
@@ -290,9 +290,9 @@
         "Terrorism"
       ],
       "wikipediaPage": "Republican_insurgency_in_Afghanistan",
-      "lastUpdate": "2026-11-28",
+      "lastUpdate": "2026-11-30",
       "casualtiesSource": "wikipedia",
-      "wikipediaRevision": "2026-11-28T16:38:58Z",
+      "wikipediaRevision": "2026-11-30T18:40:49Z",
       "recentNewsCount": 0
     },
     {
@@ -316,7 +316,7 @@
       ],
       "wikipediaPage": "Iran%E2%80%93Israel_proxy_conflict",
       "lastUpdate": "2026-04-21",
-      "recentNewsCount": 1
+      "recentNewsCount": 2
     },
     {
       "id": "et-am",
@@ -336,8 +336,8 @@
         "Civil war"
       ],
       "wikipediaPage": "War_in_Amhara",
-      "lastUpdate": "2026-11-13",
-      "wikipediaRevision": "2026-11-13T01:54:25Z",
+      "lastUpdate": "2026-11-30",
+      "wikipediaRevision": "2026-11-30T19:13:04Z",
       "recentNewsCount": 0
     },
     {
@@ -381,7 +381,7 @@
       ],
       "wikipediaPage": "Libyan_crisis_(2011%E2%80%93present)",
       "lastUpdate": "2026-04-21",
-      "recentNewsCount": 0
+      "recentNewsCount": 1
     },
     {
       "id": "kashmir",
@@ -405,7 +405,7 @@
       "lastUpdate": "2026-11-25",
       "casualtiesSource": "wikipedia",
       "wikipediaRevision": "2026-11-25T03:56:04Z",
-      "recentNewsCount": 1
+      "recentNewsCount": 0
     },
     {
       "id": "red-sea",
@@ -449,7 +449,7 @@
       ],
       "wikipediaPage": "2023%E2%80%93present_Israeli_invasion_of_the_West_Bank",
       "lastUpdate": "2026-04-21",
-      "recentNewsCount": 1
+      "recentNewsCount": 2
     }
   ]
 }

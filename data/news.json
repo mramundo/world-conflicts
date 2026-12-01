@@ -1,22 +1,83 @@
 {
-  "updated": "2026-11-30T14:58:46Z",
+  "updated": "2026-12-01T05:40:23Z",
   "source": "Public RSS — international outlets (strict filter)",
-  "feedsOk": 12,
+  "feedsOk": 13,
   "feedsTotal": 15,
   "items": [
     {
-      "id": "fra-28b936fbafbb",
-      "title": "Ex-Philippines leader Duterte pleads not guilty at start of ICC trial",
-      "description": "Former Philippines president Rodrigo Duterte pleaded not guilty to all charges of crimes against humanity as his landmark International Criminal Court trial opened Monday over murders allegedly committed during his \"war on drugs\". France 24's Fernande Van Tets has the latest from The Hague.",
-      "url": "https://www.france24.com/en/video/20261130-ex-philippines-leader-duterte-pleads-not-guilty-at-start-of-icc-trial",
-      "source": "France24",
-      "publishedAt": "2026-11-30T14:05:25Z",
-      "image": "https://s.france24.com/media/display/46d7ad58-ecc4-11f1-a017-f3f429403790/w:1024/p:16x9/EN-20261130-131810-132027-CS.jpg",
+      "id": "nik-746932ebf259",
+      "title": "ASEAN's Myanmar opening collides with ICJ genocide ruling",
+      "description": "",
+      "url": "https://asia.nikkei.com/opinion/asean-s-myanmar-opening-collides-with-icj-genocide-ruling",
+      "source": "Nikkei Asia",
+      "publishedAt": "2026-12-01T05:40:20Z",
+      "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fcms-image-bucket-productionv3-ap-northeast-1-a7d2.s3.ap-northeast-1.amazonaws.com%2Fimages%2F2%2F6%2F6%2F7%2F13497662-2-eng-GB%2F227415c9e809-2026-11-19T130452Z_800899831_RC20ROA9DTCV_RTRMADP_3_MYANMAR-ROHINGYA-WORLD-COURT.JPG?fit=cover&amp;gravity=faces&amp;dpr=2&amp;quality=medium&amp;source=nar-cms&amp;format=jpg&amp;width=1260&amp;height=630",
       "categories": [
         "conflict",
-        "humanitarian"
+        "humanitarian",
+        "analysis"
+      ],
+      "relevanceScore": 8,
+      "isAnalysis": true,
+      "tags": []
+    },
+    {
+      "id": "fra-01f2db38bd46",
+      "title": "Live: Zelensky discusses 'concrete' security guarantees with top NATO commander",
+      "description": "Ukrainian President Volodymyr Zelensky said Monday he discussed \"concrete options\" for security guarantees with a top NATO commander in the push to end the war with Russia.Zelensky has stressed that any peace deal must include security guarantees from partners including the United States and European allies. Follow our…",
+      "url": "https://www.france24.com/en/europe/20261201-live-zelensky-meets-us-forces-chief-in-europe-warns-of-new-russian-strikes",
+      "source": "France24",
+      "publishedAt": "2026-12-01T03:15:25Z",
+      "image": "https://s.france24.com/media/display/05e35da6-ed32-11f1-8f61-2196f73d5710/w:1024/p:16x9/AP26325402031382.jpg",
+      "categories": [
+        "conflict"
+      ],
+      "relevanceScore": 7,
+      "isAnalysis": false,
+      "tags": []
+    },
+    {
+      "id": "bbc-98864facd50c",
+      "title": "Bodies of woman and two children found in Sydney a day after husband drowned while fishing",
+      "description": "Two children have been found dead in an apartment hours after their mother's body was pulled from the ocean.",
+      "url": "https://www.bbc.co.uk/news/articles/ck9d762pew2zo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "publishedAt": "2026-12-01T00:57:54Z",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f487/live/91974770-ed16-11f1-8d9d-ab1261085ca0.jpg",
+      "categories": [
+        "conflict"
+      ],
+      "relevanceScore": 3,
+      "isAnalysis": false,
+      "tags": []
+    },
+    {
+      "id": "al -a2180555145c",
+      "title": "Germany, Italy caution Ukraine on widening war after Libya, Baltic strikes",
+      "description": "European states reiterate support for Kyiv but say they fear broader escalation of conflict with Russia.",
+      "url": "https://www.aljazeera.com/news/2026/11/30/germany-italy-caution-ukraine-on-widening-war-after-libya-baltic-strikes?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "2026-11-30T19:50:30Z",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/AFP__20261122__D8AN4NQ__v1__HighRes__FinlandRussiaUkraineBalticSecurityTransport-1795425878.jpg?resize=1200%2C610&amp;quality=80",
+      "categories": [
+        "conflict"
       ],
       "relevanceScore": 5,
+      "isAnalysis": false,
+      "tags": []
+    },
+    {
+      "id": "the-7f263050aff1",
+      "title": "Russia Delivers T-90 Battle Tanks to Myanmar, Defense Ministry TV Reports",
+      "description": "\"Russia provides us with everything it can, all of which is essential to the defense of our country,\" Min Aung Hlaing, Myanmar's junta chief, said.",
+      "url": "https://www.themoscowtimes.com/2026/11/30/russia-delivers-t-90-battle-tanks-to-myanmar-defense-ministry-tv-reports-a812414",
+      "source": "The Moscow Times",
+      "publishedAt": "2026-11-30T17:05:48Z",
+      "image": "https://static.themoscowtimes.com/image/article_1360/1f/t-90s-tanks-in-myanmar.jpg",
+      "categories": [
+        "conflict"
+      ],
+      "relevanceScore": 7,
       "isAnalysis": false,
       "tags": []
     },
@@ -37,17 +98,17 @@
       "tags": []
     },
     {
-      "id": "bbc-3823dacc68bc",
-      "title": "Russian tourist killed in South Africa hippo attack",
-      "description": "The woman's husband witnessed the attack but he was unharmed, an official tells the BBC.",
-      "url": "https://www.bbc.co.uk/news/articles/c6qj5wedydrzo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "publishedAt": "2026-11-30T12:09:09Z",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e16b/live/98721330-ecb3-11f1-8c26-c73f200610dd.jpg",
+      "id": "un -5e802bbd1416",
+      "title": "Security Council LIVE: First foreign troops cleared for Gaza as peace plan hangs in the balance",
+      "description": "A year after the Security Council endorsed a US-brokered plan to end the war in Gaza overseen by a US-led Board of Peace, Israel has cleared the first international troops to enter the enclave – but only to disarm Hamas. Strikes continue, aid remains restricted and more than a million people face winter living in tents…",
+      "url": "https://news.un.org/feed/view/en/story/2026/11/1168899",
+      "source": "UN News",
+      "publishedAt": "2026-11-30T12:00:00Z",
+      "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/09/16-09-2026_UNNews_Gaza_Collapsed_Building_Children.jpg/image560x340cropped.jpg",
       "categories": [
         "conflict"
       ],
-      "relevanceScore": 3,
+      "relevanceScore": 11,
       "isAnalysis": false,
       "tags": []
     },
@@ -85,22 +146,6 @@
       "tags": []
     },
     {
-      "id": "al -fc808574de56",
-      "title": "Can Shehbaz Sharif’s Moscow visit help Pakistan balance its competing ties?",
-      "description": "Sharif’s talks with Putin aim to turn warmer political ties into trade, amid US sanctions and Afghan tensions.",
-      "url": "https://www.aljazeera.com/news-analysis/2026/11/30/can-shehbaz-sharifs-moscow-visit-help-pakistan-balance-its-competing-ties?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "2026-11-30T08:44:22Z",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/2025-09-02T113501Z_2503480_RC2NJGAC61OH_RTRMADP_3_WW2-ANNIVERSARY-CHINA-RUSSIA-1796016706.jpg?resize=1920%2C1440",
-      "categories": [
-        "conflict",
-        "analysis"
-      ],
-      "relevanceScore": 7,
-      "isAnalysis": true,
-      "tags": []
-    },
-    {
       "id": "le -c467a60e6a7e",
       "title": "Victoria Ivleva, the Russian photographer documenting the war from Ukraine",
       "description": "After the invasion began in February 2022, the renowned photojournalist left Moscow for Kyiv. A tireless human rights activist, she is exhibiting in Paris until November 30, showing footage of the destruction and suffering caused by the war in Ukraine.",
@@ -130,36 +175,6 @@
       ],
       "relevanceScore": 16,
       "isAnalysis": true,
-      "tags": []
-    },
-    {
-      "id": "the-6045a7f9512e",
-      "title": "Ukraine Claims Strike on Chemical Plant in Samara Region",
-      "description": "Meanwhile, Kremlin-appointed authorities reported 2 deaths from Ukrainian attacks in Luhansk and the Russian military said it captured a Dnipropetrovsk region village.",
-      "url": "https://www.themoscowtimes.com/2026/11/29/ukraine-claims-strike-on-chemical-plant-in-samara-region-a812403",
-      "source": "The Moscow Times",
-      "publishedAt": "2026-11-29T12:54:46Z",
-      "image": "https://static.themoscowtimes.com/image/og/d4/812403__d447e8d0345473fa625813546bccc592-6006c903.jpg",
-      "categories": [
-        "conflict"
-      ],
-      "relevanceScore": 6,
-      "isAnalysis": false,
-      "tags": []
-    },
-    {
-      "id": "un -878e919a6305",
-      "title": "UN relief chief ‘outraged’ by killing of two MSF workers in Gaza clinic strike",
-      "description": "UN Secretary-General António Guterres has expressed his shock and sadness following the killing of two Médecins Sans Frontières (MSF) staff members in an Israeli strike on one of the medical charity’s clinics in Gaza City on Friday.",
-      "url": "https://news.un.org/feed/view/en/story/2026/11/1168896",
-      "source": "UN News",
-      "publishedAt": "2026-11-29T12:00:00Z",
-      "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/11/25-11-2026-UNNews-Gaza-sewage.jpg/image560x340cropped.jpg",
-      "categories": [
-        "conflict"
-      ],
-      "relevanceScore": 5,
-      "isAnalysis": false,
       "tags": []
     },
     {

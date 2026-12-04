@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T13:30:28Z",
+  "updated": "2026-12-04T21:51:09Z",
   "source": "curated seed + live Wikipedia infobox scrape + news cross-reference",
   "wikipediaListRevision": "2026-12-03T03:13:25Z",
   "items": [
@@ -22,9 +22,9 @@
         "Interstate conflict"
       ],
       "wikipediaPage": "Russo-Ukrainian_War",
-      "lastUpdate": "2026-12-01",
-      "wikipediaRevision": "2026-12-01T12:53:51Z",
-      "recentNewsCount": 4
+      "lastUpdate": "2026-12-04",
+      "wikipediaRevision": "2026-12-04T14:06:51Z",
+      "recentNewsCount": 6
     },
     {
       "id": "il-ps",
@@ -89,7 +89,7 @@
       ],
       "wikipediaPage": "Myanmar_civil_war_(2021%E2%80%93present)",
       "lastUpdate": "2026-04-21",
-      "recentNewsCount": 0
+      "recentNewsCount": 1
     },
     {
       "id": "ye-war",
@@ -111,7 +111,7 @@
       ],
       "wikipediaPage": "Yemeni_civil_war_(2014%E2%80%93present)",
       "lastUpdate": "2026-04-21",
-      "recentNewsCount": 1
+      "recentNewsCount": 0
     },
     {
       "id": "sy-war",
@@ -134,7 +134,7 @@
       "lastUpdate": "2026-12-02",
       "casualtiesSource": "wikipedia",
       "wikipediaRevision": "2026-12-02T17:07:00Z",
-      "recentNewsCount": 1
+      "recentNewsCount": 0
     },
     {
       "id": "cd-east",
@@ -270,7 +270,7 @@
       ],
       "wikipediaPage": "Haitian_crisis_(2018%E2%80%93present)",
       "lastUpdate": "2026-04-21",
-      "recentNewsCount": 1
+      "recentNewsCount": 0
     },
     {
       "id": "af-tb",
@@ -290,9 +290,9 @@
         "Terrorism"
       ],
       "wikipediaPage": "Republican_insurgency_in_Afghanistan",
-      "lastUpdate": "2026-12-03",
+      "lastUpdate": "2026-12-04",
       "casualtiesSource": "wikipedia",
-      "wikipediaRevision": "2026-12-03T11:48:04Z",
+      "wikipediaRevision": "2026-12-04T16:25:09Z",
       "recentNewsCount": 0
     },
     {
@@ -316,7 +316,7 @@
       ],
       "wikipediaPage": "Iran%E2%80%93Israel_proxy_conflict",
       "lastUpdate": "2026-04-21",
-      "recentNewsCount": 2
+      "recentNewsCount": 1
     },
     {
       "id": "et-am",
@@ -360,7 +360,7 @@
       "wikipediaPage": "Colombian_conflict",
       "lastUpdate": "2026-12-04",
       "wikipediaRevision": "2026-12-04T09:11:52Z",
-      "recentNewsCount": 0
+      "recentNewsCount": 1
     },
     {
       "id": "ly-war",
@@ -428,7 +428,7 @@
       "wikipediaPage": "Red_Sea_crisis",
       "lastUpdate": "2026-11-26",
       "wikipediaRevision": "2026-11-26T12:48:24Z",
-      "recentNewsCount": 1
+      "recentNewsCount": 0
     },
     {
       "id": "wb-isr",
@@ -449,7 +449,7 @@
       ],
       "wikipediaPage": "2023%E2%80%93present_Israeli_invasion_of_the_West_Bank",
       "lastUpdate": "2026-04-21",
-      "recentNewsCount": 2
+      "recentNewsCount": 1
     }
   ]
 }

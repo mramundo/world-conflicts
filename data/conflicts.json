@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T00:54:46Z",
+  "updated": "2026-12-04T13:30:28Z",
   "source": "curated seed + live Wikipedia infobox scrape + news cross-reference",
   "wikipediaListRevision": "2026-12-03T03:13:25Z",
   "items": [
@@ -24,7 +24,7 @@
       "wikipediaPage": "Russo-Ukrainian_War",
       "lastUpdate": "2026-12-01",
       "wikipediaRevision": "2026-12-01T12:53:51Z",
-      "recentNewsCount": 5
+      "recentNewsCount": 4
     },
     {
       "id": "il-ps",
@@ -111,7 +111,7 @@
       ],
       "wikipediaPage": "Yemeni_civil_war_(2014%E2%80%93present)",
       "lastUpdate": "2026-04-21",
-      "recentNewsCount": 2
+      "recentNewsCount": 1
     },
     {
       "id": "sy-war",
@@ -134,7 +134,7 @@
       "lastUpdate": "2026-12-02",
       "casualtiesSource": "wikipedia",
       "wikipediaRevision": "2026-12-02T17:07:00Z",
-      "recentNewsCount": 2
+      "recentNewsCount": 1
     },
     {
       "id": "cd-east",
@@ -270,7 +270,7 @@
       ],
       "wikipediaPage": "Haitian_crisis_(2018%E2%80%93present)",
       "lastUpdate": "2026-04-21",
-      "recentNewsCount": 0
+      "recentNewsCount": 1
     },
     {
       "id": "af-tb",
@@ -358,8 +358,8 @@
         "Armed groups"
       ],
       "wikipediaPage": "Colombian_conflict",
-      "lastUpdate": "2026-11-29",
-      "wikipediaRevision": "2026-11-29T08:34:08Z",
+      "lastUpdate": "2026-12-04",
+      "wikipediaRevision": "2026-12-04T09:11:52Z",
       "recentNewsCount": 0
     },
     {
@@ -428,7 +428,7 @@
       "wikipediaPage": "Red_Sea_crisis",
       "lastUpdate": "2026-11-26",
       "wikipediaRevision": "2026-11-26T12:48:24Z",
-      "recentNewsCount": 2
+      "recentNewsCount": 1
     },
     {
       "id": "wb-isr",
@@ -449,7 +449,7 @@
       ],
       "wikipediaPage": "2023%E2%80%93present_Israeli_invasion_of_the_West_Bank",
       "lastUpdate": "2026-04-21",
-      "recentNewsCount": 1
+      "recentNewsCount": 2
     }
   ]
 }

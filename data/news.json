@@ -1,9 +1,100 @@
 {
-  "updated": "2026-12-05T13:01:12Z",
+  "updated": "2026-12-05T21:45:41Z",
   "source": "Public RSS — international outlets (strict filter)",
   "feedsOk": 13,
   "feedsTotal": 15,
   "items": [
+    {
+      "id": "bbc-2e85b3299bc6",
+      "title": "Three foreigners among eight killed in militant attack on Pakistan mine",
+      "description": "Dozens more were held hostage in the attack on the Reko Diq mining project in Balochistan.",
+      "url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "publishedAt": "2026-12-05T20:30:55Z",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/76ff/live/e20020f0-f082-11f1-9b2c-21ae2dafa001.png",
+      "categories": [
+        "conflict"
+      ],
+      "relevanceScore": 9,
+      "isAnalysis": false,
+      "tags": []
+    },
+    {
+      "id": "deu-4ba9c71121e6",
+      "title": "Pakistan: Three foreign nationals killed in mine attack",
+      "description": "Five Pakistanis, two Australians and one South African were killed when militants seized a mining project in Balochistan province. A Pakistani soldier also died in a firefight as security forces killed all seven gunmen.",
+      "url": "https://www.dw.com/en/pakistan-three-foreign-nationals-killed-in-mine-attack/a-80147501?maca=en-rss-en-world-4025-rdf",
+      "source": "Deutsche Welle",
+      "publishedAt": "2026-12-05T20:01:00Z",
+      "image": "https://static.dw.com/image/76301867_6.jpg",
+      "categories": [
+        "conflict"
+      ],
+      "relevanceScore": 6,
+      "isAnalysis": false,
+      "tags": []
+    },
+    {
+      "id": "al -5e8897801688",
+      "title": "Serbia’s next gov’t to stop arms exports to Israel, says student movement",
+      "description": "Student List members tell Palestinian ambassador they will advocate a policy classifying Israel’s Gaza war as genocide.",
+      "url": "https://www.aljazeera.com/news/2026/12/5/serbias-next-govt-to-stop-arms-exports-to-israel-says-student-movement?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "2026-12-05T19:56:43Z",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/923175320_122404567784000888_6654977959792866373_n-1796401832-1796492314.webp?resize=1200%2C675",
+      "categories": [
+        "conflict"
+      ],
+      "relevanceScore": 7,
+      "isAnalysis": false,
+      "tags": []
+    },
+    {
+      "id": "rfe-883140f8a48f",
+      "title": "Russian Drone Hits Christmas Tree On Ukrainian Square, Injures Kids",
+      "description": "A Russian drone has exploded meters from a Christmas tree on a square in Zaporizhzhya, southeastern Ukraine, injuring children who were nearby. Video of the incident posted by Ukrainian President Volodymyr Zelenskyy showed a group of people posing for a photo by the tree with a Ukrainian flag, before the drone impacts …",
+      "url": "https://www.rferl.org/a/33913991.html",
+      "source": "RFE/RL",
+      "publishedAt": "2026-12-05T17:05:52Z",
+      "image": "https://gdb.rferl.org/4c70d9e2-50b6-468f-9bdd-08df3eea91fd_tv_w800_h450.jpg",
+      "categories": [
+        "conflict",
+        "analysis"
+      ],
+      "relevanceScore": 15,
+      "isAnalysis": true,
+      "tags": []
+    },
+    {
+      "id": "fra-36c0008ae502",
+      "title": "At least five killed in Pakistan mine attack, dozens still held hostage",
+      "description": "A hostage situation is underway after an attack on a mining facility in Pakistan's southwestern Balochistan province by regional separatists. Several people were killed and around two dozen more Pakistani and foreign nationals have been taken hostage. Balochistan's top official said that around 950 people had been resc…",
+      "url": "https://www.france24.com/en/at-least-five-killed-in-pakistan-mine-attack-dozens-still-held-hostage",
+      "source": "France24",
+      "publishedAt": "2026-12-05T16:24:29Z",
+      "image": "https://s.france24.com/media/display/a7fd8656-f0c6-11f1-81bb-7347ce762d59/w:1024/p:16x9/EN-20261205-160156-160341-CS.jpg",
+      "categories": [
+        "conflict"
+      ],
+      "relevanceScore": 9,
+      "isAnalysis": false,
+      "tags": []
+    },
+    {
+      "id": "the-a2fe22ceffa8",
+      "title": "Kremlin Says It Wants Europeans to Clarify Position on Ukraine Talks",
+      "description": "Peskov was speaking after a purported transcript surfaced this week of an alleged conversation between the leaders of Britain and France discussing the need to keep the war going.",
+      "url": "https://www.themoscowtimes.com/2026/12/05/kremlin-says-it-wants-europeans-to-clarify-position-on-ukraine-talks-a812460",
+      "source": "The Moscow Times",
+      "publishedAt": "2026-12-05T15:15:02Z",
+      "image": "https://static.themoscowtimes.com/image/article_1360/c3/peskov_fjdkfejrwe334.jpg",
+      "categories": [
+        "conflict"
+      ],
+      "relevanceScore": 5,
+      "isAnalysis": false,
+      "tags": []
+    },
     {
       "id": "kyi-c7a645aaa1d3",
       "title": "Russia Suffers Record 70,000 Casualties in November – Bloomberg",
@@ -16,36 +107,6 @@
         "conflict"
       ],
       "relevanceScore": 12,
-      "isAnalysis": false,
-      "tags": []
-    },
-    {
-      "id": "fra-875d3a4c1974",
-      "title": "Dozens taken hostage in Pakistan after gunmen attack Canadian gold mine",
-      "description": "In Pakistan’s Balochistan province, separatist militants attacked a major mining site this Saturday, taking dozens of people hostage, including foreigners. It took place in Balochistan province, in the southwest of the country, at a gold and copper mining site run by Canada's Barrick Mining Corporation. Local authoriti…",
-      "url": "https://www.france24.com/en/dozens-taken-hostage-in-pakistan-after-gunmen-attack-canadian-gold-mine",
-      "source": "France24",
-      "publishedAt": "2026-12-05T11:53:24Z",
-      "image": "https://s.france24.com/media/display/8eaa3578-f09e-11f1-9ddb-7347ce762d59/w:1024/p:16x9/EN-20261205-090123-090515-CS.jpg",
-      "categories": [
-        "conflict"
-      ],
-      "relevanceScore": 9,
-      "isAnalysis": false,
-      "tags": []
-    },
-    {
-      "id": "bbc-2e85b3299bc6",
-      "title": "Five killed and foreign hostages seized in militant attack on Pakistan mine",
-      "description": "Australians and South Africans are reportedly among the hostages at the Reko Diq mining project in Balochistan.",
-      "url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "publishedAt": "2026-12-05T11:46:11Z",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/76ff/live/e20020f0-f082-11f1-9b2c-21ae2dafa001.png",
-      "categories": [
-        "conflict"
-      ],
-      "relevanceScore": 9,
       "isAnalysis": false,
       "tags": []
     },
@@ -82,7 +143,7 @@
     {
       "id": "le -713bf6734479",
       "title": "Militants seize 30 hostages including foreign nationals in deadly Pakistan mine attack",
-      "description": "Five people were killed and 14 others wounded in the attack and ensuing clashes at the gold and copper mine operated by Canada's Barrick Mining Corporation. Security forces are continuing operations to free the hostages.",
+      "description": "Pakistan's foreign ministry said in a statement that the attack resulted 'in the tragic loss of lives of one Australian, two South African and five Pakistani nationals.'",
       "url": "https://www.lemonde.fr/en/international/article/2026/12/05/militants-seize-30-hostages-including-foreign-nationals-in-deadly-pakistan-mine-attack_6795901_4.html",
       "source": "Le Monde (EN)",
       "publishedAt": "2026-12-05T09:28:24Z",
@@ -90,56 +151,8 @@
       "categories": [
         "conflict"
       ],
-      "relevanceScore": 9,
-      "isAnalysis": false,
-      "tags": []
-    },
-    {
-      "id": "al -6957d78e9118",
-      "title": "In Yemen’s besieged Taiz, war forces children to learn from home",
-      "description": "More than half a million students face disruption to their education as war forces schools in Taiz to close.",
-      "url": "https://www.aljazeera.com/features/2026/12/5/in-yemens-besieged-taiz-war-forces-children-to-learn-from-home?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "2026-12-05T08:57:59Z",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/%D8%A3%D8%AE%D9%88%D8%A7%D9%86-%D8%A7%D8%AB%D9%86%D8%A7%D8%A1-%D8%B9%D9%88%D8%AF%D8%AA%D9%87%D9%85%D8%A7-%D9%85%D9%86-%D8%A7%D9%84%D9%85%D8%AF%D8%B1%D8%B3%D8%A9-%D8%B5%D9%88%D8%B1%D8%A9-%D8%AE%D8%A7%D8%B5%D8%A9-%D9%84%D9%84%D8%AC%D8%B2%D9%8A%D8%B1%D8%A9-1796441421.jpg?resize=1920%2C1440",
-      "categories": [
-        "conflict",
-        "analysis"
-      ],
-      "relevanceScore": 9,
-      "isAnalysis": true,
-      "tags": []
-    },
-    {
-      "id": "deu-4428bd2f3d55",
-      "title": "Pakistan: Militants storm mining project and take foreign hostages",
-      "description": "At least two Australians are among the hostages seized at a mining project in Pakistan, while two other captives appear to be South African.",
-      "url": "https://www.dw.com/en/pakistan-militants-storm-mining-project-and-take-foreign-hostages/a-80147501?maca=en-rss-en-world-4025-rdf",
-      "source": "Deutsche Welle",
-      "publishedAt": "2026-12-05T04:04:00Z",
-      "image": "https://static.dw.com/image/76301867_6.jpg",
-      "categories": [
-        "conflict"
-      ],
       "relevanceScore": 6,
       "isAnalysis": false,
-      "tags": []
-    },
-    {
-      "id": "rfe-ac62755719a5",
-      "title": "Russia Summons British, French Ambassadors Amid 'Fake' Transcript Row",
-      "description": "Russia summoned the British and French ambassadors in Moscow over a purported transcript of a conversation between the leaders of Britain and France in which they allegedly discussed plans to seize Russia’s Kaliningrad exclave and prolong the war in Ukraine. Both London and Paris have dismissed the document as fake, bu…",
-      "url": "https://www.rferl.org/a/russia-row-over-uk-france-transcript/33913558.html",
-      "source": "RFE/RL",
-      "publishedAt": "2026-12-04T19:55:32Z",
-      "image": "https://gdb.rferl.org/06558038-38d8-4b81-896c-08df3ee82709_tv_w800_h450.jpg",
-      "categories": [
-        "conflict",
-        "humanitarian",
-        "analysis"
-      ],
-      "relevanceScore": 9,
-      "isAnalysis": true,
       "tags": []
     },
     {
@@ -170,21 +183,6 @@
         "conflict"
       ],
       "relevanceScore": 10,
-      "isAnalysis": false,
-      "tags": []
-    },
-    {
-      "id": "the-8a08f4974909",
-      "title": "Zhanna Agalakova Quit Russian State TV Over the Invasion of Ukraine. Now She’s Telling Her Story.",
-      "description": "In her debut documentary, Agalakova retraces trips across Russia with her husband and teenage daughter and reckons with her own role in Kremlin propaganda.",
-      "url": "https://www.themoscowtimes.com/2026/12/03/zhanna-agalakova-quit-russian-state-tv-over-the-invasion-of-ukraine-now-she-s-a812448",
-      "source": "The Moscow Times",
-      "publishedAt": "2026-12-03T17:32:14Z",
-      "image": "https://static.themoscowtimes.com/image/article_1360/8d/a-little-gray-wolf-will-come-still-8-copy.jpg",
-      "categories": [
-        "conflict"
-      ],
-      "relevanceScore": 5,
       "isAnalysis": false,
       "tags": []
     },

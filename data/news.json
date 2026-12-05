@@ -1,17 +1,123 @@
 {
-  "updated": "2026-12-05T03:24:31Z",
+  "updated": "2026-12-05T13:01:12Z",
   "source": "Public RSS — international outlets (strict filter)",
-  "feedsOk": 12,
+  "feedsOk": 13,
   "feedsTotal": 15,
   "items": [
     {
-      "id": "al -edd0ed72b42e",
-      "title": "Colombia arrests three linked to bombing attacks on media outlets",
-      "description": "Authorities say they foiled six planned attacks as violence resurges a decade after a historic peace deal.",
-      "url": "https://www.aljazeera.com/news/2026/12/4/colombia-arrests-three-linked-to-bombing-attacks-on-media-outlets?traffic_source=rss",
+      "id": "kyi-c7a645aaa1d3",
+      "title": "Russia Suffers Record 70,000 Casualties in November – Bloomberg",
+      "description": "Russian forces suffered nearly 70,000 personnel killed and severely wounded in November, marking the highest monthly casualty toll since Moscow launched its full-scale invasion of Ukraine, Bloomberg reported, citing a Western government assessment corroborated by Ukrainian drone-footage intelligence. At the current pac…",
+      "url": "https://www.kyivpost.com/post/92147",
+      "source": "Kyiv Post",
+      "publishedAt": "2026-12-05T12:26:00Z",
+      "image": "https://static.kyivpost.com/storage/2026/12/05/058da2487033f805e036a69d742ad62e.jpg?w=640&q=90&f=jpg",
+      "categories": [
+        "conflict"
+      ],
+      "relevanceScore": 12,
+      "isAnalysis": false,
+      "tags": []
+    },
+    {
+      "id": "fra-875d3a4c1974",
+      "title": "Dozens taken hostage in Pakistan after gunmen attack Canadian gold mine",
+      "description": "In Pakistan’s Balochistan province, separatist militants attacked a major mining site this Saturday, taking dozens of people hostage, including foreigners. It took place in Balochistan province, in the southwest of the country, at a gold and copper mining site run by Canada's Barrick Mining Corporation. Local authoriti…",
+      "url": "https://www.france24.com/en/dozens-taken-hostage-in-pakistan-after-gunmen-attack-canadian-gold-mine",
+      "source": "France24",
+      "publishedAt": "2026-12-05T11:53:24Z",
+      "image": "https://s.france24.com/media/display/8eaa3578-f09e-11f1-9ddb-7347ce762d59/w:1024/p:16x9/EN-20261205-090123-090515-CS.jpg",
+      "categories": [
+        "conflict"
+      ],
+      "relevanceScore": 9,
+      "isAnalysis": false,
+      "tags": []
+    },
+    {
+      "id": "bbc-2e85b3299bc6",
+      "title": "Five killed and foreign hostages seized in militant attack on Pakistan mine",
+      "description": "Australians and South Africans are reportedly among the hostages at the Reko Diq mining project in Balochistan.",
+      "url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "publishedAt": "2026-12-05T11:46:11Z",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/76ff/live/e20020f0-f082-11f1-9b2c-21ae2dafa001.png",
+      "categories": [
+        "conflict"
+      ],
+      "relevanceScore": 9,
+      "isAnalysis": false,
+      "tags": []
+    },
+    {
+      "id": "ans-cece77d7a011",
+      "title": "Ue, attacchi sistematici russi sui civili in Ucraina possibili crimini di guerra",
+      "description": "L'Alta rappresentante Kallas a nome dei 27, 'Mosca cerca di provocare crisi umanitaria'",
+      "url": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/05/ue-attacchi-sistematici-russi-sui-civili-in-ucraina-possibili-crimini-di-guerra_88383b7a-8fe6-4018-af02-704750951f89.html",
+      "source": "ANSA",
+      "publishedAt": "2026-12-05T11:29:29Z",
+      "image": "https://www.ansa.it/webimages/img_1280x720/2026/12/5/242824e09272366977877d03dc9729a3.jpg",
+      "categories": [
+        "conflict"
+      ],
+      "relevanceScore": 4,
+      "isAnalysis": false,
+      "tags": []
+    },
+    {
+      "id": "npr-2dff3cc8cd24",
+      "title": "Pakistani official says 5 killed in Balochistan mine camp attack and many held hostage",
+      "description": "Gunmen have attacked a mining camp in Balochistan, Pakistan, killing four civilians and a security force member. A top official said Saturday that about two dozen people, including foreign nationals, are still held hostage.",
+      "url": "https://www.npr.org/2026/12/05/g-s1-157664/pakistani-official-says-5-killed-in-balochistan-mine-camp-attack-and-many-held-hostage",
+      "source": "NPR World",
+      "publishedAt": "2026-12-05T10:43:08Z",
+      "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/1200x792+0+0/resize/1200x792!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fcc%2F03%2Feccf3ad4432e80fa608e26efb1d1%2Fap26310488159492.jpg",
+      "categories": [
+        "conflict"
+      ],
+      "relevanceScore": 6,
+      "isAnalysis": false,
+      "tags": []
+    },
+    {
+      "id": "le -713bf6734479",
+      "title": "Militants seize 30 hostages including foreign nationals in deadly Pakistan mine attack",
+      "description": "Five people were killed and 14 others wounded in the attack and ensuing clashes at the gold and copper mine operated by Canada's Barrick Mining Corporation. Security forces are continuing operations to free the hostages.",
+      "url": "https://www.lemonde.fr/en/international/article/2026/12/05/militants-seize-30-hostages-including-foreign-nationals-in-deadly-pakistan-mine-attack_6795901_4.html",
+      "source": "Le Monde (EN)",
+      "publishedAt": "2026-12-05T09:28:24Z",
+      "image": "https://img.lemde.fr/2026/12/05/126/0/4032/2016/644/322/60/0/42ae0a2_upload-1-3cwl8iput8ty-42ae0a2-upload-1-uazt3cdiaz8t-ap2376900372177202.jpg",
+      "categories": [
+        "conflict"
+      ],
+      "relevanceScore": 9,
+      "isAnalysis": false,
+      "tags": []
+    },
+    {
+      "id": "al -6957d78e9118",
+      "title": "In Yemen’s besieged Taiz, war forces children to learn from home",
+      "description": "More than half a million students face disruption to their education as war forces schools in Taiz to close.",
+      "url": "https://www.aljazeera.com/features/2026/12/5/in-yemens-besieged-taiz-war-forces-children-to-learn-from-home?traffic_source=rss",
       "source": "Al Jazeera",
-      "publishedAt": "2026-12-04T21:12:19Z",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/2024-04-16T110916Z_636967973_RC2457AH10NV_RTRMADP_3_COLOMBIA-PEACE-1795472330.jpg?resize=1920%2C1440",
+      "publishedAt": "2026-12-05T08:57:59Z",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/%D8%A3%D8%AE%D9%88%D8%A7%D9%86-%D8%A7%D8%AB%D9%86%D8%A7%D8%A1-%D8%B9%D9%88%D8%AF%D8%AA%D9%87%D9%85%D8%A7-%D9%85%D9%86-%D8%A7%D9%84%D9%85%D8%AF%D8%B1%D8%B3%D8%A9-%D8%B5%D9%88%D8%B1%D8%A9-%D8%AE%D8%A7%D8%B5%D8%A9-%D9%84%D9%84%D8%AC%D8%B2%D9%8A%D8%B1%D8%A9-1796441421.jpg?resize=1920%2C1440",
+      "categories": [
+        "conflict",
+        "analysis"
+      ],
+      "relevanceScore": 9,
+      "isAnalysis": true,
+      "tags": []
+    },
+    {
+      "id": "deu-4428bd2f3d55",
+      "title": "Pakistan: Militants storm mining project and take foreign hostages",
+      "description": "At least two Australians are among the hostages seized at a mining project in Pakistan, while two other captives appear to be South African.",
+      "url": "https://www.dw.com/en/pakistan-militants-storm-mining-project-and-take-foreign-hostages/a-80147501?maca=en-rss-en-world-4025-rdf",
+      "source": "Deutsche Welle",
+      "publishedAt": "2026-12-05T04:04:00Z",
+      "image": "https://static.dw.com/image/76301867_6.jpg",
       "categories": [
         "conflict"
       ],
@@ -37,37 +143,6 @@
       "tags": []
     },
     {
-      "id": "fra-1016e2655287",
-      "title": "Russia says hard to imagine negotiating with Europe as 'transcript' dispute escalates",
-      "description": "Russia said on Friday it was hard to imagine negotiating with Europe over a Ukraine peace deal in light of an alleged phone call between the French and British leaders about the need to keep the war going — a conversation that London and Paris denied had taken place. France 24's Benedicte Paviot reports from London.",
-      "url": "https://www.france24.com/en/video/20261204-russia-says-hard-to-imagine-negotiating-with-europe-as-transcript-dispute-escalates",
-      "source": "France24",
-      "publishedAt": "2026-12-04T16:25:01Z",
-      "image": "https://s.france24.com/media/display/a57db5ee-effa-11f1-bf08-6f4f4903fd92/w:1024/p:16x9/EN-20261204-143355-144018-CS.jpg",
-      "categories": [
-        "conflict"
-      ],
-      "relevanceScore": 7,
-      "isAnalysis": false,
-      "tags": []
-    },
-    {
-      "id": "bbc-0cdfc20da02e",
-      "title": "What we know about deadly accident at Russian nuclear centre",
-      "description": "Five people have been killed in an accident at a nuclear research facility in the central Russian town of Sarov, local emergency officials have said.",
-      "url": "https://www.bbc.co.uk/news/videos/cqkgmkv87g0vo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "publishedAt": "2026-12-04T14:19:25Z",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4fa8/live/27791600-effc-11f1-99a1-253766e7ad8b.jpg",
-      "categories": [
-        "conflict",
-        "analysis"
-      ],
-      "relevanceScore": 6,
-      "isAnalysis": true,
-      "tags": []
-    },
-    {
       "id": "un -9ad70468335c",
       "title": "Libyan rights defender and four other ‘extraordinary individuals’ receive Nansen Refugee Award",
       "description": "A Libyan human rights defender who has spent more than a decade advocating for refugees and asylum seekers and a doctor providing lifesaving care on the Thailand-Myanmar border are among the winners of the 2026 UN refugee agency Nansen Refugee Award, announced on Friday in Geneva.",
@@ -81,67 +156,6 @@
       ],
       "relevanceScore": 8,
       "isAnalysis": false,
-      "tags": []
-    },
-    {
-      "id": "le -fc2308394fc2",
-      "title": "War in Ukraine: Allies want to unite with Kyiv to choke off Russian maritime routes",
-      "description": "At the initiative of the UK and France, an international conference on the Russian shadow fleet is set to take place in Paris on Friday. Ukraine and its supporters aim to strengthen their coordination against sanctioned vessels, notably through intelligence sharing.",
-      "url": "https://www.lemonde.fr/en/international/article/2026/12/04/war-in-ukraine-allies-want-to-unite-with-kyiv-to-choke-off-russian-maritime-routes_6795043_4.html",
-      "source": "Le Monde (EN)",
-      "publishedAt": "2026-12-04T11:15:31Z",
-      "image": "https://img.lemde.fr/2026/01/23/171/0/2048/1024/644/322/60/0/2324814_ftp-1-gkjnv4w8y5tm-5966351-01-06.jpg",
-      "categories": [
-        "conflict"
-      ],
-      "relevanceScore": 5,
-      "isAnalysis": false,
-      "tags": []
-    },
-    {
-      "id": "kyi-d0c4317f4178",
-      "title": "‘16,000 Russian Troops Eliminated’ – Ukraine Says It Retook 37 Settlements in Counteroffensive",
-      "description": "Ukraine’s Air Assault Forces say a 10-month operation in the Oleksandrivskyi direction liberated 37 settlements and 875 square kilometers (338 square miles) across the Dnipropetrovsk, Donetsk and Zaporizhzhia regions. Commander Oleh Apostol also claimed more than 16,000 Russian troops were eliminated. He said the opera…",
-      "url": "https://www.kyivpost.com/post/92058",
-      "source": "Kyiv Post",
-      "publishedAt": "2026-12-04T10:33:02Z",
-      "image": "https://static.kyivpost.com/storage/2026/01/03/dc1b8dfc8ebcd4f5db8bf52e9dca4b97.jpg?w=640&q=90&f=jpg",
-      "categories": [
-        "conflict"
-      ],
-      "relevanceScore": 12,
-      "isAnalysis": false,
-      "tags": []
-    },
-    {
-      "id": "npr-8427f991981a",
-      "title": "They left Iraq for a better life. They died on the front lines of Russia's war",
-      "description": "Lured by the promise of big paychecks, or tricked by recruiters, Iraqis seeking a better life abroad find themselves fighting, and dying, on the front lines of Russia's war on Ukraine.",
-      "url": "https://www.npr.org/2026/12/04/nx-s1-6060506/iraq-russia-ukraine-war-mercenaries",
-      "source": "NPR World",
-      "publishedAt": "2026-12-04T10:00:00Z",
-      "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4500x3000+0+0/resize/4500x3000!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fba%2Ff3%2F4075766a4ff69dca9e482350d8ae%2F20261004-dsc05551.jpg",
-      "categories": [
-        "conflict"
-      ],
-      "relevanceScore": 4,
-      "isAnalysis": false,
-      "tags": []
-    },
-    {
-      "id": "deu-9838d724b349",
-      "title": "Will UAE diplomat, accused of denying war crimes, be UN's next boss?",
-      "description": "An Emirati diplomat, who denied UN reports about UAE ties to war crimes in Sudan, is in the running to become the UN's next Secretary General. If she gets the job, will Lana Nusseibeh work for the UAE or the world?",
-      "url": "https://www.dw.com/en/will-uae-diplomat-accused-of-denying-war-crimes-be-un-s-next-boss/a-80133156?maca=en-rss-en-world-4025-rdf",
-      "source": "Deutsche Welle",
-      "publishedAt": "2026-12-04T07:40:00Z",
-      "image": "https://static.dw.com/image/80133328_6.jpg",
-      "categories": [
-        "conflict",
-        "analysis"
-      ],
-      "relevanceScore": 6,
-      "isAnalysis": true,
       "tags": []
     },
     {

@@ -1,16 +1,31 @@
 {
-  "updated": "2026-12-05T21:45:41Z",
+  "updated": "2026-12-06T03:00:52Z",
   "source": "Public RSS — international outlets (strict filter)",
   "feedsOk": 13,
   "feedsTotal": 15,
   "items": [
+    {
+      "id": "al -48dea70c03d8",
+      "title": "Grenade injures Lebanese security forces during Hezbollah protests",
+      "description": "More than 80 Lebanese soldiers and security personnel have been injured in clashes in pro-Hezbollah protests.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/aje-onl-nf_grenade-injures-lebanese-security-forces-hezbollah-051226?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "2026-12-06T02:19:56Z",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796523590.jpg?resize=1920%2C1080&amp;quality=80",
+      "categories": [
+        "conflict"
+      ],
+      "relevanceScore": 7,
+      "isAnalysis": false,
+      "tags": []
+    },
     {
       "id": "bbc-2e85b3299bc6",
       "title": "Three foreigners among eight killed in militant attack on Pakistan mine",
       "description": "Dozens more were held hostage in the attack on the Reko Diq mining project in Balochistan.",
       "url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
-      "publishedAt": "2026-12-05T20:30:55Z",
+      "publishedAt": "2026-12-05T23:09:51Z",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/76ff/live/e20020f0-f082-11f1-9b2c-21ae2dafa001.png",
       "categories": [
         "conflict"
@@ -20,10 +35,10 @@
       "tags": []
     },
     {
-      "id": "deu-4ba9c71121e6",
-      "title": "Pakistan: Three foreign nationals killed in mine attack",
+      "id": "deu-2a96dd764eb0",
+      "title": "Pakistan: 3 foreign nationals among 8 killed in mine attack",
       "description": "Five Pakistanis, two Australians and one South African were killed when militants seized a mining project in Balochistan province. A Pakistani soldier also died in a firefight as security forces killed all seven gunmen.",
-      "url": "https://www.dw.com/en/pakistan-three-foreign-nationals-killed-in-mine-attack/a-80147501?maca=en-rss-en-world-4025-rdf",
+      "url": "https://www.dw.com/en/pakistan-3-foreign-nationals-among-8-killed-in-mine-attack/a-80147501?maca=en-rss-en-world-4025-rdf",
       "source": "Deutsche Welle",
       "publishedAt": "2026-12-05T20:01:00Z",
       "image": "https://static.dw.com/image/76301867_6.jpg",
@@ -31,21 +46,6 @@
         "conflict"
       ],
       "relevanceScore": 6,
-      "isAnalysis": false,
-      "tags": []
-    },
-    {
-      "id": "al -5e8897801688",
-      "title": "Serbia’s next gov’t to stop arms exports to Israel, says student movement",
-      "description": "Student List members tell Palestinian ambassador they will advocate a policy classifying Israel’s Gaza war as genocide.",
-      "url": "https://www.aljazeera.com/news/2026/12/5/serbias-next-govt-to-stop-arms-exports-to-israel-says-student-movement?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "2026-12-05T19:56:43Z",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/923175320_122404567784000888_6654977959792866373_n-1796401832-1796492314.webp?resize=1200%2C675",
-      "categories": [
-        "conflict"
-      ],
-      "relevanceScore": 7,
       "isAnalysis": false,
       "tags": []
     },
@@ -142,8 +142,8 @@
     },
     {
       "id": "le -713bf6734479",
-      "title": "Militants seize 30 hostages including foreign nationals in deadly Pakistan mine attack",
-      "description": "Pakistan's foreign ministry said in a statement that the attack resulted 'in the tragic loss of lives of one Australian, two South African and five Pakistani nationals.'",
+      "title": "Eight civilians killed in Pakistan mine attack, including three foreigners",
+      "description": "Militants seized 30 hostages including foreign nationals in the deadly mine attack in the southwest part of the country.",
       "url": "https://www.lemonde.fr/en/international/article/2026/12/05/militants-seize-30-hostages-including-foreign-nationals-in-deadly-pakistan-mine-attack_6795901_4.html",
       "source": "Le Monde (EN)",
       "publishedAt": "2026-12-05T09:28:24Z",
@@ -151,7 +151,7 @@
       "categories": [
         "conflict"
       ],
-      "relevanceScore": 6,
+      "relevanceScore": 9,
       "isAnalysis": false,
       "tags": []
     },

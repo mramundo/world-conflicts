@@ -1,39 +1,68 @@
 {
-  "updated": "2026-12-07T03:03:20Z",
+  "updated": "2026-12-07T14:48:53Z",
   "source": "Public RSS — international outlets (strict filter)",
-  "feedsOk": 13,
+  "feedsOk": 12,
   "feedsTotal": 15,
   "items": [
     {
-      "id": "fra-f8dae0ad45a6",
-      "title": "Twenty-five years of repression through the lens of exile",
-      "description": "Russia’s war in Ukraine since the full invasion in 2022 continues to be waged, as another anniversary looms. Coverage continues to be possible thanks to a network of correspondents, and from the news we receive from outside. But stories from within are more difficult to gain. What is seen and not seen, what is misunder…",
-      "url": "https://www.france24.com/en/video/20261206-twenty-five-years-of-repression-through-the-lens-of-exile",
-      "source": "France24",
-      "publishedAt": "2026-12-06T21:58:58Z",
-      "image": "https://s.france24.com/media/display/0b3ea274-f1bf-11f1-badf-6f4f4903fd92/w:1024/p:16x9/capture-b8340fff.jpg",
+      "id": "un -c6643b4331c0",
+      "title": "Guterres: International humanitarian law under serious attack worldwide",
+      "description": "The spike in civilian killings, destroyed hospitals and schools, the use of hunger as a weapon and blocking humanitarian aid are signs of a serious attack on international humanitarian law, UN Secretary-General António Guterres said on Monday.",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168944",
+      "source": "UN News",
+      "publishedAt": "2026-12-07T12:00:00Z",
+      "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/11/25-11-2026_Ziad_Gaza_Widows_1.jpg/image560x340cropped.jpg",
       "categories": [
-        "conflict"
+        "conflict",
+        "humanitarian"
       ],
-      "relevanceScore": 8,
+      "relevanceScore": 4,
       "isAnalysis": false,
       "tags": []
     },
     {
-      "id": "al -26d8497aa0de",
-      "title": "How Myanmar was finally held accountable for genocide",
-      "description": "Arsalan Suleman, counsel for The Gambia in the ICJ case against Myanmar, explains how the historic verdict came to be.",
-      "url": "https://www.aljazeera.com/video/the-bottom-line/2026/12/6/how-myanmar-was-finally-held-accountable-for-genocide?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "2026-12-06T20:25:29Z",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796588705.jpg?resize=1920%2C1080&amp;quality=80",
+      "id": "fra-5519064c2714",
+      "title": "Civilians join NATO for Estonia exercises amid Russian threat",
+      "description": "Pikne is Estonian for lightning and the name of the annual NATO military exercises the Baltic State leads, whose third edition is currently underway. A thousand soldiers are deployed, in a civilian area, for exercises that continue until 11 December. French and British troops are joined by members of the Estonian Defen…",
+      "url": "https://www.france24.com/en/video/20261207-civilians-join-nato-for-estonia-exercises-amid-russian-threat",
+      "source": "France24",
+      "publishedAt": "2026-12-07T11:41:45Z",
+      "image": "https://s.france24.com/media/display/c3398a7c-f22f-11f1-8dfc-bb901a9e300d/w:1024/p:16x9/EN-20261207-104040-104301-CS.jpg",
       "categories": [
-        "conflict",
-        "humanitarian",
-        "analysis"
+        "conflict"
       ],
-      "relevanceScore": 8,
-      "isAnalysis": true,
+      "relevanceScore": 10,
+      "isAnalysis": false,
+      "tags": []
+    },
+    {
+      "id": "ans-f971d87f4be8",
+      "title": "Zelensky, 'la Russia mai così debole sul campo di battaglia da anni'",
+      "description": "Il presidente a Londra, 'la nostra forza al fronte dà peso a diplomazia'",
+      "url": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/07/zelensky-la-russia-mai-cosi-debole-sul-campo-di-battaglia-da-anni_4cdc4ce9-03b3-4f7f-98d5-9b858a479f3a.html",
+      "source": "ANSA",
+      "publishedAt": "2026-12-07T11:40:17Z",
+      "image": "https://www.ansa.it/webimages/img_1280x720/2026/12/7/aae06f789165332f179543bf79814e91.jpg",
+      "categories": [
+        "conflict"
+      ],
+      "relevanceScore": 4,
+      "isAnalysis": false,
+      "tags": []
+    },
+    {
+      "id": "al -7ec223a641ae",
+      "title": "Israeli air strike in Gaza kills at least two Palestinians",
+      "description": "Gaza Civil Defence recovers two bodies after latest Israeli air strike, despite an ongoing &#039;ceasefire&#039; agreement.",
+      "url": "https://www.aljazeera.com/news/2026/12/7/israeli-air-strike-in-gaza-kills-at-least-two-palestinians?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "2026-12-07T10:02:39Z",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b166d798d24-1796631929.jpg?resize=1920%2C1440",
+      "categories": [
+        "conflict"
+      ],
+      "relevanceScore": 7,
+      "isAnalysis": false,
       "tags": []
     },
     {
@@ -63,36 +92,6 @@
         "conflict"
       ],
       "relevanceScore": 6,
-      "isAnalysis": false,
-      "tags": []
-    },
-    {
-      "id": "ans-0b518c12eb6e",
-      "title": "Putin, 'ci vogliono schiacciare con migliaia di sanzioni, ma non avverrà mai",
-      "description": "'I veri aggressori sono coloro che istigano alla guerra per procura'",
-      "url": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/06/putin-ci-vogliono-schiacciare-con-migliaia-di-sanzioni-ma-non-avverra-mai_4cc7e09a-30f7-44ca-9f3f-d0e11fd171d9.html",
-      "source": "ANSA",
-      "publishedAt": "2026-12-06T12:57:14Z",
-      "image": "https://www.ansa.it/webimages/img_1280x720/2026/12/5/186b73749b91f68d31019d1b94f95601.jpg",
-      "categories": [
-        "conflict"
-      ],
-      "relevanceScore": 7,
-      "isAnalysis": false,
-      "tags": []
-    },
-    {
-      "id": "le -1f1b89a2d711",
-      "title": "Ukraine's intelligence agents rescue soldiers on the front: 'We almost always know where Russian bombs will fall'",
-      "description": "Two combat intelligence officers in the Donetsk region explain how they exploit Russian operational security gaps to gather vital information. Although the use of AI has become widespread, the human element remains crucial in their success.",
-      "url": "https://www.lemonde.fr/en/international/article/2026/12/06/ukraine-s-intelligence-agents-rescue-soldiers-on-the-front-we-almost-always-know-where-russian-bombs-will-fall_6796297_4.html",
-      "source": "Le Monde (EN)",
-      "publishedAt": "2026-12-06T11:00:07Z",
-      "image": "https://img.lemde.fr/2026/12/01/549/0/3000/1500/644/322/60/0/93ce7c8_upload-1-h8ocyzsdgsfu-sujet-femmes-soldats-renseignement-2.jpg",
-      "categories": [
-        "conflict"
-      ],
-      "relevanceScore": 8,
       "isAnalysis": false,
       "tags": []
     },
@@ -185,22 +184,6 @@
         "conflict"
       ],
       "relevanceScore": 3,
-      "isAnalysis": false,
-      "tags": []
-    },
-    {
-      "id": "un -9ad70468335c",
-      "title": "Libyan rights defender and four other ‘extraordinary individuals’ receive Nansen Refugee Award",
-      "description": "A Libyan human rights defender who has spent more than a decade advocating for refugees and asylum seekers and a doctor providing lifesaving care on the Thailand-Myanmar border are among the winners of the 2026 UN refugee agency Nansen Refugee Award, announced on Friday in Geneva.",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1168931",
-      "source": "UN News",
-      "publishedAt": "2026-12-04T12:00:00Z",
-      "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/01-12-2026-UNHCR-Tarek-Lamloum-01.jpg/image560x340cropped.jpg",
-      "categories": [
-        "conflict",
-        "humanitarian"
-      ],
-      "relevanceScore": 8,
       "isAnalysis": false,
       "tags": []
     }

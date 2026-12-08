@@ -1,17 +1,17 @@
 {
-  "updated": "2026-12-07T14:48:53Z",
+  "updated": "2026-12-08T04:02:45Z",
   "source": "Public RSS — international outlets (strict filter)",
-  "feedsOk": 12,
+  "feedsOk": 13,
   "feedsTotal": 15,
   "items": [
     {
-      "id": "un -c6643b4331c0",
-      "title": "Guterres: International humanitarian law under serious attack worldwide",
-      "description": "The spike in civilian killings, destroyed hospitals and schools, the use of hunger as a weapon and blocking humanitarian aid are signs of a serious attack on international humanitarian law, UN Secretary-General António Guterres said on Monday.",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1168944",
-      "source": "UN News",
-      "publishedAt": "2026-12-07T12:00:00Z",
-      "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/11/25-11-2026_Ziad_Gaza_Widows_1.jpg/image560x340cropped.jpg",
+      "id": "nik-1b4d9d1fdaa4",
+      "title": "ICC faces stark choice between principle and survival as US sanctions loom",
+      "description": "",
+      "url": "https://asia.nikkei.com/politics/international-relations/icc-faces-stark-choice-between-principle-and-survival-as-us-sanctions-loom",
+      "source": "Nikkei Asia",
+      "publishedAt": "2026-12-08T04:02:41Z",
+      "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fcms-image-bucket-productionv3-ap-northeast-1-a7d2.s3.ap-northeast-1.amazonaws.com%2Fimages%2F3%2F2%2F7%2F6%2F13546723-2-eng-GB%2Fc7fbdf043eec-photo_SXM2026120700014578.jpg?fit=cover&amp;gravity=faces&amp;dpr=2&amp;quality=medium&amp;source=nar-cms&amp;format=jpg&amp;width=1260&amp;height=630",
       "categories": [
         "conflict",
         "humanitarian"
@@ -21,28 +21,59 @@
       "tags": []
     },
     {
-      "id": "fra-5519064c2714",
-      "title": "Civilians join NATO for Estonia exercises amid Russian threat",
-      "description": "Pikne is Estonian for lightning and the name of the annual NATO military exercises the Baltic State leads, whose third edition is currently underway. A thousand soldiers are deployed, in a civilian area, for exercises that continue until 11 December. French and British troops are joined by members of the Estonian Defen…",
-      "url": "https://www.france24.com/en/video/20261207-civilians-join-nato-for-estonia-exercises-amid-russian-threat",
-      "source": "France24",
-      "publishedAt": "2026-12-07T11:41:45Z",
-      "image": "https://s.france24.com/media/display/c3398a7c-f22f-11f1-8dfc-bb901a9e300d/w:1024/p:16x9/EN-20261207-104040-104301-CS.jpg",
+      "id": "cs -70f243dda088",
+      "title": "No war and no peace. And Gulf Arabs are trying to make the most of it.",
+      "description": "The Gulf Arab states have been targeted by thousands of missiles and drones fired by Iran and its proxies, but residents and businesses are trying to live their lives and rebuild for as long as they can, knowing the conflict is out of their hands.",
+      "url": "https://www.csmonitor.com/World/Middle-East/2026/1207/arab-gulf-economic-resilience-iran-war-peace?icid=rss",
+      "source": "CS Monitor",
+      "publishedAt": "2026-12-07T22:21:13Z",
+      "image": "https://images.csmonitor.com/csm/2026/12/1207_OGULFSTATUS_SOUQ_WIDE.jpg?alias=standard_900x600",
       "categories": [
         "conflict"
       ],
-      "relevanceScore": 10,
+      "relevanceScore": 3,
       "isAnalysis": false,
       "tags": []
     },
     {
-      "id": "ans-f971d87f4be8",
-      "title": "Zelensky, 'la Russia mai così debole sul campo di battaglia da anni'",
-      "description": "Il presidente a Londra, 'la nostra forza al fronte dà peso a diplomazia'",
-      "url": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/07/zelensky-la-russia-mai-cosi-debole-sul-campo-di-battaglia-da-anni_4cdc4ce9-03b3-4f7f-98d5-9b858a479f3a.html",
+      "id": "fra-c52b7d86b82c",
+      "title": "Zelensky: Russia 'now at its weakest on the battlefield in years' as UK pledges long-range missiles",
+      "description": "Ukrainian President Volodymyr Zelensky said in London on Monday that Russia was \"now at its weakest on the battlefield in years\", as he urged the United States to put pressure on Moscow to end the war. UK Prime Minister Andy Burnham announced that a new delivery of British-made Storm Shadow missiles would be delivered …",
+      "url": "https://www.france24.com/en/zelensky-russia-now-at-its-weakest-on-the-battlefield-in-years-as-uk-pledges-long-range-missiles",
+      "source": "France24",
+      "publishedAt": "2026-12-07T21:44:09Z",
+      "image": "https://s.france24.com/media/display/71742e50-f283-11f1-b177-bb901a9e300d/w:1024/p:16x9/EN-20261207-220348-220959-CS.jpg",
+      "categories": [
+        "conflict"
+      ],
+      "relevanceScore": 8,
+      "isAnalysis": false,
+      "tags": []
+    },
+    {
+      "id": "al -ecae778e2971",
+      "title": "Is Pakistan able to stem rising security threats in Balochistan?",
+      "description": "Questions persist over Balochistan&#039;s ability to prevent separatist violence after an attack on a major mining project.",
+      "url": "https://www.aljazeera.com/video/inside-story/2026/12/7/is-pakistan-struggling-to-contain-the-worsening-security?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "2026-12-07T20:07:33Z",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796672082.jpg?resize=1920%2C1080&amp;quality=80",
+      "categories": [
+        "conflict",
+        "analysis"
+      ],
+      "relevanceScore": 6,
+      "isAnalysis": true,
+      "tags": []
+    },
+    {
+      "id": "ans-92eb0d801579",
+      "title": "Channel 12, 'Trump si è rifiutato di rispondere ad una telefonata di Netanyahu'",
+      "description": "'E non ha intenzione di riprendere la guerra all'Iran a breve'",
+      "url": "https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/07/channel-12-trump-si-e-rifiutato-di-rispondere-ad-una-telefonata-di-netanyahu_3af0dc5c-02d0-4ab7-ab0b-e5a2c6b07081.html",
       "source": "ANSA",
-      "publishedAt": "2026-12-07T11:40:17Z",
-      "image": "https://www.ansa.it/webimages/img_1280x720/2026/12/7/aae06f789165332f179543bf79814e91.jpg",
+      "publishedAt": "2026-12-07T19:34:59Z",
+      "image": "https://www.ansa.it/webimages/img_1280x720/2026/7/28/43f5214a5d062291d7f266d3467f6bdf.jpg",
       "categories": [
         "conflict"
       ],
@@ -51,17 +82,65 @@
       "tags": []
     },
     {
-      "id": "al -7ec223a641ae",
-      "title": "Israeli air strike in Gaza kills at least two Palestinians",
-      "description": "Gaza Civil Defence recovers two bodies after latest Israeli air strike, despite an ongoing &#039;ceasefire&#039; agreement.",
-      "url": "https://www.aljazeera.com/news/2026/12/7/israeli-air-strike-in-gaza-kills-at-least-two-palestinians?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "2026-12-07T10:02:39Z",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b166d798d24-1796631929.jpg?resize=1920%2C1440",
+      "id": "deu-0be5003df84a",
+      "title": "Will Balochistan militancy harm Pakistan's foreign investment push?",
+      "description": "Pakistani authorities want to attract more investors to mining and infrastructure projects, but a recent militant attack has provided a grim reminder of security risks.",
+      "url": "https://www.dw.com/en/will-balochistan-militancy-harm-pakistan-s-foreign-investment-push/a-80161468?maca=en-rss-en-world-4025-rdf",
+      "source": "Deutsche Welle",
+      "publishedAt": "2026-12-07T15:54:00Z",
+      "image": "https://static.dw.com/image/62562102_6.jpg",
+      "categories": [
+        "conflict",
+        "analysis"
+      ],
+      "relevanceScore": 6,
+      "isAnalysis": true,
+      "tags": []
+    },
+    {
+      "id": "le -49592b39605f",
+      "title": "Arrest of 15 French nationals sheds light on DRC's booming private security industry",
+      "description": "The French nationals, who include former members of the French Foreign Legion, were operating in the Democratic Republic of Congo's mining sector. As first reported by investigative site Africa Intelligence, they were working for a Kazakh company as a private security force, a growing practice in the war-torn country.",
+      "url": "https://www.lemonde.fr/en/le-monde-africa/article/2026/12/07/arrest-of-15-french-nationals-sheds-light-on-drc-s-booming-private-security-industry_6797749_124.html",
+      "source": "Le Monde (EN)",
+      "publishedAt": "2026-12-07T15:36:35Z",
+      "image": "https://img.lemde.fr/2026/12/02/432/0/5184/2592/644/322/60/0/3e57996_ftp-1-610xtqqn3aug-2026-12-02t143905z-229895340-rc2qzoatwh9h-rtrmadp-3-congo-mining.JPG",
+      "categories": [
+        "conflict",
+        "humanitarian"
+      ],
+      "relevanceScore": 4,
+      "isAnalysis": false,
+      "tags": []
+    },
+    {
+      "id": "kyi-3e0e95369f1f",
+      "title": "Kremlin Disputes CIA Chief’s Assessment That Russia Is Stalled in Ukraine",
+      "description": "The CIA assessed that Russia’s war against Ukraine has reached a strategic stalemate, with Moscow absorbing heavy losses for small gains. Director John Ratcliffe said Russian troops were being killed at six to eight times the Ukrainian rate. He said President Vladimir Putin could face pressure to negotiate by spring if…",
+      "url": "https://www.kyivpost.com/post/92291",
+      "source": "Kyiv Post",
+      "publishedAt": "2026-12-07T15:29:15Z",
+      "image": "https://static.kyivpost.com/storage/2026/11/14/ae5db7d0a17fe7b6f0fb13434d15d02f.jpg?w=640&q=90&f=jpg",
       "categories": [
         "conflict"
       ],
-      "relevanceScore": 7,
+      "relevanceScore": 12,
+      "isAnalysis": false,
+      "tags": []
+    },
+    {
+      "id": "un -6c779179c9c1",
+      "title": "Live: Myanmar crisis in the spotlight",
+      "description": "The historic ruling by the International Court of Justice (ICJ) in the Rohingya genocide case is now a test of the Security Council’s ability to act collectively, the UN Special Envoy on Myanmar told members of the Security Council on Monday.",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168947",
+      "source": "UN News",
+      "publishedAt": "2026-12-07T12:00:00Z",
+      "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/21-05-2026-WFP-Myanmar-01.jpg/image560x340cropped.jpg",
+      "categories": [
+        "conflict",
+        "humanitarian"
+      ],
+      "relevanceScore": 6,
       "isAnalysis": false,
       "tags": []
     },
@@ -96,21 +175,6 @@
       "tags": []
     },
     {
-      "id": "kyi-46629c03eef3",
-      "title": "Zelensky Urges Trump to Change Tactics on Putin and Force Peace Talks",
-      "description": "President Volodymyr Zelensky has called on US President Donald Trump in an interview with Newsmax to change his negotiating tactics toward Russian President Vladimir Putin and compel Moscow to enter peace talks in any format. Warning that Washington’s conciliatory tone has never worked with Putin, Zelensky has noted th…",
-      "url": "https://www.kyivpost.com/post/92187",
-      "source": "Kyiv Post",
-      "publishedAt": "2026-12-06T10:04:00Z",
-      "image": "https://static.kyivpost.com/storage/2026/10/21/8ebbb6708d25c589ea848aad90760eac.jpg?w=640&q=90&f=jpg",
-      "categories": [
-        "conflict"
-      ],
-      "relevanceScore": 12,
-      "isAnalysis": false,
-      "tags": []
-    },
-    {
       "id": "the-dd6aaeb5e712",
       "title": "UK prosecution of ousted Myanmar ambassador ‘undermines’ ICJ genocide ruling",
       "description": "Ed Miliband urged to drop case against Kyaw Zwar Minn who refused to vacate London residence after backing Aung San Suu Kyi during 2021 military coupThe UK’s prosecution of Myanmar’s ousted ambassador “undermines” sanctions and a recent judgment by the world’s highest court that found the south-east Asia country guilty…",
@@ -123,36 +187,6 @@
         "humanitarian"
       ],
       "relevanceScore": 12,
-      "isAnalysis": false,
-      "tags": []
-    },
-    {
-      "id": "bbc-2e85b3299bc6",
-      "title": "Three foreigners among eight killed in militant attack on Pakistan mine",
-      "description": "Dozens more were held hostage in the attack on the Reko Diq mining project in Balochistan.",
-      "url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "publishedAt": "2026-12-06T03:21:21Z",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/76ff/live/e20020f0-f082-11f1-9b2c-21ae2dafa001.png",
-      "categories": [
-        "conflict"
-      ],
-      "relevanceScore": 9,
-      "isAnalysis": false,
-      "tags": []
-    },
-    {
-      "id": "deu-2a96dd764eb0",
-      "title": "Pakistan: 3 foreign nationals among 8 killed in mine attack",
-      "description": "Five Pakistanis, an Australian and two South Africans were killed when militants seized a mining project in Balochistan province. A Pakistani soldier also died in a firefight as security forces killed all seven gunmen.",
-      "url": "https://www.dw.com/en/pakistan-3-foreign-nationals-among-8-killed-in-mine-attack/a-80147501?maca=en-rss-en-world-4025-rdf",
-      "source": "Deutsche Welle",
-      "publishedAt": "2026-12-05T20:01:00Z",
-      "image": "https://static.dw.com/image/76301867_6.jpg",
-      "categories": [
-        "conflict"
-      ],
-      "relevanceScore": 6,
       "isAnalysis": false,
       "tags": []
     },
@@ -170,21 +204,6 @@
       ],
       "relevanceScore": 15,
       "isAnalysis": true,
-      "tags": []
-    },
-    {
-      "id": "cs -c65dec1a2c88",
-      "title": "With Middle East in turmoil, regional power Turkey revises its aspirations",
-      "description": "The regional shake-up in the Middle East, the Iran war especially, is testing middle power Turkey and forcing it to engage in new security calculations, prompting it to join a mutual defense pact with Saudi Arabia and Pakistan.",
-      "url": "https://www.csmonitor.com/World/Middle-East/2026/1204/turkey-erdogan-regional-power-leadership-iran?icid=rss",
-      "source": "CS Monitor",
-      "publishedAt": "2026-12-04T21:31:04Z",
-      "image": "https://images.csmonitor.com/csm/2026/12/1204_OTURKEY_security.jpg?alias=standard_900x600",
-      "categories": [
-        "conflict"
-      ],
-      "relevanceScore": 3,
-      "isAnalysis": false,
       "tags": []
     }
   ]

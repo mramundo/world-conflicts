@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T16:19:32Z",
+  "updated": "2026-12-09T02:18:42Z",
   "source": "curated seed + live Wikipedia infobox scrape + news cross-reference",
   "wikipediaListRevision": "2026-12-07T18:27:24Z",
   "items": [
@@ -24,7 +24,7 @@
       "wikipediaPage": "Russo-Ukrainian_War",
       "lastUpdate": "2026-12-08",
       "wikipediaRevision": "2026-12-08T11:03:34Z",
-      "recentNewsCount": 7
+      "recentNewsCount": 5
     },
     {
       "id": "il-ps",
@@ -47,7 +47,7 @@
       "wikipediaPage": "Gaza_war",
       "lastUpdate": "2026-12-07",
       "wikipediaRevision": "2026-12-07T12:35:23Z",
-      "recentNewsCount": 1
+      "recentNewsCount": 0
     },
     {
       "id": "sd-war",
@@ -89,7 +89,7 @@
       ],
       "wikipediaPage": "Myanmar_civil_war_(2021%E2%80%93present)",
       "lastUpdate": "2026-04-21",
-      "recentNewsCount": 2
+      "recentNewsCount": 1
     },
     {
       "id": "ye-war",
@@ -111,7 +111,7 @@
       ],
       "wikipediaPage": "Yemeni_civil_war_(2014%E2%80%93present)",
       "lastUpdate": "2026-04-21",
-      "recentNewsCount": 0
+      "recentNewsCount": 1
     },
     {
       "id": "sy-war",
@@ -131,10 +131,10 @@
         "Post-transition"
       ],
       "wikipediaPage": "Syrian_civil_war",
-      "lastUpdate": "2026-12-02",
+      "lastUpdate": "2026-12-08",
       "casualtiesSource": "wikipedia",
-      "wikipediaRevision": "2026-12-02T17:07:00Z",
-      "recentNewsCount": 0
+      "wikipediaRevision": "2026-12-08T20:57:16Z",
+      "recentNewsCount": 1
     },
     {
       "id": "cd-east",
@@ -290,9 +290,9 @@
         "Terrorism"
       ],
       "wikipediaPage": "Republican_insurgency_in_Afghanistan",
-      "lastUpdate": "2026-12-07",
+      "lastUpdate": "2026-12-08",
       "casualtiesSource": "wikipedia",
-      "wikipediaRevision": "2026-12-07T17:50:59Z",
+      "wikipediaRevision": "2026-12-08T17:14:22Z",
       "recentNewsCount": 0
     },
     {
@@ -428,7 +428,7 @@
       "wikipediaPage": "Red_Sea_crisis",
       "lastUpdate": "2026-11-26",
       "wikipediaRevision": "2026-11-26T12:48:24Z",
-      "recentNewsCount": 0
+      "recentNewsCount": 1
     },
     {
       "id": "wb-isr",
@@ -449,7 +449,7 @@
       ],
       "wikipediaPage": "2023%E2%80%93present_Israeli_invasion_of_the_West_Bank",
       "lastUpdate": "2026-04-21",
-      "recentNewsCount": 1
+      "recentNewsCount": 0
     }
   ]
 }

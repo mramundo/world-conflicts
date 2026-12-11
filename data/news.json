@@ -1,99 +1,130 @@
 {
-  "updated": "2026-12-10T23:47:53Z",
+  "updated": "2026-12-11T14:03:57Z",
   "source": "Public RSS — international outlets (strict filter)",
-  "feedsOk": 14,
+  "feedsOk": 13,
   "feedsTotal": 15,
   "items": [
     {
-      "id": "nik-1b4d9d1fdaa4",
-      "title": "ICC faces stark choice between principle and survival as US sanctions loom",
+      "id": "nik-aa29526efa69",
+      "title": "Trump says US will extend China trade truce ahead of Xi meeting",
       "description": "",
-      "url": "https://asia.nikkei.com/politics/international-relations/icc-faces-stark-choice-between-principle-and-survival-as-us-sanctions-loom",
+      "url": "https://asia.nikkei.com/politics/international-relations/us-china-tensions/trump-says-us-will-extend-china-trade-truce-ahead-of-xi-meeting",
       "source": "Nikkei Asia",
-      "publishedAt": "2026-12-10T23:47:49Z",
-      "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fcms-image-bucket-productionv3-ap-northeast-1-a7d2.s3.ap-northeast-1.amazonaws.com%2Fimages%2F3%2F2%2F7%2F6%2F13546723-2-eng-GB%2Fc7fbdf043eec-photo_SXM2026120700014578.jpg?fit=cover&amp;gravity=faces&amp;dpr=2&amp;quality=medium&amp;source=nar-cms&amp;format=jpg&amp;width=1260&amp;height=630",
+      "publishedAt": "2026-12-11T14:03:54Z",
+      "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fcms-image-bucket-productionv3-ap-northeast-1-a7d2.s3.ap-northeast-1.amazonaws.com%2Fimages%2F3%2F8%2F4%2F5%2F13565483-1-eng-GB%2Fe4c6b7175a62-2026-12-10T142321Z_1098415015_RC225PAGKJ0D_RTRMADP_3_USA-TRUMP.JPG?fit=cover&amp;gravity=faces&amp;dpr=2&amp;quality=medium&amp;source=nar-cms&amp;format=jpg&amp;width=1260&amp;height=630",
       "categories": [
-        "conflict",
-        "humanitarian"
+        "conflict"
+      ],
+      "relevanceScore": 3,
+      "isAnalysis": false,
+      "tags": []
+    },
+    {
+      "id": "bbc-ca9a7cd206d4",
+      "title": "Car bomb kills three senior Ukrainian military figures in centre of Kyiv",
+      "description": "Sources tell the BBC that Brig Gen Serhi Sirchenko was killed and the bombing is being classed as a \"terrorist act\".",
+      "url": "https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "publishedAt": "2026-12-11T14:01:33Z",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/fa6a/live/f070aa50-f56a-11f1-9834-4106e3e29939.png",
+      "categories": [
+        "conflict"
+      ],
+      "relevanceScore": 7,
+      "isAnalysis": false,
+      "tags": []
+    },
+    {
+      "id": "ans-06606981667d",
+      "title": "Media, 'generale ucraino ucciso nell'attentato con autobomba a Kiev'",
+      "description": "Bbc: 'E' il vicecomandante del Comando operativo \"Nord\" Serhi Sirchenko'",
+      "url": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/11/media-generale-ucraino-ucciso-nellattentato-con-autobomba-a-kiev_64878ee7-b1ae-44bc-a235-8e8be4e077e3.html",
+      "source": "ANSA",
+      "publishedAt": "2026-12-11T13:43:32Z",
+      "image": "https://www.ansa.it/webimages/img_1280x720/2026/12/2/226a263430086c6b4134d5221d818064.jpg",
+      "categories": [
+        "conflict"
       ],
       "relevanceScore": 4,
       "isAnalysis": false,
       "tags": []
     },
     {
-      "id": "al -1ca49d9a9b24",
-      "title": "US ends temporary legal status for Lebanon despite ongoing Israeli invasion",
-      "description": "Trump administration ends Temporary Protected Status that allowed Lebanese citizens to remain in US amid war.",
-      "url": "https://www.aljazeera.com/news/2026/12/10/us-ends-temporary-legal-status-for-lebanon-despite-ongoing-israeli-invasion?traffic_source=rss",
+      "id": "al -b427393c530e",
+      "title": "Battle against armed gangs leaves Haitian neighbourhood under siege",
+      "description": "Residents are trapped in Port-au-Prince&#039;s Carrefour as troops battle armed gangs.",
+      "url": "https://www.aljazeera.com/news/2026/12/11/battle-against-armed-gangs-leaves-haitian-neighbourhood-under-siege?traffic_source=rss",
       "source": "Al Jazeera",
-      "publishedAt": "2026-12-10T21:23:28Z",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b1b047604cb-1796932726.jpg?resize=1920%2C1440",
+      "publishedAt": "2026-12-11T08:27:52Z",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b1b9de78184-1796972007.jpg?resize=1920%2C1440",
       "categories": [
         "conflict"
       ],
-      "relevanceScore": 6,
+      "relevanceScore": 10,
       "isAnalysis": false,
       "tags": []
     },
     {
-      "id": "le -6d59c127251d",
-      "title": "Zelensky says Russia plans to station 40,000 troops in Kaliningrad exclave",
-      "description": "Ukrainian President Volodymyr Zelensky cited intelligence sources on Thursday as he warned about deployment to the Russian territory, which is nestled between Poland and Lithuania. Russian leader Vladimir Putin earlier evoked boosting the military presence in the exclave for defensive purposes.",
-      "url": "https://www.lemonde.fr/en/international/article/2026/12/10/zelensky-says-russia-plans-to-station-40-000-troops-in-kaliningrad-exclave_6800521_4.html",
-      "source": "Le Monde (EN)",
-      "publishedAt": "2026-12-10T17:05:31Z",
-      "image": "https://img.lemde.fr/2026/12/10/684/0/8192/4096/644/322/60/0/c8cdbef_upload-1-7amawtbrhccv-c8cdbef-upload-1-p63ivfct92de-afp-20260821-c67l49e-v1-highres-polandgermanydefence.jpg",
-      "categories": [
-        "conflict"
-      ],
-      "relevanceScore": 5,
-      "isAnalysis": false,
-      "tags": []
-    },
-    {
-      "id": "fra-ed6698f4368a",
-      "title": "Putin takes questions on Ukraine war at annual press conference and phone-in",
-      "description": "President Vladimir Putin boasted at a nationally televised news conference Thursday that Russia has far more battlefield nuclear weapons than NATO and claimed his forces are making gains in Ukraine, even as the nearly five-year conflict takes an increasing toll on the Russian economy. The 74-year-old Putin, who has led…",
-      "url": "https://www.france24.com/en/video/20261210-putin-takes-questions-on-ukraine-war-at-annual-press-conference-and-phone-in",
-      "source": "France24",
-      "publishedAt": "2026-12-10T16:00:55Z",
-      "image": "https://s.france24.com/media/display/8ac17088-f4af-11f1-908a-f7e012e49acf/w:1024/p:16x9/EN-20261210-151849-152057-CS.jpg",
-      "categories": [
-        "conflict"
-      ],
-      "relevanceScore": 8,
-      "isAnalysis": false,
-      "tags": []
-    },
-    {
-      "id": "the-f8f84086c2be",
-      "title": "Weaponisation of hunger in Sudan war is ‘affront to humanity’, says UK minister",
-      "description": "Africa minister Kirsty McNeill says report shows hunger has become ‘a deliberate tactic inflicted on innocent civilians’The use of starvation as a weapon of war in Sudan is “an affront to our shared humanity”, the UK’s Africa minister, Kirsty McNeill, has said after studying a report on the conflict.The investigation b…",
-      "url": "https://www.theguardian.com/world/2026/dec/10/starvation-used-as-a-weapon-of-war-in-sudan-investigators",
+      "id": "the-d66a3977d739",
+      "title": "Colombian president says 20 Farc dissidents killed in airstrike on camp",
+      "description": "Deadly strike comes a day after De la Espriella survived what he said was an attempted drone attack on his helicopterColombian president Abelardo de la Espriella said a “devastating” government airstrike has killed 20 Farc dissidents who were working with the country’s largest drug cartel.The operation – dubbed “Dunkir…",
+      "url": "https://www.theguardian.com/world/2026/dec/11/colombia-20-farc-dissidents-killed-airstrike-camp",
       "source": "The Guardian",
-      "publishedAt": "2026-12-10T12:00:27Z",
-      "image": "https://i.guim.co.uk/img/media/06a019b5803421bb2731f707928db52e142e6fdd/244_0_4850_3880/master/4850.jpg?width=140&quality=85&auto=format&fit=max&s=eb5b2dc7ac7b0ba93b99717e6fd5f0cb",
+      "publishedAt": "2026-12-11T06:23:16Z",
+      "image": "https://i.guim.co.uk/img/media/c43c9b87a7d86a6c05530ef92c7d8d63fea20331/439_0_3743_2994/master/3743.jpg?width=140&quality=85&auto=format&fit=max&s=0b4c8ac79742965fd3748296f8cacdc0",
       "categories": [
-        "conflict",
-        "humanitarian"
+        "conflict"
       ],
       "relevanceScore": 11,
       "isAnalysis": false,
       "tags": []
     },
     {
-      "id": "ans-4bdcf77d9fe3",
-      "title": "Zelensky in testa alla classifica di Politico 2027, è il bastione dell'Europa",
-      "description": "Da lui dipende l'esito della guerra. Poi Leone XIV e Le Pen, Meloni settima",
-      "url": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/10/zelensky-in-testa-alla-classifica-di-politico-2027-e-il-bastione-delleuropa_6d86ccd3-dbe9-47f9-9920-208cf4848a38.html",
-      "source": "ANSA",
-      "publishedAt": "2026-12-10T11:04:24Z",
-      "image": "https://www.ansa.it/webimages/img_1280x720/2026/12/10/88b7763e34df1853e331b7bb0e8f57f8.jpg",
+      "id": "le -2fe6f1a0edaf",
+      "title": "Eisenkot's mission of reconciliation as Israeli PM: 'We cannot change the past, and we cannot erase the pain of the war. But we can write the future'",
+      "description": "Sworn in on Thursday evening, Benjamin Netanyahu's successor intends to restore the rule of law and prioritize diplomacy to restore Israel's international credibility. The former military chief of staff also delivered an inclusive message to Arab Israelis.",
+      "url": "https://www.lemonde.fr/en/international/article/2026/12/11/we-cannot-change-the-past-and-we-cannot-erase-the-pain-of-the-war-but-we-can-write-the-future-gadi-eisenkot-s-mission-to-repair-as-israel-s-15th-prime-minister_6800920_4.html",
+      "source": "Le Monde (EN)",
+      "publishedAt": "2026-12-11T03:03:05Z",
+      "image": "https://img.lemde.fr/2026/12/10/451/0/6000/3000/644/322/60/0/624e940_ftp-1-lid5u469v6v5-2026-12-10t162131z-713731354-rc225padxtf1-rtrmadp-3-israel-politics.JPG",
       "categories": [
-        "conflict"
+        "conflict",
+        "humanitarian"
       ],
-      "relevanceScore": 4,
+      "relevanceScore": 5,
       "isAnalysis": false,
+      "tags": []
+    },
+    {
+      "id": "un -2af3f264848a",
+      "title": "World News in Brief: Deadly floods in Gaza, human rights under attack, famine risk in Yemen",
+      "description": "More people in Gaza are being killed, injured and displaced as heavy rain continues to batter the territory, where many are living in unsafe conditions amid severely damaged infrastructure. The warning issued on Thursday by the UN Office for the Coordination of Humanitarian Affairs (OCHA) follows the collapse of six st…",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168981",
+      "source": "UN News",
+      "publishedAt": "2026-12-10T12:00:00Z",
+      "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/10-12-2026-UNDP-Gaza-collapse.jpg/image560x340cropped.jpg",
+      "categories": [
+        "conflict",
+        "humanitarian"
+      ],
+      "relevanceScore": 6,
+      "isAnalysis": false,
+      "tags": []
+    },
+    {
+      "id": "deu-a078757225f5",
+      "title": "How Russia's war against Ukraine is changing life in Kaliningrad",
+      "description": "Kaliningrad was long thought of as the most \"European\" part of Russia. But since Russia's full-scale invasion of Ukraine, it's become increasingly isolated. On social media, residents talk of fear and financial woes.",
+      "url": "https://www.dw.com/en/how-russia-s-war-against-ukraine-is-changing-life-in-kaliningrad/a-80183619?maca=en-rss-en-world-4025-rdf",
+      "source": "Deutsche Welle",
+      "publishedAt": "2026-12-10T05:46:00Z",
+      "image": "https://static.dw.com/image/80186694_6.jpg",
+      "categories": [
+        "conflict",
+        "analysis"
+      ],
+      "relevanceScore": 10,
+      "isAnalysis": true,
       "tags": []
     },
     {
@@ -112,33 +143,17 @@
       "tags": []
     },
     {
-      "id": "deu-ddc88c5a6f5c",
-      "title": "Rohingya fear return to Myanmar as Malaysia ramps up deportations",
-      "description": "Even after an ICJ genocide ruling, Malaysia says it plans on sending nearly 6,800 refugees back to war-torn Myanmar. The persecuted Rohingya minority say they face danger if forced to return.",
-      "url": "https://www.dw.com/en/rohingya-fear-return-to-myanmar-as-malaysia-ramps-up-deportations/a-80181444?maca=en-rss-en-world-4025-rdf",
-      "source": "Deutsche Welle",
-      "publishedAt": "2026-12-09T14:31:00Z",
-      "image": "https://static.dw.com/image/80163333_6.jpg",
-      "categories": [
-        "conflict",
-        "humanitarian"
-      ],
-      "relevanceScore": 12,
-      "isAnalysis": false,
-      "tags": []
-    },
-    {
-      "id": "the-2d8e974ae44d",
-      "title": "8 People Killed in ‘Major’ Ukrainian Strike on Taganrog, Officials Say",
+      "id": "the-baac7d6bce76",
+      "title": "Death Toll From Ukrainian Strike on Taganrog Rises to 14, Governor Says",
       "description": "Governor Yury Slyusar described the attack as a “tragedy,” though the extent of the casualties and damage was not immediately known.",
-      "url": "https://www.themoscowtimes.com/2026/12/09/8-people-killed-in-major-ukrainian-strike-on-taganrog-officials-say-a812486",
+      "url": "https://www.themoscowtimes.com/2026/12/09/death-toll-from-ukrainian-strike-on-taganrog-rises-to-14-governor-says-a812486",
       "source": "The Moscow Times",
       "publishedAt": "2026-12-09T12:29:20Z",
       "image": "https://static.themoscowtimes.com/image/article_1360/72/w9czd44mw0q2dsvtx4hrivmhxmu7epq8.jpg",
       "categories": [
         "conflict"
       ],
-      "relevanceScore": 9,
+      "relevanceScore": 6,
       "isAnalysis": false,
       "tags": []
     },
@@ -156,21 +171,6 @@
       ],
       "relevanceScore": 13,
       "isAnalysis": true,
-      "tags": []
-    },
-    {
-      "id": "bbc-4de71e58e8cf",
-      "title": "Houthi projectile hits Riyadh skyscraper injuring at least 13, Saudi officials say",
-      "description": "Yemen's Iran-backed Houthi rebels warned they were preparing to strike the Kingdom Tower before the attack on Tuesday night.",
-      "url": "https://www.bbc.co.uk/news/articles/cr782q4gv2glo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "publishedAt": "2026-12-09T10:33:42Z",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/de4a/live/d97abd90-f3c6-11f1-8195-9b194497d3ab.jpg",
-      "categories": [
-        "conflict"
-      ],
-      "relevanceScore": 7,
-      "isAnalysis": false,
       "tags": []
     },
     {
@@ -201,22 +201,6 @@
         "humanitarian"
       ],
       "relevanceScore": 4,
-      "isAnalysis": false,
-      "tags": []
-    },
-    {
-      "id": "un -f95daaa7986e",
-      "title": "Nearly 4 million Syrians return home two years after political transition",
-      "description": "Nearly 4 million Syrian refugees and internally displaced people have returned home in the two years since the political transition in the country, the UN refugee agency (UNHCR) said on Tuesday, calling for sustained international support as humanitarian funding falls short.",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1168961",
-      "source": "UN News",
-      "publishedAt": "2026-12-08T12:00:00Z",
-      "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/12/08-12-2026-UNHCR-Syria.jpg/image560x340cropped.jpg",
-      "categories": [
-        "conflict",
-        "humanitarian"
-      ],
-      "relevanceScore": 10,
       "isAnalysis": false,
       "tags": []
     }

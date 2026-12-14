@@ -1,17 +1,32 @@
 {
-  "updated": "2026-12-13T12:12:05Z",
+  "updated": "2026-12-14T04:10:00Z",
   "source": "Public RSS — international outlets (strict filter)",
-  "feedsOk": 10,
+  "feedsOk": 12,
   "feedsTotal": 15,
   "items": [
     {
-      "id": "ans-c99d4d013968",
-      "title": "Zelensky, Putin impedisce la pace, leader al G20 non dimentichino ovvia verità",
-      "description": "'Se ne ricordino quando prendono decisioni su Kiev o accolgono calorosamente Mosca'",
-      "url": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/13/zelensky-putin-impedisce-la-pace-leader-al-g20-non-dimentichino-ovvia-verita_b906a7df-29f0-41ac-ada0-1ee0899b1a27.html",
-      "source": "ANSA",
-      "publishedAt": "2026-12-13T10:48:37Z",
-      "image": "https://www.ansa.it/webimages/img_1280x720/2026/12/13/cd2c262dda09556b750bd379b2f04532.jpg",
+      "id": "al -454c9374804d",
+      "title": "Iran war live: IRGC claims Kuwait attack; Trump says US may go on offensive",
+      "description": "IRGC claims attack on Kuwait airbase, says it targeted a US drone centre supporting &#039;oil smuggling&#039; in Hormuz Strait.",
+      "url": "https://www.aljazeera.com/news/liveblog/2026/12/14/iran-war-live-araghchi-urges-talks-houthis-fire-four-missiles-at-marib?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "2026-12-14T00:00:00Z",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/AFP__20261212__E2BK6G9__v1__HighRes__IranUsIsraelWarDailyLife-1797205605.jpg?resize=1920%2C1440",
+      "categories": [
+        "conflict"
+      ],
+      "relevanceScore": 10,
+      "isAnalysis": false,
+      "tags": []
+    },
+    {
+      "id": "npr-4ad7460ac2e3",
+      "title": "Explosions and bombs in Rome stoke fear of criminal turf war in Italy's capital",
+      "description": "A wave of homemade bombings is shaking Rome's working-class neighborhoods, raising fears of a turf war among rival crime groups and exposing deeper social problems fueling the violence.",
+      "url": "https://www.npr.org/2026/12/13/nx-s1-6070533/explosions-and-bombs-in-rome-stoke-fear-of-criminal-turf-war-in-italys-capital",
+      "source": "NPR World",
+      "publishedAt": "2026-12-13T22:01:47Z",
+      "image": "https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=nx-s1-6070533",
       "categories": [
         "conflict"
       ],
@@ -20,19 +35,33 @@
       "tags": []
     },
     {
-      "id": "al -66826358e699",
-      "title": "What the Houthis really want",
-      "description": "The ideology of the group reveals its endgame in the Yemen war.",
-      "url": "https://www.aljazeera.com/opinions/2026/12/13/what-the-houthis-really-want?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "2026-12-13T06:28:21Z",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-12T092923Z_1315699524_RC276PA0JEKZ_RTRMADP_3_IRAN-CRISIS-YEMEN-SAUDI-PROTEST-1797117295.jpg?resize=1920%2C1440",
+      "id": "ans-5d2077f66f81",
+      "title": "Fonti Ue, 'Costa resterà nella sala per Putin, condannerà la guerra'",
+      "description": "A Miami in serata gli E5 si coordineranno a livello di sherpa",
+      "url": "https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/13/fonti-ue-costa-restera-nella-sala-per-putin-condannera-la-guerra_d275effb-e020-4104-9add-e6bc526e355b.html",
+      "source": "ANSA",
+      "publishedAt": "2026-12-13T19:05:17Z",
+      "image": "https://www.ansa.it/webimages/img_1280x720/2026/12/13/ccc6ff246a1d04fc9349b32d4097fd51.jpg",
       "categories": [
-        "conflict",
-        "analysis"
+        "conflict"
       ],
-      "relevanceScore": 8,
-      "isAnalysis": true,
+      "relevanceScore": 4,
+      "isAnalysis": false,
+      "tags": []
+    },
+    {
+      "id": "fra-c5f84b45f88e",
+      "title": "Israel to probe October 7 failures",
+      "description": "Israeli Prime Minister Gadi Eisenkot says his new government will launch an inquiry into the security failures that led to the Hamas attacks of October 7. He plans to put the proposal to a vote at Monday’s cabinet meeting. His coalition partners had pledged to establish a state commission of inquiry within two weeks of…",
+      "url": "https://www.france24.com/en/israel-to-probe-october-7-failures",
+      "source": "France24",
+      "publishedAt": "2026-12-13T13:46:15Z",
+      "image": "https://s.france24.com/media/display/fa8ed71a-f6f9-11f1-b83e-250d84a13695/w:1024/p:16x9/EN-20261213-140308-140357-CS.jpg",
+      "categories": [
+        "conflict"
+      ],
+      "relevanceScore": 5,
+      "isAnalysis": false,
       "tags": []
     },
     {

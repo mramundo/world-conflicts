@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14T04:10:09Z",
+  "updated": "2026-12-14T22:01:39Z",
   "source": "curated seed + live Wikipedia infobox scrape + news cross-reference",
   "wikipediaListRevision": "2026-12-13T04:37:38Z",
   "items": [
@@ -22,9 +22,9 @@
         "Interstate conflict"
       ],
       "wikipediaPage": "Russo-Ukrainian_War",
-      "lastUpdate": "2026-12-13",
-      "wikipediaRevision": "2026-12-13T07:59:47Z",
-      "recentNewsCount": 5
+      "lastUpdate": "2026-12-14",
+      "wikipediaRevision": "2026-12-14T09:26:16Z",
+      "recentNewsCount": 7
     },
     {
       "id": "il-ps",
@@ -46,8 +46,8 @@
       ],
       "wikipediaPage": "Gaza_war",
       "lastUpdate": "2026-12-14",
-      "wikipediaRevision": "2026-12-14T03:37:31Z",
-      "recentNewsCount": 2
+      "wikipediaRevision": "2026-12-14T11:12:44Z",
+      "recentNewsCount": 3
     },
     {
       "id": "sd-war",
@@ -247,8 +247,8 @@
         "Crime war"
       ],
       "wikipediaPage": "Mexican_drug_war",
-      "lastUpdate": "2026-12-13",
-      "wikipediaRevision": "2026-12-13T00:51:46Z",
+      "lastUpdate": "2026-12-14",
+      "wikipediaRevision": "2026-12-14T09:01:15Z",
       "recentNewsCount": 0
     },
     {
@@ -290,9 +290,9 @@
         "Terrorism"
       ],
       "wikipediaPage": "Republican_insurgency_in_Afghanistan",
-      "lastUpdate": "2026-12-11",
+      "lastUpdate": "2026-12-14",
       "casualtiesSource": "wikipedia",
-      "wikipediaRevision": "2026-12-11T13:24:30Z",
+      "wikipediaRevision": "2026-12-14T17:26:16Z",
       "recentNewsCount": 0
     },
     {
@@ -316,7 +316,7 @@
       ],
       "wikipediaPage": "Iran%E2%80%93Israel_proxy_conflict",
       "lastUpdate": "2026-04-21",
-      "recentNewsCount": 3
+      "recentNewsCount": 4
     },
     {
       "id": "et-am",
@@ -358,9 +358,9 @@
         "Armed groups"
       ],
       "wikipediaPage": "Colombian_conflict",
-      "lastUpdate": "2026-12-04",
-      "wikipediaRevision": "2026-12-04T09:11:52Z",
-      "recentNewsCount": 1
+      "lastUpdate": "2026-12-14",
+      "wikipediaRevision": "2026-12-14T19:26:42Z",
+      "recentNewsCount": 0
     },
     {
       "id": "ly-war",
@@ -449,7 +449,7 @@
       ],
       "wikipediaPage": "2023%E2%80%93present_Israeli_invasion_of_the_West_Bank",
       "lastUpdate": "2026-04-21",
-      "recentNewsCount": 2
+      "recentNewsCount": 3
     }
   ]
 }

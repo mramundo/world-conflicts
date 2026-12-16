@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-16T07:53:22Z",
+  "updated": "2026-12-16T18:42:15Z",
   "source": "Public RSS — international outlets (strict filter)",
-  "feedsOk": 13,
+  "feedsOk": 14,
   "feedsTotal": 15,
   "items": [
     {
@@ -10,7 +10,7 @@
       "description": "",
       "url": "https://asia.nikkei.com/business/health-care/japan-s-terumo-builds-nearly-4bn-m-a-war-chest-to-chase-rivals-medtronic-j-j",
       "source": "Nikkei Asia",
-      "publishedAt": "2026-12-16T07:53:19Z",
+      "publishedAt": "2026-12-16T18:42:10Z",
       "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fcms-image-bucket-productionv3-ap-northeast-1-a7d2.s3.ap-northeast-1.amazonaws.com%2Fimages%2F1%2F0%2F7%2F5%2F13615701-1-eng-GB%2F0a4633ae6cad-photo_SXM2026121400010404.jpg?fit=cover&amp;gravity=faces&amp;dpr=2&amp;quality=medium&amp;source=nar-cms&amp;format=jpg&amp;width=1260&amp;height=630",
       "categories": [
         "conflict"
@@ -20,8 +20,99 @@
       "tags": []
     },
     {
+      "id": "bbc-85d62c0eb5e4",
+      "title": "Two UN peacekeepers killed by Israeli artillery in southern Syria, Guterres says",
+      "description": "The Israeli military says the Nepalese peacekeepers were killed when artillery fire “inadvertently” hit a UN facility.",
+      "url": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "publishedAt": "2026-12-16T18:08:21Z",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/17a6/live/ed326f20-f963-11f1-86f1-6bc2a33d8627.jpg",
+      "categories": [
+        "conflict"
+      ],
+      "relevanceScore": 4,
+      "isAnalysis": false,
+      "tags": []
+    },
+    {
+      "id": "fra-8334d1be9c42",
+      "title": "Is Europe ready to fight a hybrid war?",
+      "description": "Acts of warfare are no longer limited to a battlefield. European countries have faced a rising wave of hybrid threats targeting their populace in recent years, including relentless cyberattacks, disinformation campaigns and attempts to influence crucial elections. What is Europe doing to defend itself in this “hybrid w…",
+      "url": "https://www.france24.com/en/video/20261216-is-europe-ready-to-fight-a-hybrid-war",
+      "source": "France24",
+      "publishedAt": "2026-12-16T18:03:29Z",
+      "image": "https://s.france24.com/media/display/f3c491f4-f979-11f1-a386-93f4f5b28d02/w:1024/p:16x9/Thumb-Hybrid-War-01.jpg",
+      "categories": [
+        "conflict",
+        "analysis"
+      ],
+      "relevanceScore": 12,
+      "isAnalysis": true,
+      "tags": []
+    },
+    {
+      "id": "the-1095e6566eac",
+      "title": "Israel ‘inadvertently’ kills two UN peacekeepers in strike in southern Syria",
+      "description": "New Israeli PM orders investigation as Syrian government condemns ‘blatant attack’ on UN siteThe Israeli military has killed two Nepalese peacekeepers and wounded 10 other UN staff after it “inadvertently” struck a UN post with artillery in southern Syria.The Israeli military said it was carrying out military operation…",
+      "url": "https://www.theguardian.com/world/2026/dec/16/israel-kills-two-un-peacekeepers-southern-syria",
+      "source": "The Guardian",
+      "publishedAt": "2026-12-16T16:58:54Z",
+      "image": "https://i.guim.co.uk/img/media/186a6d99225e05ef302212335d6f963b5290187c/150_0_5144_4115/master/5144.jpg?width=140&quality=85&auto=format&fit=max&s=a4558526fb536b89f1b2de6bbbaeb29e",
+      "categories": [
+        "conflict"
+      ],
+      "relevanceScore": 7,
+      "isAnalysis": false,
+      "tags": []
+    },
+    {
+      "id": "deu-4080715d1956",
+      "title": "Iran: How war and poverty are militarizing classrooms",
+      "description": "As Iranian state TV airs weapons tutorials and firearms booths appear at pro-government rallies, parents and teachers warn that authorities are using schools and poverty to draw minors into paramilitary networks.",
+      "url": "https://www.dw.com/en/iran-how-war-and-poverty-are-militarizing-classrooms/a-80239713?maca=en-rss-en-world-4025-rdf",
+      "source": "Deutsche Welle",
+      "publishedAt": "2026-12-16T14:31:00Z",
+      "image": "https://static.dw.com/image/80227588_6.jpg",
+      "categories": [
+        "conflict"
+      ],
+      "relevanceScore": 6,
+      "isAnalysis": false,
+      "tags": []
+    },
+    {
+      "id": "al -2270ea74b560",
+      "title": "Zelenskyy offers to step down: What will it take to end Russia-Ukraine war?",
+      "description": "Both Russia and Ukraine agree to three 48-hour ceasefires to take place this month and January.",
+      "url": "https://www.aljazeera.com/news/2026/12/16/zelenskyy-offers-to-step-down-what-will-it-take-to-end-russia-ukraine-war?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "2026-12-16T14:04:07Z",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b227514-1797420308.jpg?resize=1920%2C1440",
+      "categories": [
+        "conflict"
+      ],
+      "relevanceScore": 5,
+      "isAnalysis": false,
+      "tags": []
+    },
+    {
+      "id": "kyi-523d6af9bb16",
+      "title": "‘If the Price Is Me’: Zelensky Offers to Leave for Peace",
+      "description": "President Volodymyr Zelensky says he is prepared to resign and rule out reelection if Russia ends its war and Ukraine receives security guarantees. In a Reuters interview, he rejected talks in Moscow, criticized US efforts to protect Putin politically, but said Kyiv could accept a ceasefire along the current front line…",
+      "url": "https://www.kyivpost.com/post/93136",
+      "source": "Kyiv Post",
+      "publishedAt": "2026-12-16T13:27:10Z",
+      "image": "https://static.kyivpost.com/storage/2026/12/16/fd4a9ef3b238acf4adc5fdc44ae0d21c.jpg?w=640&q=90&f=jpg",
+      "categories": [
+        "conflict"
+      ],
+      "relevanceScore": 12,
+      "isAnalysis": false,
+      "tags": []
+    },
+    {
       "id": "rfe-7e64a7c6ffa6",
-      "title": "At Least 7 Killed In Russian Ballistic Missile Strike On Kyiv Amid Major POW Swap",
+      "title": "At Least 9 Killed In Russian Missile Strikes On Ukraine Amid Major POW Swap",
       "description": "Moscow's ballistic missile attack on Kyiv killed at least seven people and injured 20 others, including four children, according to Ukrainian officials, as Russia and Ukraine carried out what was described as the largest prisoner exchange since the start of Russia's full-scale invasion.",
       "url": "https://www.rferl.org/a/russia-strikes-kyiv-largest-ukraine-russia-prisoner-swap/33921826.html",
       "source": "RFE/RL",
@@ -51,32 +142,17 @@
       "tags": []
     },
     {
-      "id": "al -1e5aa2858a3e",
-      "title": "Three Salvadoran soldiers killed in Haiti amid anti-gang offensive",
-      "description": "UN has expressed concern over the high death toll in an ongoing offensive in Carrefour, west of Port-au-Prince.",
-      "url": "https://www.aljazeera.com/news/2026/12/16/three-salvadoran-soldiers-killed-in-haiti-amid-anti-gang-offensive?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "2026-12-16T04:49:01Z",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b2159a0-1797347744.jpg?resize=1920%2C1440",
-      "categories": [
-        "conflict"
-      ],
-      "relevanceScore": 10,
-      "isAnalysis": false,
-      "tags": []
-    },
-    {
-      "id": "le -730e37db2739",
-      "title": "Trump closes G20 with defense of relationship with Putin, remarks on AI 'guardrails' and denials of corruption",
-      "description": "On the closing day of the G20 leaders' summit in Miami, Donald Trump defended his relationship with Russian leader Vladimir Putin and accused Ukrainian President Volodymyr Zelensky of not wanting to 'make a deal' to end the five-year war in Ukraine. The US president also agreed 'to cooperate' with China in the semicond…",
-      "url": "https://www.lemonde.fr/en/international/article/2026/12/16/g20-trump-on-ukraine-ai-guardrails-and-corruption-accusations_6804976_4.html",
+      "id": "le -44ac792d6332",
+      "title": "Ukrainian families reunite with loved ones in largest prisoner exchange of the war so far",
+      "description": "More than 3,000 Russian and Ukrainian prisoners were to be exchanged in the Chernihiv region of northern Ukraine on Tuesday and Wednesday. Some released Ukrainians began arriving by bus on Tuesday evening and were welcomed by several hundred people.",
+      "url": "https://www.lemonde.fr/en/international/article/2026/12/16/ukrainian-families-are-reunited-with-their-loved-ones-during-the-largest-prisoner-exchange-since-the-start-of-the-war-everything-is-shaking-around-me-i-have-even-forgotten-my-name_6804910_4.html",
       "source": "Le Monde (EN)",
-      "publishedAt": "2026-12-16T04:10:29Z",
-      "image": "https://img.lemde.fr/2026/12/15/69/0/5712/2856/644/322/60/0/ae339a7_ftp-1-psipbj5xsl3j-2026-12-15t220714z-2004121093-rc2m8pazp76e-rtrmadp-3-g20-summit.JPG",
+      "publishedAt": "2026-12-16T03:01:59Z",
+      "image": "https://img.lemde.fr/2026/12/15/442/0/2953/1476/644/322/60/0/9337352_upload-1-a1s2nitmz6gm-2026-12-15-heg-ukraine-1038.JPG",
       "categories": [
         "conflict"
       ],
-      "relevanceScore": 6,
+      "relevanceScore": 4,
       "isAnalysis": false,
       "tags": []
     },
@@ -92,68 +168,6 @@
         "conflict"
       ],
       "relevanceScore": 5,
-      "isAnalysis": false,
-      "tags": []
-    },
-    {
-      "id": "the-1f8a09de448b",
-      "title": "G20 declaration makes no mention of Ukraine war after Lavrov controversy",
-      "description": "White House publishes declaration after photo of Marco Rubio and JD Vance with Russian foreign minister Sergei Lavrov sparks criticismsThe White House has published a 3,000-word declaration from the G20 leaders summit which made no mention of Ukraine, or Russia’s ongoing invasion of the country – hours after Marco Rubi…",
-      "url": "https://www.theguardian.com/world/2026/dec/15/trump-g20-speeches",
-      "source": "The Guardian",
-      "publishedAt": "2026-12-15T21:00:08Z",
-      "image": "https://i.guim.co.uk/img/media/cb6cab3ddabc95e1c14d26023bf7429eb60503f2/0_242_1171_936/master/1171.jpg?width=140&quality=85&auto=format&fit=max&s=fe333fdbedeb40d356b16eee418f622e",
-      "categories": [
-        "conflict",
-        "humanitarian"
-      ],
-      "relevanceScore": 8,
-      "isAnalysis": false,
-      "tags": []
-    },
-    {
-      "id": "kyi-7863c93b46e1",
-      "title": "Russian Missile Strike Kills at Least 7 in Kyiv Hours After Record POW Return",
-      "description": "A Russian ballistic missile attack on Kyiv killed at least seven people and injured 12, including four children, on the evening of Tuesday, Dec. 15, Mayor Vitali Klitschko said, while a separate strike killed a woman in Dnipro. The attacks came hours after Ukraine brought home 500 soldiers in the first stage of a plann…",
-      "url": "https://www.kyivpost.com/post/93060",
-      "source": "Kyiv Post",
-      "publishedAt": "2026-12-15T20:49:44Z",
-      "image": "https://static.kyivpost.com/storage/2026/12/15/dd965f5b16400c5ecfbbd56e57aabac4.jpg?w=640&q=90&f=jpg",
-      "categories": [
-        "conflict"
-      ],
-      "relevanceScore": 12,
-      "isAnalysis": false,
-      "tags": []
-    },
-    {
-      "id": "fra-dcfe61596dc5",
-      "title": "Haiti’s population 'held hostage' by gangs, despite armed intervention",
-      "description": "The Haitian and Salvadoran armed forces began a joint operation on December 2, targeting the gangs controlling Carrefour, a neighbourhood just outside the Haitian capital, Port-au-Prince. Under pressure from this offensive, the armed groups have tightened their control over the local population.",
-      "url": "https://www.france24.com/en/americas/20261215-haiti-population-still-hostage-gangs-armed-intervention",
-      "source": "France24",
-      "publishedAt": "2026-12-15T17:30:11Z",
-      "image": "https://s.france24.com/media/display/29e176e2-f585-11f1-bf4d-f11af202405b/w:1024/p:16x9/gang-haiti-carrfour-salvador.jpg",
-      "categories": [
-        "conflict"
-      ],
-      "relevanceScore": 10,
-      "isAnalysis": false,
-      "tags": []
-    },
-    {
-      "id": "bbc-61d3b91c29c1",
-      "title": "Israel and EU's top diplomats promise to repair strained relations",
-      "description": "The mood was positive as the EU foreign policy chief and Israeli foreign minister discussed the Gaza war and settler violence in the West Bank.",
-      "url": "https://www.bbc.co.uk/news/articles/c3x29wgd4rewo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "publishedAt": "2026-12-15T14:46:47Z",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2acb/live/69ed2d90-f88b-11f1-a177-cdd300155b36.jpg",
-      "categories": [
-        "conflict",
-        "humanitarian"
-      ],
-      "relevanceScore": 6,
       "isAnalysis": false,
       "tags": []
     },
@@ -179,7 +193,7 @@
       "url": "https://www.themoscowtimes.com/2026/12/14/russia-expands-holiday-ceasefire-in-ukraine-to-cover-dec-25-christmas-a812521",
       "source": "The Moscow Times",
       "publishedAt": "2026-12-14T13:52:12Z",
-      "image": "https://static.themoscowtimes.com/image/article_1360/d7/2026-12-06t175121z-1725540302-rc2h2pa4gxl4-rtrmadp-3-christm.jpg",
+      "image": "https://static.themoscowtimes.com/image/og/d7/2026-12-06t175121z-1725540302-rc2h2pa4gxl4-rtrmadp-3-christm.jpg",
       "categories": [
         "conflict"
       ],

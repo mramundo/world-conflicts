@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T07:53:32Z",
+  "updated": "2026-12-16T18:42:26Z",
   "source": "curated seed + live Wikipedia infobox scrape + news cross-reference",
   "wikipediaListRevision": "2026-12-16T02:49:37Z",
   "items": [
@@ -45,8 +45,8 @@
         "Asymmetric"
       ],
       "wikipediaPage": "Gaza_war",
-      "lastUpdate": "2026-12-14",
-      "wikipediaRevision": "2026-12-14T11:12:44Z",
+      "lastUpdate": "2026-12-16",
+      "wikipediaRevision": "2026-12-16T12:52:41Z",
       "recentNewsCount": 1
     },
     {
@@ -134,7 +134,7 @@
       "lastUpdate": "2026-12-13",
       "casualtiesSource": "wikipedia",
       "wikipediaRevision": "2026-12-13T21:05:17Z",
-      "recentNewsCount": 0
+      "recentNewsCount": 2
     },
     {
       "id": "cd-east",
@@ -270,7 +270,7 @@
       ],
       "wikipediaPage": "Haitian_crisis_(2018%E2%80%93present)",
       "lastUpdate": "2026-04-21",
-      "recentNewsCount": 2
+      "recentNewsCount": 0
     },
     {
       "id": "af-tb",
@@ -290,9 +290,9 @@
         "Terrorism"
       ],
       "wikipediaPage": "Republican_insurgency_in_Afghanistan",
-      "lastUpdate": "2026-12-15",
+      "lastUpdate": "2026-12-16",
       "casualtiesSource": "wikipedia",
-      "wikipediaRevision": "2026-12-15T17:34:18Z",
+      "wikipediaRevision": "2026-12-16T16:49:12Z",
       "recentNewsCount": 1
     },
     {
@@ -316,7 +316,7 @@
       ],
       "wikipediaPage": "Iran%E2%80%93Israel_proxy_conflict",
       "lastUpdate": "2026-04-21",
-      "recentNewsCount": 1
+      "recentNewsCount": 2
     },
     {
       "id": "et-am",
@@ -402,9 +402,9 @@
         "Interstate"
       ],
       "wikipediaPage": "Insurgency_in_Jammu_and_Kashmir",
-      "lastUpdate": "2026-12-15",
+      "lastUpdate": "2026-12-16",
       "casualtiesSource": "wikipedia",
-      "wikipediaRevision": "2026-12-15T19:14:08Z",
+      "wikipediaRevision": "2026-12-16T18:05:09Z",
       "recentNewsCount": 0
     },
     {
@@ -449,7 +449,7 @@
       ],
       "wikipediaPage": "2023%E2%80%93present_Israeli_invasion_of_the_West_Bank",
       "lastUpdate": "2026-04-21",
-      "recentNewsCount": 2
+      "recentNewsCount": 1
     }
   ]
 }

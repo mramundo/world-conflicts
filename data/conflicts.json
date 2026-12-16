@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-15T16:27:15Z",
+  "updated": "2026-12-16T07:53:32Z",
   "source": "curated seed + live Wikipedia infobox scrape + news cross-reference",
-  "wikipediaListRevision": "2026-12-13T04:37:38Z",
+  "wikipediaListRevision": "2026-12-16T02:49:37Z",
   "items": [
     {
       "id": "ru-ua",
@@ -24,7 +24,7 @@
       "wikipediaPage": "Russo-Ukrainian_War",
       "lastUpdate": "2026-12-15",
       "wikipediaRevision": "2026-12-15T05:42:30Z",
-      "recentNewsCount": 9
+      "recentNewsCount": 8
     },
     {
       "id": "il-ps",
@@ -270,7 +270,7 @@
       ],
       "wikipediaPage": "Haitian_crisis_(2018%E2%80%93present)",
       "lastUpdate": "2026-04-21",
-      "recentNewsCount": 0
+      "recentNewsCount": 2
     },
     {
       "id": "af-tb",
@@ -290,9 +290,9 @@
         "Terrorism"
       ],
       "wikipediaPage": "Republican_insurgency_in_Afghanistan",
-      "lastUpdate": "2026-12-14",
+      "lastUpdate": "2026-12-15",
       "casualtiesSource": "wikipedia",
-      "wikipediaRevision": "2026-12-14T17:26:16Z",
+      "wikipediaRevision": "2026-12-15T17:34:18Z",
       "recentNewsCount": 1
     },
     {
@@ -404,7 +404,7 @@
       "wikipediaPage": "Insurgency_in_Jammu_and_Kashmir",
       "lastUpdate": "2026-12-15",
       "casualtiesSource": "wikipedia",
-      "wikipediaRevision": "2026-12-15T10:32:16Z",
+      "wikipediaRevision": "2026-12-15T19:14:08Z",
       "recentNewsCount": 0
     },
     {
@@ -449,7 +449,7 @@
       ],
       "wikipediaPage": "2023%E2%80%93present_Israeli_invasion_of_the_West_Bank",
       "lastUpdate": "2026-04-21",
-      "recentNewsCount": 1
+      "recentNewsCount": 2
     }
   ]
 }

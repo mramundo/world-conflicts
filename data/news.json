@@ -1,17 +1,62 @@
 {
-  "updated": "2026-12-18T10:58:10Z",
+  "updated": "2026-12-18T16:40:56Z",
   "source": "Public RSS — international outlets (strict filter)",
-  "feedsOk": 11,
+  "feedsOk": 10,
   "feedsTotal": 15,
   "items": [
     {
-      "id": "fra-60661d3abd17",
-      "title": "Ukraine: Raving in the face of war",
-      "description": "In wartime Ukraine, techno music has become a way for an entire generation to keep going. From Kyiv to Kharkiv, despite curfews, power cuts and air raids, civilians and soldiers meet on the dance floor for a few hours stolen from the war. In this film, we hear from young people who tell us how, through music and partyi…",
-      "url": "https://www.france24.com/en/tv-shows/reporters/20261218-ukraine-raving-in-the-face-of-war",
-      "source": "France24",
-      "publishedAt": "2026-12-18T09:26:18Z",
-      "image": "https://s.france24.com/media/display/33783786-fa53-11f1-a0e5-dda51d11c6f2/w:1024/p:16x9/rerplus-en.png",
+      "id": "ans-56cb157c0ee9",
+      "title": "Zelensky, 'tregua a Natale buona opportunità per cessate il fuoco permanente'",
+      "description": "'Può funzionare se anche la Russia lo vuole'",
+      "url": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/18/zelensky-tregua-a-natale-buona-opportunita-per-cessate-il-fuoco-permanente_c9b968d9-16cc-4b1c-bede-6706e08c64df.html",
+      "source": "ANSA",
+      "publishedAt": "2026-12-18T14:57:15Z",
+      "image": "https://www.ansa.it/webimages/img_1280x720/2026/12/18/caea3e6ad700c7f493e3e268d4cc73f8.jpg",
+      "categories": [
+        "conflict"
+      ],
+      "relevanceScore": 7,
+      "isAnalysis": false,
+      "tags": []
+    },
+    {
+      "id": "kyi-3c9de29959fe",
+      "title": "Kaptur Suggests Putin Cede 6 Russian Regions to Ukraine for Peace",
+      "description": "US Representative Marcy Kaptur has proposed placing six Russian border regions under international peacekeeping supervision as part of a potential settlement to end the war against Ukraine. She argued that Moscow, not Kyiv, should make territorial concessions. The Ohio Democrat also criticized Trump’s demands that Ukra…",
+      "url": "https://www.kyivpost.com/post/93368",
+      "source": "Kyiv Post",
+      "publishedAt": "2026-12-18T13:51:56Z",
+      "image": "https://static.kyivpost.com/storage/2026/11/04/f5402b1ea220c6b944dc50f44d10bd65.jpg?w=640&q=90&f=jpg",
+      "categories": [
+        "conflict"
+      ],
+      "relevanceScore": 12,
+      "isAnalysis": false,
+      "tags": []
+    },
+    {
+      "id": "le -05c8bb7a0ec6",
+      "title": "Ukraine hits Crimea bridge to Russia with fresh strike",
+      "description": "The 19-kilometer long bridge is seen as a symbol of Vladimir Putin's rule over the Black Sea peninsula that was seized from Ukraine in 2014.",
+      "url": "https://www.lemonde.fr/en/international/article/2026/12/18/ukraine-hits-crimea-bridge-to-russia-with-fresh-strike_6807254_4.html",
+      "source": "Le Monde (EN)",
+      "publishedAt": "2026-12-18T13:26:31Z",
+      "image": "https://img.lemde.fr/2026/12/18/295/0/3542/1771/644/322/60/0/837ac8c_ftp-1-eus0ovog83wj-7922144af3de40d584149cd532091256-0-a53bc939058b4ae7bfaa3c24faa46f2f.jpg",
+      "categories": [
+        "conflict"
+      ],
+      "relevanceScore": 3,
+      "isAnalysis": false,
+      "tags": []
+    },
+    {
+      "id": "al -d6bd0d573357",
+      "title": "Putin defends war. Days later, Ukraine hits his prized Crimea bridge",
+      "description": "Meanwhile, Russian troops appear to be failing to gain territory and losing forward positions.",
+      "url": "https://www.aljazeera.com/news/2026/12/18/russia-pounds-ukraines-cities-as-its-forces-struggle-on-the-battlefield?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "2026-12-18T12:30:46Z",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/epa_6b2510a575d8-1797591205.jpg?resize=1920%2C1440",
       "categories": [
         "conflict"
       ],
@@ -20,32 +65,17 @@
       "tags": []
     },
     {
-      "id": "al -956f94d92afe",
-      "title": "UN envoys demand accountability over Israeli killing of peacekeepers",
-      "description": "UN envoys demand accountability after an Israeli attack on a UN facility killed four Nepalese peacekeepers in Syria.",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/un-envoys-demand-accountability-over-israeli-killing-of-peacekeepers?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "2026-12-18T07:49:13Z",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797580147.jpg?resize=1920%2C1080&amp;quality=80",
+      "id": "fra-822163f4d75f",
+      "title": "Houthi rebels tighten siege of key Yemeni city, Taiz",
+      "description": "The Houthis have besieged Taiz since 2015, but supplies have long been entered Yemen’s third-biggest city via backroads in the mountains. Since September however, the Houthis have shut down these remaining routes, triggering severe shortages of food, water, fuel and medicine.",
+      "url": "https://www.france24.com/en/tv-shows/the-observers/20261218-houthi-rebels-tighten-siege-yemen-taiz",
+      "source": "France24",
+      "publishedAt": "2026-12-18T12:30:26Z",
+      "image": "https://s.france24.com/media/display/9deb1c7c-f54f-11f1-92e0-f11af202405b/w:1024/p:16x9/taez1-1-2.png",
       "categories": [
         "conflict"
       ],
-      "relevanceScore": 4,
-      "isAnalysis": false,
-      "tags": []
-    },
-    {
-      "id": "ans-83ef53de3ad5",
-      "title": "Schiaffo a Trump sui file Epstein, il Congresso si ribella e annulla il veto",
-      "description": "'Scacco matto' bipartisan, prima alla Camera e poi al Senato. Il presidente Usa annuncia battaglia",
-      "url": "https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/17/epstein-via-libera-anche-al-senato-il-congresso-supera-il-veto-di-trump_2878a64e-2c82-47b7-b238-f0e139e645ca.html",
-      "source": "ANSA",
-      "publishedAt": "2026-12-18T06:19:49Z",
-      "image": "https://www.ansa.it/webimages/img_1280x720/2026/12/17/3ae57182d79e3c155b92a06ab51fa359.jpg",
-      "categories": [
-        "conflict"
-      ],
-      "relevanceScore": 3,
+      "relevanceScore": 11,
       "isAnalysis": false,
       "tags": []
     },
@@ -62,21 +92,6 @@
         "humanitarian"
       ],
       "relevanceScore": 11,
-      "isAnalysis": false,
-      "tags": []
-    },
-    {
-      "id": "le -20c8a93d1eab",
-      "title": "'Riyadh is safe, otherwise I wouldn't be here': Despite Houthi threat, life goes on in Saudi capital",
-      "description": "Since hostilities resumed between the kingdom and the Yemeni rebel group in July, the city has lived under air raid alerts for possible missile and drone strikes. Official reassurances notwithstanding, the threat has undermined the ambitions of the crown prince, Mohammed bin Salman.",
-      "url": "https://www.lemonde.fr/en/international/article/2026/12/17/riyadh-is-safe-otherwise-i-wouldn-t-be-here-despite-houthi-threat-life-goes-on-in-saudi-capital_6806527_4.html",
-      "source": "Le Monde (EN)",
-      "publishedAt": "2026-12-17T19:00:05Z",
-      "image": "https://img.lemde.fr/2026/12/09/1290/0/1609/804/644/322/60/0/f6659a4_ftp-1-0yhijwiqjpd2-2026-12-09t160945z-1675035357-rc2e4pakobaz-rtrmadp-3-iran-crisis-saudi-yemen.JPG",
-      "categories": [
-        "conflict"
-      ],
-      "relevanceScore": 7,
       "isAnalysis": false,
       "tags": []
     },
@@ -123,36 +138,6 @@
         "conflict"
       ],
       "relevanceScore": 6,
-      "isAnalysis": false,
-      "tags": []
-    },
-    {
-      "id": "bbc-e9db133c913b",
-      "title": "Vulnerable girls groomed by Russia to poison soldiers in Ukraine",
-      "description": "Around 60 Ukrainian soldiers have fallen victim to the tactic, police say, and a number of the suspects were children.",
-      "url": "https://www.bbc.co.uk/news/articles/ck86824g8351o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "publishedAt": "2026-12-17T00:30:57Z",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e43b/live/d2a7a930-f9eb-11f1-83aa-1be806eb3ef7.jpg",
-      "categories": [
-        "conflict"
-      ],
-      "relevanceScore": 4,
-      "isAnalysis": false,
-      "tags": []
-    },
-    {
-      "id": "kyi-523d6af9bb16",
-      "title": "‘If the Price Is Me’: Zelensky Offers to Leave for Peace",
-      "description": "President Volodymyr Zelensky says he is prepared to resign and rule out reelection if Russia ends its war and Ukraine receives security guarantees. In a Reuters interview, he rejected talks in Moscow, criticized US efforts to protect Putin politically, but said Kyiv could accept a ceasefire along the current front line…",
-      "url": "https://www.kyivpost.com/post/93136",
-      "source": "Kyiv Post",
-      "publishedAt": "2026-12-16T13:27:10Z",
-      "image": "https://static.kyivpost.com/storage/2026/12/16/fd4a9ef3b238acf4adc5fdc44ae0d21c.jpg?w=640&q=90&f=jpg",
-      "categories": [
-        "conflict"
-      ],
-      "relevanceScore": 12,
       "isAnalysis": false,
       "tags": []
     },

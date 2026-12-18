@@ -1,17 +1,32 @@
 {
-  "updated": "2026-12-18T04:26:49Z",
+  "updated": "2026-12-18T10:58:10Z",
   "source": "Public RSS — international outlets (strict filter)",
-  "feedsOk": 13,
+  "feedsOk": 11,
   "feedsTotal": 15,
   "items": [
     {
-      "id": "ans-b38a99e658bd",
-      "title": "Eisenkot ferma le bombe in Libano e Siria, martedì da Trump",
-      "description": "Ringrazia la Meloni per la vicinanza contro 'le sanzioni', poi corregge eliminando il passaggio dalla nota",
-      "url": "https://www.ansa.it/sito/notizie/mondo/2026/12/17/idf-sospende-lanci-di-mortaio-in-siria-e-libano-dopo-attacco-a-base-onu_a47316b6-df4f-467b-8398-9fa66e69b50a.html",
-      "source": "ANSA",
-      "publishedAt": "2026-12-18T03:39:24Z",
-      "image": "https://www.ansa.it/webimages/img_1280x720/2026/12/14/25d7861b6b5d6a9b5dbf8a0d2c2a084f.jpg",
+      "id": "fra-60661d3abd17",
+      "title": "Ukraine: Raving in the face of war",
+      "description": "In wartime Ukraine, techno music has become a way for an entire generation to keep going. From Kyiv to Kharkiv, despite curfews, power cuts and air raids, civilians and soldiers meet on the dance floor for a few hours stolen from the war. In this film, we hear from young people who tell us how, through music and partyi…",
+      "url": "https://www.france24.com/en/tv-shows/reporters/20261218-ukraine-raving-in-the-face-of-war",
+      "source": "France24",
+      "publishedAt": "2026-12-18T09:26:18Z",
+      "image": "https://s.france24.com/media/display/33783786-fa53-11f1-a0e5-dda51d11c6f2/w:1024/p:16x9/rerplus-en.png",
+      "categories": [
+        "conflict"
+      ],
+      "relevanceScore": 9,
+      "isAnalysis": false,
+      "tags": []
+    },
+    {
+      "id": "al -956f94d92afe",
+      "title": "UN envoys demand accountability over Israeli killing of peacekeepers",
+      "description": "UN envoys demand accountability after an Israeli attack on a UN facility killed four Nepalese peacekeepers in Syria.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/un-envoys-demand-accountability-over-israeli-killing-of-peacekeepers?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "2026-12-18T07:49:13Z",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797580147.jpg?resize=1920%2C1080&amp;quality=80",
       "categories": [
         "conflict"
       ],
@@ -20,32 +35,33 @@
       "tags": []
     },
     {
-      "id": "fra-6b132e68ad69",
-      "title": "Zelensky accuses Trump of 'taking Russia's side' after meeting EU chiefs",
-      "description": "Ukrainian President Volodymyr Zelensky said Thursday he hoped to end Russia's war next year, as European leaders rallied behind Kyiv following a public clash with Donald Trump. The US president questioned Zelensky's commitment to a deal, prompting the Ukrainian leader to accuse Washington of siding with Moscow.",
-      "url": "https://www.france24.com/en/europe/20261218-zelensky-accuses-trump-of-taking-russia-side-after-meeting-eu-chiefs",
-      "source": "France24",
-      "publishedAt": "2026-12-18T01:12:50Z",
-      "image": "https://s.france24.com/media/display/a54cc35e-fa35-11f1-a97c-c96e65c7c051/w:1024/p:16x9/4c112f8df9529a5ae3c6a93a24f1ed1d3300722a.jpg",
+      "id": "ans-83ef53de3ad5",
+      "title": "Schiaffo a Trump sui file Epstein, il Congresso si ribella e annulla il veto",
+      "description": "'Scacco matto' bipartisan, prima alla Camera e poi al Senato. Il presidente Usa annuncia battaglia",
+      "url": "https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/17/epstein-via-libera-anche-al-senato-il-congresso-supera-il-veto-di-trump_2878a64e-2c82-47b7-b238-f0e139e645ca.html",
+      "source": "ANSA",
+      "publishedAt": "2026-12-18T06:19:49Z",
+      "image": "https://www.ansa.it/webimages/img_1280x720/2026/12/17/3ae57182d79e3c155b92a06ab51fa359.jpg",
       "categories": [
         "conflict"
       ],
-      "relevanceScore": 8,
+      "relevanceScore": 3,
       "isAnalysis": false,
       "tags": []
     },
     {
-      "id": "al -c66bfe60f305",
-      "title": "US ‘most likely’ broke war laws hiding troops in Gulf hotels: Report",
-      "description": "Amnesty International&#039;s report examines how US military personnel were relocated from bases to hotels across the Gulf.",
-      "url": "https://www.aljazeera.com/news/2026/12/17/us-most-likely-broke-war-laws-hiding-troops-in-gulf-hotels-report?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "2026-12-17T20:27:04Z",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/AFP__20260301__99ER6NZ__v1__HighRes__BahrainUsIsraelIranConflict-1797535453.jpg?resize=1920%2C1440",
+      "id": "the-b05031dbfdf2",
+      "title": "Kushner and Witkoff’s fanciful claim of neutrality reveals all that is wrong in approach to Russia",
+      "description": "International diplomacy is not akin to a property deal and Trump’s envoys can easily acknowledge Russia’s invasionSteve Witkoff and Jared Kushner were in their element on the Belarus-Ukraine border this week as they oversaw a US-brokered exchange of about 3,400 Ukrainian and Russian prisoners. Witkoff, appointed as Don…",
+      "url": "https://www.theguardian.com/us-news/2026/dec/18/kushner-and-witkoff-russia-ukraine",
+      "source": "The Guardian",
+      "publishedAt": "2026-12-18T05:00:03Z",
+      "image": "https://i.guim.co.uk/img/media/11b79992944a660c540f00580ef4b2e60929719f/569_0_4733_3786/master/4733.jpg?width=140&quality=85&auto=format&fit=max&s=edb63d884d83dc51d374c9e6fec59c79",
       "categories": [
-        "conflict"
+        "conflict",
+        "humanitarian"
       ],
-      "relevanceScore": 6,
+      "relevanceScore": 11,
       "isAnalysis": false,
       "tags": []
     },
@@ -61,21 +77,6 @@
         "conflict"
       ],
       "relevanceScore": 7,
-      "isAnalysis": false,
-      "tags": []
-    },
-    {
-      "id": "bbc-c10984618c59",
-      "title": "Trump saying Ukraine doesn't want peace deal is 'nonsense', Zelensky says",
-      "description": "The Ukrainian president said Trump's remarks at the G20 summit in Miami showed he was \"taking Russia's side\".",
-      "url": "https://www.bbc.co.uk/news/articles/ckj0552m0816o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "publishedAt": "2026-12-17T14:55:05Z",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3fcd/live/900e16b0-fa0c-11f1-83aa-1be806eb3ef7.jpg",
-      "categories": [
-        "conflict"
-      ],
-      "relevanceScore": 5,
       "isAnalysis": false,
       "tags": []
     },
@@ -126,17 +127,17 @@
       "tags": []
     },
     {
-      "id": "the-1095e6566eac",
-      "title": "Israel ‘inadvertently’ kills four UN peacekeepers in strike in southern Syria",
-      "description": "New Israeli PM orders investigation as Syrian government condemns ‘blatant attack’ on UN siteThe Israeli military has killed four Nepalese peacekeepers and wounded 10 other UN staff after it “inadvertently” struck a UN post with artillery in southern Syria.The Israeli military said it was carrying out military operatio…",
-      "url": "https://www.theguardian.com/world/2026/dec/16/israel-kills-two-un-peacekeepers-southern-syria",
-      "source": "The Guardian",
-      "publishedAt": "2026-12-16T20:19:39Z",
-      "image": "https://i.guim.co.uk/img/media/186a6d99225e05ef302212335d6f963b5290187c/150_0_5144_4115/master/5144.jpg?width=140&quality=85&auto=format&fit=max&s=a4558526fb536b89f1b2de6bbbaeb29e",
+      "id": "bbc-e9db133c913b",
+      "title": "Vulnerable girls groomed by Russia to poison soldiers in Ukraine",
+      "description": "Around 60 Ukrainian soldiers have fallen victim to the tactic, police say, and a number of the suspects were children.",
+      "url": "https://www.bbc.co.uk/news/articles/ck86824g8351o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "publishedAt": "2026-12-17T00:30:57Z",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e43b/live/d2a7a930-f9eb-11f1-83aa-1be806eb3ef7.jpg",
       "categories": [
         "conflict"
       ],
-      "relevanceScore": 7,
+      "relevanceScore": 4,
       "isAnalysis": false,
       "tags": []
     },
@@ -169,36 +170,6 @@
       ],
       "relevanceScore": 14,
       "isAnalysis": true,
-      "tags": []
-    },
-    {
-      "id": "npr-f5f827b7432d",
-      "title": "Russia and Ukraine say they've exchanged 500 prisoners from each side",
-      "description": "Ukraine and Russia exchanged 500 prisoners of war from each side on Tuesday, in the first stage of what is expected to be the largest such swap of captives in the nearly 5-year-old war.",
-      "url": "https://www.npr.org/2026/12/16/nx-s1-6080847/russia-ukraine-prisoner-swap",
-      "source": "NPR World",
-      "publishedAt": "2026-12-16T06:48:18Z",
-      "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/2000x1333+0+0/resize/2000x1333!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F1c%2F4b%2F750927b5432a8b1f5ed6e55c0f35%2Fap26349578843642.jpg",
-      "categories": [
-        "conflict"
-      ],
-      "relevanceScore": 4,
-      "isAnalysis": false,
-      "tags": []
-    },
-    {
-      "id": "cs -22bff35d1955",
-      "title": "Europe is perplexed by Russia’s hybrid war. Tiny Estonia is fighting back.",
-      "description": "As the continent faces a new intensity of drones, disinformation, and cyberattacks, it is learning from Estonia about how to confront an authoritarian neighbor.",
-      "url": "https://www.csmonitor.com/World/Europe/2026/1215/estonia-russia-hybrid-war-ukraine?icid=rss",
-      "source": "CS Monitor",
-      "publishedAt": "2026-12-15T10:00:10Z",
-      "image": "https://images.csmonitor.com/csm/2026/12/ZOESTONIA_lede.jpg?alias=standard_900x600",
-      "categories": [
-        "conflict"
-      ],
-      "relevanceScore": 3,
-      "isAnalysis": false,
       "tags": []
     }
   ]

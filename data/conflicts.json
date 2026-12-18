@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T16:41:04Z",
+  "updated": "2026-12-18T20:57:35Z",
   "source": "curated seed + live Wikipedia infobox scrape + news cross-reference",
   "wikipediaListRevision": "2026-12-17T21:57:57Z",
   "items": [
@@ -24,7 +24,7 @@
       "wikipediaPage": "Russo-Ukrainian_War",
       "lastUpdate": "2026-12-17",
       "wikipediaRevision": "2026-12-17T08:02:32Z",
-      "recentNewsCount": 7
+      "recentNewsCount": 5
     },
     {
       "id": "il-ps",
@@ -47,7 +47,7 @@
       "wikipediaPage": "Gaza_war",
       "lastUpdate": "2026-12-16",
       "wikipediaRevision": "2026-12-16T12:52:41Z",
-      "recentNewsCount": 0
+      "recentNewsCount": 1
     },
     {
       "id": "sd-war",
@@ -134,7 +134,7 @@
       "lastUpdate": "2026-12-18",
       "casualtiesSource": "wikipedia",
       "wikipediaRevision": "2026-12-18T01:47:01Z",
-      "recentNewsCount": 0
+      "recentNewsCount": 1
     },
     {
       "id": "cd-east",
@@ -316,7 +316,7 @@
       ],
       "wikipediaPage": "Iran%E2%80%93Israel_proxy_conflict",
       "lastUpdate": "2026-04-21",
-      "recentNewsCount": 0
+      "recentNewsCount": 1
     },
     {
       "id": "et-am",
@@ -426,8 +426,8 @@
         "Global economy"
       ],
       "wikipediaPage": "Red_Sea_crisis",
-      "lastUpdate": "2026-11-26",
-      "wikipediaRevision": "2026-11-26T12:48:24Z",
+      "lastUpdate": "2026-12-18",
+      "wikipediaRevision": "2026-12-18T19:54:32Z",
       "recentNewsCount": 2
     },
     {
@@ -449,7 +449,7 @@
       ],
       "wikipediaPage": "2023%E2%80%93present_Israeli_invasion_of_the_West_Bank",
       "lastUpdate": "2026-04-21",
-      "recentNewsCount": 0
+      "recentNewsCount": 1
     }
   ]
 }

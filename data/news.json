@@ -1,9 +1,55 @@
 {
-  "updated": "2026-12-18T16:40:56Z",
+  "updated": "2026-12-18T20:57:23Z",
   "source": "Public RSS — international outlets (strict filter)",
-  "feedsOk": 10,
+  "feedsOk": 12,
   "feedsTotal": 15,
   "items": [
+    {
+      "id": "bbc-9b3776562e3e",
+      "title": "Chinese chef Liang Jie Cai, who was killed in subway attack, remembered at NYC memorial",
+      "description": "\"We are standing here, not because of hatred but because of love,\" his cousin told the crowd, which included immigrants and people who'd never met \"Jacky\".",
+      "url": "https://www.bbc.co.uk/news/articles/c6greryl1xlvo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "publishedAt": "2026-12-18T19:55:02Z",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/81f2/live/8d272180-fb0b-11f1-a65e-c357c97eeb8b.jpg",
+      "categories": [
+        "conflict"
+      ],
+      "relevanceScore": 3,
+      "isAnalysis": false,
+      "tags": []
+    },
+    {
+      "id": "cs -b57bef340dbb",
+      "title": "Kurds walk path of reconciliation with Turkish state, but trust is elusive",
+      "description": "After four decades of war with atrocities on both sides, overcoming mutual mistrust is proving a critical hurdle for reconciliation between Turkey and the Kurdish PKK.",
+      "url": "https://www.csmonitor.com/World/Middle-East/2026/1218/turkey-kurds-pkk-ocalan-reconciliation?icid=rss",
+      "source": "CS Monitor",
+      "publishedAt": "2026-12-18T19:48:30Z",
+      "image": "https://images.csmonitor.com/csm/2026/12/1218_OTURKEYKURDS_Koyun_lede.jpg?alias=standard_900x600",
+      "categories": [
+        "conflict"
+      ],
+      "relevanceScore": 6,
+      "isAnalysis": false,
+      "tags": []
+    },
+    {
+      "id": "al -95e3e9b94f1f",
+      "title": "Israeli military to remain in Gaza ‘a very long time’: Eisenkot",
+      "description": "New government to keep troops in the war-torn enclave until objectives, including destruction of Hamas, have been met.",
+      "url": "https://www.aljazeera.com/news/2026/12/18/israeli-military-to-remain-in-gaza-a-very-long-time-eisenkot?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "2026-12-18T18:23:18Z",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/AP26146678092185-1795322791.jpg?resize=1920%2C1440",
+      "categories": [
+        "conflict",
+        "humanitarian"
+      ],
+      "relevanceScore": 9,
+      "isAnalysis": false,
+      "tags": []
+    },
     {
       "id": "ans-56cb157c0ee9",
       "title": "Zelensky, 'tregua a Natale buona opportunità per cessate il fuoco permanente'",
@@ -50,21 +96,6 @@
       "tags": []
     },
     {
-      "id": "al -d6bd0d573357",
-      "title": "Putin defends war. Days later, Ukraine hits his prized Crimea bridge",
-      "description": "Meanwhile, Russian troops appear to be failing to gain territory and losing forward positions.",
-      "url": "https://www.aljazeera.com/news/2026/12/18/russia-pounds-ukraines-cities-as-its-forces-struggle-on-the-battlefield?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "2026-12-18T12:30:46Z",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/epa_6b2510a575d8-1797591205.jpg?resize=1920%2C1440",
-      "categories": [
-        "conflict"
-      ],
-      "relevanceScore": 9,
-      "isAnalysis": false,
-      "tags": []
-    },
-    {
       "id": "fra-822163f4d75f",
       "title": "Houthi rebels tighten siege of key Yemeni city, Taiz",
       "description": "The Houthis have besieged Taiz since 2015, but supplies have long been entered Yemen’s third-biggest city via backroads in the mountains. Since September however, the Houthis have shut down these remaining routes, triggering severe shortages of food, water, fuel and medicine.",
@@ -80,18 +111,32 @@
       "tags": []
     },
     {
-      "id": "the-b05031dbfdf2",
-      "title": "Kushner and Witkoff’s fanciful claim of neutrality reveals all that is wrong in approach to Russia",
-      "description": "International diplomacy is not akin to a property deal and Trump’s envoys can easily acknowledge Russia’s invasionSteve Witkoff and Jared Kushner were in their element on the Belarus-Ukraine border this week as they oversaw a US-brokered exchange of about 3,400 Ukrainian and Russian prisoners. Witkoff, appointed as Don…",
-      "url": "https://www.theguardian.com/us-news/2026/dec/18/kushner-and-witkoff-russia-ukraine",
+      "id": "the-d8dcf0a7e0e2",
+      "title": "Egypt to train new police force in Gaza after deal with Trump’s Board of Peace",
+      "description": "The new civilian police force is a step towards security arrangements to replace Hamas rule in the territoryDonald Trump’s Board of Peace and a US-backed Palestinian administration have signed an agreement with ⁠Egypt to train a new ⁠civilian police force ​for Gaza, the board said on Thursday, a step toward establishin…",
+      "url": "https://www.theguardian.com/world/2026/dec/17/gaza-police-egypt-trump",
       "source": "The Guardian",
-      "publishedAt": "2026-12-18T05:00:03Z",
-      "image": "https://i.guim.co.uk/img/media/11b79992944a660c540f00580ef4b2e60929719f/569_0_4733_3786/master/4733.jpg?width=140&quality=85&auto=format&fit=max&s=edb63d884d83dc51d374c9e6fec59c79",
+      "publishedAt": "2026-12-17T21:58:47Z",
+      "image": "https://i.guim.co.uk/img/media/201c8da3f7a8f8c23c8643b952a134efead41671/222_0_3999_3198/master/3999.jpg?width=140&quality=85&auto=format&fit=max&s=6cde8578909bbc22455fcbe0f6e7aa08",
       "categories": [
-        "conflict",
-        "humanitarian"
+        "conflict"
       ],
-      "relevanceScore": 11,
+      "relevanceScore": 5,
+      "isAnalysis": false,
+      "tags": []
+    },
+    {
+      "id": "deu-50e11367e21b",
+      "title": "Israel-Syria security deal in high demand, but details still unclear",
+      "description": "This week's killing of UN peacekeepers by Israeli troops highlights the need for an Israel-Syria security deal. It is likely high on the agenda for Israel's new government, even though obstacles remain.",
+      "url": "https://www.dw.com/en/israel-syria-security-deal-in-high-demand-but-details-still-unclear/a-80256898?maca=en-rss-en-world-4025-rdf",
+      "source": "Deutsche Welle",
+      "publishedAt": "2026-12-17T19:32:00Z",
+      "image": "https://static.dw.com/image/80245772_6.jpg",
+      "categories": [
+        "conflict"
+      ],
+      "relevanceScore": 4,
       "isAnalysis": false,
       "tags": []
     },
@@ -123,21 +168,6 @@
         "conflict"
       ],
       "relevanceScore": 7,
-      "isAnalysis": false,
-      "tags": []
-    },
-    {
-      "id": "deu-4ba46a091c62",
-      "title": "South African refugees in US live between hope and regret",
-      "description": "The US Refugee Admissions Program has drawn great controversy over the admission of white Afrikaners from South Africa. While some have chosen to return home, others are happy to press on with their new lives in the US.",
-      "url": "https://www.dw.com/en/south-african-refugees-in-us-live-between-hope-and-regret/a-80247126?maca=en-rss-en-world-4025-rdf",
-      "source": "Deutsche Welle",
-      "publishedAt": "2026-12-17T07:28:00Z",
-      "image": "https://static.dw.com/image/72526008_6.jpg",
-      "categories": [
-        "conflict"
-      ],
-      "relevanceScore": 6,
       "isAnalysis": false,
       "tags": []
     },

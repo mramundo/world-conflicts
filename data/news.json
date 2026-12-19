@@ -1,13 +1,28 @@
 {
-  "updated": "2026-12-19T20:03:26Z",
+  "updated": "2026-12-19T23:45:31Z",
   "source": "Public RSS — international outlets (strict filter)",
   "feedsOk": 12,
   "feedsTotal": 15,
   "items": [
     {
+      "id": "npr-400c5bc88330",
+      "title": "Rare reporting from inside Sudan's Darfur region amid civil war",
+      "description": "NPR's Felix Contreras speaks with AP correspondent Sam Mednick about her recent reporting from the Darfur region of Sudan.",
+      "url": "https://www.npr.org/2026/12/19/nx-s1-6081490/rare-reporting-from-inside-sudans-darfur-region-amid-civil-war",
+      "source": "NPR World",
+      "publishedAt": "2026-12-19T22:27:10Z",
+      "image": "https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=nx-s1-6081490",
+      "categories": [
+        "conflict"
+      ],
+      "relevanceScore": 4,
+      "isAnalysis": false,
+      "tags": []
+    },
+    {
       "id": "the-a1f2e364ff99",
       "title": "Ukraine charges man over Kyiv car bomb that killed military commander",
-      "description": "Russian-born 66-year-old who fled to Belarus suspected of bringing vehicle into Ukraine on instructions from RussiaUkraine’s security service has charged a man with organising a bombing in central Kyiv earlier this month that killed a decorated Ukrainian commander and three other people, officials said Saturday.The Sec…",
+      "description": "Russian-born 66-year-old who fled to Belarus suspected of bringing vehicle into Ukraine on instructions from RussiaUkraine’s security service has charged a man with organising a bombing in central Kyiv earlier this month that killed a decorated Ukrainian commander and three other people, officials have said.The Securit…",
       "url": "https://www.theguardian.com/world/2026/dec/19/ukraine-charges-man-over-kyiv-car-bomb-that-killed-military-commander",
       "source": "The Guardian",
       "publishedAt": "2026-12-19T18:33:48Z",
@@ -41,7 +56,7 @@
       "url": "https://www.dw.com/en/sudan-war-still-world-s-largest-humanitarian-crisis/a-80263413?maca=en-rss-en-world-4025-rdf",
       "source": "Deutsche Welle",
       "publishedAt": "2026-12-19T16:49:00Z",
-      "image": "https://static.dw.com/image/80230274_6.jpg",
+      "image": null,
       "categories": [
         "conflict",
         "humanitarian"
@@ -124,21 +139,6 @@
       ],
       "relevanceScore": 11,
       "isAnalysis": true,
-      "tags": []
-    },
-    {
-      "id": "npr-9358f3df794c",
-      "title": "In Italy, a new generation of peace activists pushes back as European countries rearm",
-      "description": "As Europe rearms in response to Russia's war in Ukraine, a new generation of Italian peace activists is declaring its refusal to fight, urging young men to become conscientious objectors.",
-      "url": "https://www.npr.org/2026/12/18/nx-s1-6079681/in-italy-a-new-generation-of-peace-activists-pushes-back-as-european-countries-rearm",
-      "source": "NPR World",
-      "publishedAt": "2026-12-18T23:51:57Z",
-      "image": "https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=nx-s1-6079681",
-      "categories": [
-        "conflict"
-      ],
-      "relevanceScore": 4,
-      "isAnalysis": false,
       "tags": []
     },
     {

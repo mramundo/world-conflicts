@@ -1,13 +1,74 @@
 {
-  "updated": "2026-12-19T11:49:40Z",
+  "updated": "2026-12-19T16:40:13Z",
   "source": "Public RSS — international outlets (strict filter)",
-  "feedsOk": 13,
+  "feedsOk": 12,
   "feedsTotal": 15,
   "items": [
     {
+      "id": "bbc-099878422194",
+      "title": "Ukraine says it has identified suspect in Kyiv car bomb that killed senior general",
+      "description": "Ukrainian officials have not released the name of the man they want to charge in absentia with terrorism offences.",
+      "url": "https://www.bbc.co.uk/news/articles/cm62p2r1109wo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "publishedAt": "2026-12-19T15:59:59Z",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0990/live/75b8f320-fbba-11f1-8aa7-cd9aa2e3332e.jpg",
+      "categories": [
+        "conflict"
+      ],
+      "relevanceScore": 5,
+      "isAnalysis": false,
+      "tags": []
+    },
+    {
+      "id": "the-3774deb89b03",
+      "title": "7 Russian Soldiers Killed in Fire at Volgograd Military Hospital",
+      "description": "The facility is part of the Defense Ministry’s 413th Military Hospital, which has served as one of Russia’s key treatment and rehabilitation centers for wounded and ill soldiers since the full-scale invasion of Ukraine.",
+      "url": "https://www.themoscowtimes.com/2026/12/19/7-russian-soldiers-killed-in-fire-at-volgograd-military-hospital-a812575",
+      "source": "The Moscow Times",
+      "publishedAt": "2026-12-19T13:54:15Z",
+      "image": "https://static.themoscowtimes.com/image/og/bc/839655.jpg",
+      "categories": [
+        "conflict"
+      ],
+      "relevanceScore": 10,
+      "isAnalysis": false,
+      "tags": []
+    },
+    {
+      "id": "al -216b8a7700e7",
+      "title": "Is Israel funding five Palestinian armed groups accused of Gaza war crimes?",
+      "description": "Israel alleged to provide the groups combatting Hamas with financing, intelligence, tactical equipment and drones.",
+      "url": "https://www.aljazeera.com/news/2026/12/19/is-israel-funding-five-palestinian-armed-groups-accused-of-gaza-war-crimes?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "2026-12-19T13:33:31Z",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b264c2f-1797671983.jpg?resize=1920%2C1440",
+      "categories": [
+        "conflict",
+        "analysis"
+      ],
+      "relevanceScore": 8,
+      "isAnalysis": true,
+      "tags": []
+    },
+    {
+      "id": "ans-257f37948901",
+      "title": "Hamas accusa Eisenkot di 'palese disprezzo' per il cessate il fuoco a Gaza",
+      "description": "Dopo l'annuncio che le forze israeliane rimarranno nell'area per 'un periodo molto lungo'",
+      "url": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/19/hamas-accusa-eisenkot-di-palese-disprezzo-per-il-cessate-il-fuoco-a-gaza_4c7e1237-db61-4374-a503-4d6896850ceb.html",
+      "source": "ANSA",
+      "publishedAt": "2026-12-19T11:49:30Z",
+      "image": "https://www.ansa.it/webimages/img_1280x720/2026/12/14/33a1f35b9d5b74ec124967791aaefe4d.jpg",
+      "categories": [
+        "conflict"
+      ],
+      "relevanceScore": 5,
+      "isAnalysis": false,
+      "tags": []
+    },
+    {
       "id": "rfe-d88672aba8ff",
-      "title": "Ukrainian Security Service Charges 66-Year-Old For Deadly Kyiv Car Bombing",
-      "description": "KYIV – Ukraine's main security service, the SBU, has announced charges against a 66-year-old fugitive that it says was responsible for a car bomb attack that recently killed senior army officers in the country's capital. In posts on social media on December 19, the SBU also released video showing the moment of the expl…",
+      "title": "Ukrainian Security Service Charges 66-Year-Old In Deadly Kyiv Car Bombing",
+      "description": "Ukraine's main security service, the SBU, has announced charges against a 66-year-old fugitive that it says was responsible for a car bomb attack that recently killed senior army officers in the country's capital.",
       "url": "https://www.rferl.org/a/33924048.html",
       "source": "RFE/RL",
       "publishedAt": "2026-12-19T11:30:15Z",
@@ -16,23 +77,7 @@
         "conflict",
         "analysis"
       ],
-      "relevanceScore": 15,
-      "isAnalysis": true,
-      "tags": []
-    },
-    {
-      "id": "al -eba9c2f45636",
-      "title": "‘We need justice’: Families mourn Nepali soldiers killed by Israel in Syria",
-      "description": "Relatives of four Nepali peacekeepers killed in Israeli attack on UN post in southern Syria demand accountability.",
-      "url": "https://www.aljazeera.com/features/2026/12/19/we-need-justice-families-mourn-nepali-troops-killed-by-israel-in-syria?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "2026-12-19T08:53:59Z",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/download-3-1797659102.jpeg?resize=1200%2C630",
-      "categories": [
-        "conflict",
-        "analysis"
-      ],
-      "relevanceScore": 13,
+      "relevanceScore": 11,
       "isAnalysis": true,
       "tags": []
     },
@@ -48,21 +93,6 @@
         "conflict"
       ],
       "relevanceScore": 12,
-      "isAnalysis": false,
-      "tags": []
-    },
-    {
-      "id": "bbc-309b41b52f86",
-      "title": "US says thousands of Somali refugees could be deported",
-      "description": "The State Department claims Somali refugees present a \"persistent terrorist threat\" to the US.",
-      "url": "https://www.bbc.co.uk/news/articles/c60qjqldx1kxo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "publishedAt": "2026-12-19T07:27:23Z",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d5f1/live/c31d2760-fb71-11f1-ac4f-8f30bb2726a5.jpg",
-      "categories": [
-        "conflict"
-      ],
-      "relevanceScore": 3,
       "isAnalysis": false,
       "tags": []
     },
@@ -113,21 +143,6 @@
       "tags": []
     },
     {
-      "id": "ans-56cb157c0ee9",
-      "title": "Zelensky, 'tregua a Natale buona opportunità per cessate il fuoco permanente'",
-      "description": "'Può funzionare se anche la Russia lo vuole'",
-      "url": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/18/zelensky-tregua-a-natale-buona-opportunita-per-cessate-il-fuoco-permanente_c9b968d9-16cc-4b1c-bede-6706e08c64df.html",
-      "source": "ANSA",
-      "publishedAt": "2026-12-18T14:57:15Z",
-      "image": "https://www.ansa.it/webimages/img_1280x720/2026/12/18/caea3e6ad700c7f493e3e268d4cc73f8.jpg",
-      "categories": [
-        "conflict"
-      ],
-      "relevanceScore": 7,
-      "isAnalysis": false,
-      "tags": []
-    },
-    {
       "id": "kyi-3c9de29959fe",
       "title": "Kaptur Suggests Putin Cede 6 Russian Regions to Ukraine for Peace",
       "description": "US Representative Marcy Kaptur has proposed placing six Russian border regions under international peacekeeping supervision as part of a potential settlement to end the war against Ukraine. She argued that Moscow, not Kyiv, should make territorial concessions. The Ohio Democrat also criticized Trump’s demands that Ukra…",
@@ -139,21 +154,6 @@
         "conflict"
       ],
       "relevanceScore": 12,
-      "isAnalysis": false,
-      "tags": []
-    },
-    {
-      "id": "le -05c8bb7a0ec6",
-      "title": "Ukraine hits Crimea bridge to Russia with fresh strike",
-      "description": "The 19-kilometer long bridge is seen as a symbol of Vladimir Putin's rule over the Black Sea peninsula that was seized from Ukraine in 2014.",
-      "url": "https://www.lemonde.fr/en/international/article/2026/12/18/ukraine-hits-crimea-bridge-to-russia-with-fresh-strike_6807254_4.html",
-      "source": "Le Monde (EN)",
-      "publishedAt": "2026-12-18T13:26:31Z",
-      "image": "https://img.lemde.fr/2026/12/18/295/0/3542/1771/644/322/60/0/837ac8c_ftp-1-eus0ovog83wj-7922144af3de40d584149cd532091256-0-a53bc939058b4ae7bfaa3c24faa46f2f.jpg",
-      "categories": [
-        "conflict"
-      ],
-      "relevanceScore": 3,
       "isAnalysis": false,
       "tags": []
     },
@@ -185,21 +185,6 @@
         "humanitarian"
       ],
       "relevanceScore": 10,
-      "isAnalysis": false,
-      "tags": []
-    },
-    {
-      "id": "the-cd9d537b06bc",
-      "title": "Pro-War Blogger Under House Arrest in Fraud Case",
-      "description": "Utenkov runs a Telegram channel with more than 375,000 subscribers, which he built following Russia’s 2022 invasion of Ukraine.",
-      "url": "https://www.themoscowtimes.com/2026/12/17/pro-war-blogger-under-house-arrest-in-fraud-case-a812548",
-      "source": "The Moscow Times",
-      "publishedAt": "2026-12-17T09:42:03Z",
-      "image": "https://static.themoscowtimes.com/image/og/56/ee9e393aa94c58ae9f91b5f3b52683c1.jpg",
-      "categories": [
-        "conflict"
-      ],
-      "relevanceScore": 7,
       "isAnalysis": false,
       "tags": []
     }

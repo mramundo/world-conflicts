@@ -1,22 +1,84 @@
 {
-  "updated": "2026-12-19T05:57:26Z",
+  "updated": "2026-12-19T11:49:40Z",
   "source": "Public RSS — international outlets (strict filter)",
   "feedsOk": 13,
   "feedsTotal": 15,
   "items": [
     {
-      "id": "al -7f66b8e515fb",
-      "title": "Sara Duterte’s impeachment is no victory for Philippine democracy",
-      "description": "The battle for the presidency in 2028 has taken precedence over the fight against corruption.",
-      "url": "https://www.aljazeera.com/opinions/2026/12/18/sara-dutertes-impeachment-is-no-victory-for-philippine-democracy?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "2026-12-18T23:54:45Z",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b253d92-1797602706.jpg?resize=1920%2C1440",
+      "id": "rfe-d88672aba8ff",
+      "title": "Ukrainian Security Service Charges 66-Year-Old For Deadly Kyiv Car Bombing",
+      "description": "KYIV – Ukraine's main security service, the SBU, has announced charges against a 66-year-old fugitive that it says was responsible for a car bomb attack that recently killed senior army officers in the country's capital. In posts on social media on December 19, the SBU also released video showing the moment of the expl…",
+      "url": "https://www.rferl.org/a/33924048.html",
+      "source": "RFE/RL",
+      "publishedAt": "2026-12-19T11:30:15Z",
+      "image": "https://gdb.rferl.org/94ea3bee-f6d6-4e76-f1a0-08df5c400b87_w800_h450.jpg",
       "categories": [
         "conflict",
         "analysis"
       ],
-      "relevanceScore": 6,
+      "relevanceScore": 15,
+      "isAnalysis": true,
+      "tags": []
+    },
+    {
+      "id": "al -eba9c2f45636",
+      "title": "‘We need justice’: Families mourn Nepali soldiers killed by Israel in Syria",
+      "description": "Relatives of four Nepali peacekeepers killed in Israeli attack on UN post in southern Syria demand accountability.",
+      "url": "https://www.aljazeera.com/features/2026/12/19/we-need-justice-families-mourn-nepali-troops-killed-by-israel-in-syria?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "2026-12-19T08:53:59Z",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/download-3-1797659102.jpeg?resize=1200%2C630",
+      "categories": [
+        "conflict",
+        "analysis"
+      ],
+      "relevanceScore": 13,
+      "isAnalysis": true,
+      "tags": []
+    },
+    {
+      "id": "fra-d91c0f7995ca",
+      "title": "'You have to keep dancing': In Ukraine, raving in the face of war",
+      "description": "In many cities across Ukraine – including Kyiv and Kharkiv – techno parties are still attracting full houses despite Russian bombings, constant air raid alerts and a curfew that has forced the scene into the daylight. Soldiers on leave and civilians are using the dance floor to try to forget the war that seems to be dr…",
+      "url": "https://www.france24.com/en/europe/20261219-ukraine-raves-techno-music-coping-war",
+      "source": "France24",
+      "publishedAt": "2026-12-19T08:33:13Z",
+      "image": "https://s.france24.com/media/display/2cbfdb62-f286-11f1-a9c8-bb901a9e300d/w:1024/p:16x9/IMG-3426.jpg",
+      "categories": [
+        "conflict"
+      ],
+      "relevanceScore": 12,
+      "isAnalysis": false,
+      "tags": []
+    },
+    {
+      "id": "bbc-309b41b52f86",
+      "title": "US says thousands of Somali refugees could be deported",
+      "description": "The State Department claims Somali refugees present a \"persistent terrorist threat\" to the US.",
+      "url": "https://www.bbc.co.uk/news/articles/c60qjqldx1kxo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "publishedAt": "2026-12-19T07:27:23Z",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d5f1/live/c31d2760-fb71-11f1-ac4f-8f30bb2726a5.jpg",
+      "categories": [
+        "conflict"
+      ],
+      "relevanceScore": 3,
+      "isAnalysis": false,
+      "tags": []
+    },
+    {
+      "id": "the-b62dcf34158f",
+      "title": "Will Russia attack Europe? Spy agencies on what could happen next",
+      "description": "As Russian rhetoric hardens, and its sabotage campaign becomes more brazen, there are fears that Putin will test Nato’s boundariesFor the first time since the cold war, the prospect of a broad European conflict with Russia has reached the top of the political agenda, with regular public messaging from western and Russi…",
+      "url": "https://www.theguardian.com/world/2026/dec/19/europe-russia-relations-knife-edge-spy-agencies-what-next-nato",
+      "source": "The Guardian",
+      "publishedAt": "2026-12-19T05:00:28Z",
+      "image": "https://i.guim.co.uk/img/media/491ca3176185cb8b62e761b97c03afda14a9ba3a/485_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=ec2e4fa36ccd2ea7c6296e29c37925a1",
+      "categories": [
+        "conflict",
+        "analysis"
+      ],
+      "relevanceScore": 7,
       "isAnalysis": true,
       "tags": []
     },
@@ -32,21 +94,6 @@
         "conflict"
       ],
       "relevanceScore": 4,
-      "isAnalysis": false,
-      "tags": []
-    },
-    {
-      "id": "bbc-9b3776562e3e",
-      "title": "Chinese chef Liang Jie Cai, who was killed in subway attack, remembered at NYC memorial",
-      "description": "\"We are standing here, not because of hatred but because of love,\" his cousin told the crowd, which included immigrants and people who'd never met \"Jacky\".",
-      "url": "https://www.bbc.co.uk/news/articles/c6greryl1xlvo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "publishedAt": "2026-12-18T19:55:02Z",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/81f2/live/8d272180-fb0b-11f1-a65e-c357c97eeb8b.jpg",
-      "categories": [
-        "conflict"
-      ],
-      "relevanceScore": 3,
       "isAnalysis": false,
       "tags": []
     },
@@ -111,36 +158,6 @@
       "tags": []
     },
     {
-      "id": "fra-822163f4d75f",
-      "title": "Houthi rebels tighten siege of key Yemeni city, Taiz",
-      "description": "The Houthis have besieged Taiz since 2015, but supplies have long been entered Yemen’s third-biggest city via backroads in the mountains. Since September however, the Houthis have shut down these remaining routes, triggering severe shortages of food, water, fuel and medicine.",
-      "url": "https://www.france24.com/en/tv-shows/the-observers/20261218-houthi-rebels-tighten-siege-yemen-taiz",
-      "source": "France24",
-      "publishedAt": "2026-12-18T12:30:26Z",
-      "image": "https://s.france24.com/media/display/9deb1c7c-f54f-11f1-92e0-f11af202405b/w:1024/p:16x9/taez1-1-2.png",
-      "categories": [
-        "conflict"
-      ],
-      "relevanceScore": 11,
-      "isAnalysis": false,
-      "tags": []
-    },
-    {
-      "id": "the-d8dcf0a7e0e2",
-      "title": "Egypt to train new police force in Gaza after deal with Trump’s Board of Peace",
-      "description": "The new civilian police force is a step towards security arrangements to replace Hamas rule in the territoryDonald Trump’s Board of Peace and a US-backed Palestinian administration have signed an agreement with ⁠Egypt to train a new ⁠civilian police force ​for Gaza, the board said on Thursday, a step toward establishin…",
-      "url": "https://www.theguardian.com/world/2026/dec/17/gaza-police-egypt-trump",
-      "source": "The Guardian",
-      "publishedAt": "2026-12-17T21:58:47Z",
-      "image": "https://i.guim.co.uk/img/media/201c8da3f7a8f8c23c8643b952a134efead41671/222_0_3999_3198/master/3999.jpg?width=140&quality=85&auto=format&fit=max&s=6cde8578909bbc22455fcbe0f6e7aa08",
-      "categories": [
-        "conflict"
-      ],
-      "relevanceScore": 5,
-      "isAnalysis": false,
-      "tags": []
-    },
-    {
       "id": "deu-50e11367e21b",
       "title": "Israel-Syria security deal in high demand, but details still unclear",
       "description": "This week's killing of UN peacekeepers by Israeli troops highlights the need for an Israel-Syria security deal. It is likely high on the agenda for Israel's new government, even though obstacles remain.",
@@ -184,22 +201,6 @@
       ],
       "relevanceScore": 7,
       "isAnalysis": false,
-      "tags": []
-    },
-    {
-      "id": "rfe-7e64a7c6ffa6",
-      "title": "At Least 9 Killed In Russian Missile Strikes On Ukraine Amid Major POW Swap",
-      "description": "A Russian ballistic missile attack on Kyiv killed at least seven people and injured 20 others, including four children, according to Ukrainian officials, as Russia and Ukraine carried out what was described as the largest prisoner exchange since the start of Moscow's full-scale invasion.",
-      "url": "https://www.rferl.org/a/russia-strikes-kyiv-largest-ukraine-russia-prisoner-swap/33921826.html",
-      "source": "RFE/RL",
-      "publishedAt": "2026-12-16T07:19:49Z",
-      "image": "https://gdb.rferl.org/305b0ba4-a36a-43cf-af5f-449aea17f29b_cx0_cy10_cw0_w800_h450.jpg",
-      "categories": [
-        "conflict",
-        "analysis"
-      ],
-      "relevanceScore": 14,
-      "isAnalysis": true,
       "tags": []
     }
   ]

@@ -1,9 +1,25 @@
 {
-  "updated": "2026-12-19T00:14:25Z",
+  "updated": "2026-12-19T05:57:26Z",
   "source": "Public RSS — international outlets (strict filter)",
   "feedsOk": 13,
   "feedsTotal": 15,
   "items": [
+    {
+      "id": "al -7f66b8e515fb",
+      "title": "Sara Duterte’s impeachment is no victory for Philippine democracy",
+      "description": "The battle for the presidency in 2028 has taken precedence over the fight against corruption.",
+      "url": "https://www.aljazeera.com/opinions/2026/12/18/sara-dutertes-impeachment-is-no-victory-for-philippine-democracy?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "2026-12-18T23:54:45Z",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b253d92-1797602706.jpg?resize=1920%2C1440",
+      "categories": [
+        "conflict",
+        "analysis"
+      ],
+      "relevanceScore": 6,
+      "isAnalysis": true,
+      "tags": []
+    },
     {
       "id": "npr-9358f3df794c",
       "title": "In Italy, a new generation of peace activists pushes back as European countries rearm",
@@ -46,22 +62,6 @@
         "conflict"
       ],
       "relevanceScore": 6,
-      "isAnalysis": false,
-      "tags": []
-    },
-    {
-      "id": "al -95e3e9b94f1f",
-      "title": "Israeli military to remain in Gaza ‘a very long time’: Eisenkot",
-      "description": "New government to keep troops in the war-torn enclave until objectives, including destruction of Hamas, have been met.",
-      "url": "https://www.aljazeera.com/news/2026/12/18/israeli-military-to-remain-in-gaza-a-very-long-time-eisenkot?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "2026-12-18T18:23:18Z",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/AP26146678092185-1795322791.jpg?resize=1920%2C1440",
-      "categories": [
-        "conflict",
-        "humanitarian"
-      ],
-      "relevanceScore": 9,
       "isAnalysis": false,
       "tags": []
     },

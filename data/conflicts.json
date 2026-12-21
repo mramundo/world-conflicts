@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T12:42:46Z",
+  "updated": "2026-12-21T21:30:07Z",
   "source": "curated seed + live Wikipedia infobox scrape + news cross-reference",
   "wikipediaListRevision": "2026-12-19T02:39:57Z",
   "items": [
@@ -22,8 +22,8 @@
         "Interstate conflict"
       ],
       "wikipediaPage": "Russo-Ukrainian_War",
-      "lastUpdate": "2026-12-17",
-      "wikipediaRevision": "2026-12-17T08:02:32Z",
+      "lastUpdate": "2026-12-21",
+      "wikipediaRevision": "2026-12-21T16:02:49Z",
       "recentNewsCount": 5
     },
     {
@@ -46,8 +46,8 @@
       ],
       "wikipediaPage": "Gaza_war",
       "lastUpdate": "2026-12-21",
-      "wikipediaRevision": "2026-12-21T12:24:03Z",
-      "recentNewsCount": 1
+      "wikipediaRevision": "2026-12-21T16:10:06Z",
+      "recentNewsCount": 2
     },
     {
       "id": "sd-war",
@@ -68,7 +68,7 @@
       ],
       "wikipediaPage": "Sudanese_civil_war_(2023%E2%80%93present)",
       "lastUpdate": "2026-04-21",
-      "recentNewsCount": 1
+      "recentNewsCount": 2
     },
     {
       "id": "mm-civ",
@@ -290,9 +290,9 @@
         "Terrorism"
       ],
       "wikipediaPage": "Republican_insurgency_in_Afghanistan",
-      "lastUpdate": "2026-12-19",
+      "lastUpdate": "2026-12-21",
       "casualtiesSource": "wikipedia",
-      "wikipediaRevision": "2026-12-19T11:01:18Z",
+      "wikipediaRevision": "2026-12-21T17:21:57Z",
       "recentNewsCount": 0
     },
     {
@@ -316,7 +316,7 @@
       ],
       "wikipediaPage": "Iran%E2%80%93Israel_proxy_conflict",
       "lastUpdate": "2026-04-21",
-      "recentNewsCount": 1
+      "recentNewsCount": 2
     },
     {
       "id": "et-am",
@@ -338,7 +338,7 @@
       "wikipediaPage": "War_in_Amhara",
       "lastUpdate": "2026-12-17",
       "wikipediaRevision": "2026-12-17T17:59:16Z",
-      "recentNewsCount": 0
+      "recentNewsCount": 1
     },
     {
       "id": "co-fgc",
@@ -449,7 +449,7 @@
       ],
       "wikipediaPage": "2023%E2%80%93present_Israeli_invasion_of_the_West_Bank",
       "lastUpdate": "2026-04-21",
-      "recentNewsCount": 1
+      "recentNewsCount": 2
     }
   ]
 }

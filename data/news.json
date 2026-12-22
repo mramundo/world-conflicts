@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T21:29:59Z",
+  "updated": "2026-12-22T03:05:23Z",
   "source": "Public RSS — international outlets (strict filter)",
   "feedsOk": 14,
   "feedsTotal": 15,
@@ -10,12 +10,27 @@
       "description": "",
       "url": "https://asia.nikkei.com/business/markets/commodities/copper-prices-caught-in-tug-of-war-between-ai-jitters-and-tight-supply",
       "source": "Nikkei Asia",
-      "publishedAt": "2026-12-21T21:29:56Z",
+      "publishedAt": "2026-12-22T03:05:19Z",
       "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fcms-image-bucket-productionv3-ap-northeast-1-a7d2.s3.ap-northeast-1.amazonaws.com%2Fimages%2F1%2F0%2F1%2F5%2F13635101-2-eng-GB%2Fddd21e6ab267-photo_SXM2026121700007111.jpg?fit=cover&amp;gravity=faces&amp;dpr=2&amp;quality=medium&amp;source=nar-cms&amp;format=jpg&amp;width=1260&amp;height=630",
       "categories": [
         "conflict"
       ],
       "relevanceScore": 3,
+      "isAnalysis": false,
+      "tags": []
+    },
+    {
+      "id": "al -bd9e0ccb5ddb",
+      "title": "Iran war live: IRGC claims Kuwait attack; 3 Iranians killed in Iraq strike",
+      "description": "IRGC says it targeted Patriot missiles at Kuwait air base as Iraq condemns deadly drone strike south of Baghdad.",
+      "url": "https://www.aljazeera.com/news/liveblog/2026/12/22/iran-war-live-irgc-claims-kuwait-attack-3-iranians-killed-in-iraq-strike?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "2026-12-22T00:00:00Z",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/AFP__20261220__E3332WH__v1__HighRes__IraqIranUsConflictHezbollah-1797896944_cf80bc-1797897190.jpg?resize=1200%2C630&amp;quality=80",
+      "categories": [
+        "conflict"
+      ],
+      "relevanceScore": 10,
       "isAnalysis": false,
       "tags": []
     },
@@ -47,21 +62,6 @@
         "conflict"
       ],
       "relevanceScore": 6,
-      "isAnalysis": false,
-      "tags": []
-    },
-    {
-      "id": "al -668a290e7559",
-      "title": "At least three killed after Israel shells UNRWA building in Gaza",
-      "description": "A child was among those killed in the attack on the warehouse, which was being used to shelter displaced Palestinians.",
-      "url": "https://www.aljazeera.com/news/2026/12/21/at-least-three-killed-after-israel-shells-unrwa-building-in-gaza?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "2026-12-21T16:01:21Z",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b293d73-1797864819.jpg?resize=1920%2C1440",
-      "categories": [
-        "conflict"
-      ],
-      "relevanceScore": 7,
       "isAnalysis": false,
       "tags": []
     },
@@ -98,6 +98,21 @@
       "tags": []
     },
     {
+      "id": "le -42e086f83061",
+      "title": "Mykhailo Fedorov, former Ukrainian defense minister: 'We are living through the last war fought by humans'",
+      "description": "The former minister founded a defense company funded by the American firm Palantir and is calling on Europe to join him 'in this venture.' He explained that 'taking place, in the heart of the Europe, is the most technological conflict in the history of humanity alongside the AI revolution.'",
+      "url": "https://www.lemonde.fr/en/international/article/2026/12/21/mykhailo-fedorov-former-ukrainian-defense-minister-we-are-living-through-the-last-war-fought-by-humans_6809599_4.html",
+      "source": "Le Monde (EN)",
+      "publishedAt": "2026-12-21T11:45:09Z",
+      "image": "https://img.lemde.fr/2026/12/13/1062/0/2362/1181/644/322/60/0/d718d42_upload-1-sfgrs5keaqr1-2026-12-12-heg-ukraine-0181.JPG",
+      "categories": [
+        "conflict"
+      ],
+      "relevanceScore": 3,
+      "isAnalysis": false,
+      "tags": []
+    },
+    {
       "id": "the-6050936d3d3c",
       "title": "Escalating US threats against Cuba raise fears of surprise attack",
       "description": "Washington sends hundreds of troops for training amid new sanctions, echoing buildup to raid on Venezuela in JanuaryThe US is beefing up its military posture and escalating its threats against Cuba, sparking fears that Donald Trump could order a surprise attack over the holiday season modelled on the raid in January to…",
@@ -124,22 +139,6 @@
         "conflict"
       ],
       "relevanceScore": 12,
-      "isAnalysis": false,
-      "tags": []
-    },
-    {
-      "id": "le -3fb2f7b1be9d",
-      "title": "France's foreign minister makes symbolic crossing into Gaza with aid convoy",
-      "description": "Jean-Noël Barrot is the first foreign minister to enter the Palestinian territory since the war began, a visit made possible by Israel's new, more conciliatory government.",
-      "url": "https://www.lemonde.fr/en/international/article/2026/12/21/france-s-fm-makes-symbolic-crossing-into-gaza-with-aid-convoy_6809431_4.html",
-      "source": "Le Monde (EN)",
-      "publishedAt": "2026-12-21T08:55:19Z",
-      "image": "https://img.lemde.fr/2026/12/21/167/0/6720/3360/644/322/60/0/9057342_ftp-1-pnm7qfm4ifjj-2026-12-21t084644z-389441984-rc27cpatz6o0-rtrmadp-3-israel-palestinians-france-fm-kerem-shalom.JPG",
-      "categories": [
-        "conflict",
-        "humanitarian"
-      ],
-      "relevanceScore": 6,
       "isAnalysis": false,
       "tags": []
     },

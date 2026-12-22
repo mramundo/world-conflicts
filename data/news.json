@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T11:05:42Z",
+  "updated": "2026-12-22T18:53:54Z",
   "source": "Public RSS — international outlets (strict filter)",
   "feedsOk": 14,
   "feedsTotal": 15,
@@ -10,13 +10,90 @@
       "description": "",
       "url": "https://asia.nikkei.com/politics/international-relations/us-china-tensions/us-chip-crackdown-tests-china-trade-truce-ahead-of-jan.-10-deadline",
       "source": "Nikkei Asia",
-      "publishedAt": "2026-12-22T11:05:38Z",
+      "publishedAt": "2026-12-22T18:53:51Z",
       "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fcms-image-bucket-productionv3-ap-northeast-1-a7d2.s3.ap-northeast-1.amazonaws.com%2Fimages%2F4%2F9%2F2%2F4%2F13644294-1-eng-GB%2F553c00a666e2-2025-08-25T211948Z_831488333_RC2EEGAQDJVY_RTRMADP_3_USA-COMMERCE-SEMICONDUCTORS.JPG?fit=cover&amp;gravity=faces&amp;dpr=2&amp;quality=medium&amp;source=nar-cms&amp;format=jpg&amp;width=1260&amp;height=630",
       "categories": [
         "conflict"
       ],
       "relevanceScore": 3,
       "isAnalysis": false,
+      "tags": []
+    },
+    {
+      "id": "bbc-f66ae70404a6",
+      "title": "Houthis and Yemen government trade blame after strike kills 17",
+      "description": "The Houthis say Saudi aircraft bombed a camp of civilians, but the government says a Houthi ballistic missile hit the area.",
+      "url": "https://www.bbc.co.uk/news/articles/crz99pyd2xn3o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "publishedAt": "2026-12-22T17:11:51Z",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b897/live/9c697230-fe24-11f1-857b-116d6e26972c.jpg",
+      "categories": [
+        "conflict"
+      ],
+      "relevanceScore": 5,
+      "isAnalysis": false,
+      "tags": []
+    },
+    {
+      "id": "deu-15de227fba85",
+      "title": "Sudan and Ethiopia: Is a broader war looming at the Horn of Africa?",
+      "description": "Power moves on the Horn of Africa threaten to rattle the entire region. The lay of the land looks much like a complex game of chess, with the Sudan war seemingly drawing its neighbor Ethiopia into a wider conflict.",
+      "url": "https://www.dw.com/en/sudan-and-ethiopia-is-a-broader-war-looming-at-the-horn-of-africa/a-80270800?maca=en-rss-en-world-4025-rdf",
+      "source": "Deutsche Welle",
+      "publishedAt": "2026-12-22T16:42:00Z",
+      "image": "https://static.dw.com/image/80013741_6.jpg",
+      "categories": [
+        "conflict"
+      ],
+      "relevanceScore": 4,
+      "isAnalysis": false,
+      "tags": []
+    },
+    {
+      "id": "the-7663fb3a3cb6",
+      "title": "Central Bank Deputy to Exit Ahead of Nabiullina Term Debate",
+      "description": "Chistyukhin will be the sixth deputy to leave the Bank of Russia since the February 2022 full-scale invasion of Ukraine.",
+      "url": "https://www.themoscowtimes.com/2026/12/22/central-bank-deputy-to-exit-ahead-of-nabiullina-term-debate-a812597",
+      "source": "The Moscow Times",
+      "publishedAt": "2026-12-22T14:51:18Z",
+      "image": "https://static.themoscowtimes.com/image/og/19/835554.jpg",
+      "categories": [
+        "conflict"
+      ],
+      "relevanceScore": 4,
+      "isAnalysis": false,
+      "tags": []
+    },
+    {
+      "id": "al -87fbc56b2efd",
+      "title": "Enemies on Yemen’s battlefield, loving brothers on the phone",
+      "description": "Across enemy lines, two brothers maintain family ties despite fighting for opposing sides in Yemen&#039;s war.",
+      "url": "https://www.aljazeera.com/features/2026/12/22/enemies-on-yemens-battlefield-loving-brothers-on-the-phone?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "2026-12-22T12:13:59Z",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/AFP__20261026__D4GV6KE__v1__HighRes__YemenSaudiIsranUsIsraelWar-1797933589.jpg?resize=1920%2C1440",
+      "categories": [
+        "conflict",
+        "analysis"
+      ],
+      "relevanceScore": 9,
+      "isAnalysis": true,
+      "tags": []
+    },
+    {
+      "id": "le -a08882453c94",
+      "title": "Ukraine must win the war with Europe's support",
+      "description": "The European Union has consistently demonstrated its political will to defend Kyiv, expressing a demanding confidence in this imperfect partner. Yet, as the conflict drags on, the challenges to Europe's deterrent capacity continue to grow.",
+      "url": "https://www.lemonde.fr/en/opinion/article/2026/12/22/ukraine-must-win-the-war-with-europe-s-support_6810619_23.html",
+      "source": "Le Monde (EN)",
+      "publishedAt": "2026-12-22T11:46:29Z",
+      "image": "https://img.lemde.fr/2026/12/17/318/0/5152/2576/644/322/60/0/a4707d6_ftp-1-ared970fyqh7-afp-e2rn729.jpg",
+      "categories": [
+        "conflict",
+        "analysis"
+      ],
+      "relevanceScore": 8,
+      "isAnalysis": true,
       "tags": []
     },
     {
@@ -50,22 +127,6 @@
       "tags": []
     },
     {
-      "id": "al -d0f46f626da3",
-      "title": "Saudi-led coalition strikes Houthi targets as UN warns of Taiz famine",
-      "description": "Fighting intensifies around the besieged Yemeni city as UNICEF says 12.2 million children need humanitarian aid.",
-      "url": "https://www.aljazeera.com/news/2026/12/22/saudi-led-coalition-strikes-houthi-targets-as-un-warns-of-taiz-famine?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "2026-12-22T09:07:35Z",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b2a2ae2-1797925602.jpg?resize=1920%2C1440",
-      "categories": [
-        "conflict",
-        "humanitarian"
-      ],
-      "relevanceScore": 6,
-      "isAnalysis": false,
-      "tags": []
-    },
-    {
       "id": "ans-d067081c3bb3",
       "title": "Axios, 'vittima attentato Teheran era capo progetto armi chimiche'",
       "description": "'Iran sospetta di Israele, Netanyahu aveva preso di mira quel settore bellico'",
@@ -78,22 +139,6 @@
       ],
       "relevanceScore": 4,
       "isAnalysis": false,
-      "tags": []
-    },
-    {
-      "id": "le -2c09adec712c",
-      "title": "Garry Kasparov: 'Le Pen and Mélenchon are Putin's preferred finalists for France's presidential election, I'm convinced'",
-      "description": "Reviewing the voting records and statements of the far-right Rassemblement National and the left-wing La France Insoumise in the Assemblée Nationale and the European Parliament since the invasion of Ukraine could only delight the Russian leader, observes former world chess champion and exiled Russian dissident Garry Ka…",
-      "url": "https://www.lemonde.fr/en/opinion/article/2026/12/22/garry-kasparov-le-pen-and-melenchon-are-putin-s-preferred-finalists-for-france-s-presidential-election-i-m-convinced_6810421_23.html",
-      "source": "Le Monde (EN)",
-      "publishedAt": "2026-12-22T05:31:12Z",
-      "image": "https://img.lemde.fr/2026/12/21/399/0/7637/3818/644/322/60/0/fcb93ee_upload-1-fhebdklvmfwr-afp-20261012-d32c7g3-v1-highres-polandnatopoliticsdefencediplomacysecurity.jpg",
-      "categories": [
-        "conflict",
-        "analysis"
-      ],
-      "relevanceScore": 8,
-      "isAnalysis": true,
       "tags": []
     },
     {
@@ -113,21 +158,6 @@
       "tags": []
     },
     {
-      "id": "bbc-ce5fc3b5a31f",
-      "title": "Ukrainians in 'tormented city' see life upended by Russian strikes",
-      "description": "Zaporizhzhia is closer to the front line than any other major Ukrainian city, and has recently seen a sharp increase in deadly attacks.",
-      "url": "https://www.bbc.co.uk/news/articles/cqrkkm5v2038o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "publishedAt": "2026-12-21T18:35:49Z",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ba3c/live/151e1e70-fd5c-11f1-83aa-1be806eb3ef7.jpg",
-      "categories": [
-        "conflict"
-      ],
-      "relevanceScore": 4,
-      "isAnalysis": false,
-      "tags": []
-    },
-    {
       "id": "un -7e1a5094fc29",
       "title": "Security Council LIVE: Drones, displacement and a widening war in Sudan",
       "description": "Fighting in Sudan is spreading into Blue Nile State, drone strikes are killing civilians across the country and tensions with neighbouring Ethiopia are rising. The Security Council meets Monday as efforts to secure a ceasefire remain stalled and famine conditions persist in parts of the country. Follow our live meeting…",
@@ -141,6 +171,22 @@
       ],
       "relevanceScore": 7,
       "isAnalysis": false,
+      "tags": []
+    },
+    {
+      "id": "rfe-255efa4d5c8c",
+      "title": "Iran Presses UAE Over Ex-Commander's Air Raid Claims",
+      "description": "Iran has called on the United Arab Emirates to answer for a former Emirati air force commander's claim that the country carried out air operations inside Iran at the height of the war with the United States and Israel.",
+      "url": "https://www.rferl.org/a/iran-uae-attack-tehran-us-war/33924960.html",
+      "source": "RFE/RL",
+      "publishedAt": "2026-12-21T11:12:04Z",
+      "image": "https://gdb.rferl.org/c0ea553e-dfe3-4d72-f1e1-08df5c400b87_cx0_cy7_cw0_w800_h450.jpg",
+      "categories": [
+        "conflict",
+        "analysis"
+      ],
+      "relevanceScore": 9,
+      "isAnalysis": true,
       "tags": []
     },
     {
@@ -171,53 +217,6 @@
       ],
       "relevanceScore": 4,
       "isAnalysis": false,
-      "tags": []
-    },
-    {
-      "id": "deu-88f1c8c0ea8b",
-      "title": "Sudan war still world's largest humanitarian crisis",
-      "description": "The war in Sudan looks to be no closer to any sort of peace deal. The humanitarian situation continues to devolve as foreign actors extend their damaging roles, backing one side or the other, in the conflict.",
-      "url": "https://www.dw.com/en/sudan-war-still-world-s-largest-humanitarian-crisis/a-80263413?maca=en-rss-en-world-4025-rdf",
-      "source": "Deutsche Welle",
-      "publishedAt": "2026-12-19T16:49:00Z",
-      "image": "https://static.dw.com/image/80230274_6.jpg",
-      "categories": [
-        "conflict",
-        "humanitarian"
-      ],
-      "relevanceScore": 9,
-      "isAnalysis": false,
-      "tags": []
-    },
-    {
-      "id": "the-3774deb89b03",
-      "title": "7 Russian Soldiers Killed in Fire at Volgograd Military Hospital",
-      "description": "The facility is part of the Defense Ministry’s 413th Military Hospital, which has served as one of Russia’s key treatment and rehabilitation centers for wounded and ill soldiers since the full-scale invasion of Ukraine.",
-      "url": "https://www.themoscowtimes.com/2026/12/19/7-russian-soldiers-killed-in-fire-at-volgograd-military-hospital-a812575",
-      "source": "The Moscow Times",
-      "publishedAt": "2026-12-19T13:54:15Z",
-      "image": "https://static.themoscowtimes.com/image/og/bc/839655.jpg",
-      "categories": [
-        "conflict"
-      ],
-      "relevanceScore": 10,
-      "isAnalysis": false,
-      "tags": []
-    },
-    {
-      "id": "rfe-d88672aba8ff",
-      "title": "Ukrainian Security Service Charges 66-Year-Old In Deadly Kyiv Car Bombing",
-      "description": "Ukraine's main security service, the SBU, has announced charges against a 66-year-old fugitive that it says was responsible for a car bomb attack that recently killed senior army officers in the country's capital.",
-      "url": "https://www.rferl.org/a/33924048.html",
-      "source": "RFE/RL",
-      "publishedAt": "2026-12-19T11:30:15Z",
-      "image": "https://gdb.rferl.org/94ea3bee-f6d6-4e76-f1a0-08df5c400b87_w800_h450.jpg",
-      "categories": [
-        "conflict",
-        "analysis"
-      ],
-      "relevanceScore": 11,
-      "isAnalysis": true,
       "tags": []
     }
   ]

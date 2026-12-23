@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T19:48:58Z",
+  "updated": "2026-12-23T23:59:36Z",
   "source": "Public RSS — international outlets (strict filter)",
   "feedsOk": 14,
   "feedsTotal": 15,
@@ -10,12 +10,105 @@
       "description": "",
       "url": "https://asia.nikkei.com/politics/ukraine-war/southeast-asians-lured-into-russia-s-ukraine-war-by-fake-job-offers",
       "source": "Nikkei Asia",
-      "publishedAt": "2026-12-23T19:48:55Z",
+      "publishedAt": "2026-12-23T23:59:33Z",
       "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fcms-image-bucket-productionv3-ap-northeast-1-a7d2.s3.ap-northeast-1.amazonaws.com%2Fimages%2F9%2F5%2F7%2F0%2F13660759-2-eng-GB%2Fcda5e11154ba-photo_SXM2026122300005314.jpg?fit=cover&amp;gravity=faces&amp;dpr=2&amp;quality=medium&amp;source=nar-cms&amp;format=jpg&amp;width=1260&amp;height=630",
       "categories": [
         "conflict"
       ],
       "relevanceScore": 4,
+      "isAnalysis": false,
+      "tags": []
+    },
+    {
+      "id": "fra-fd2d4fd5232e",
+      "title": "Fragile Christmas truce begins in Ukraine after deadly Russian strikes",
+      "description": "A 48-hour Christmas ceasefire between Russia and Ukraine took effect late Wednesday, following a wave of Russian missile and drone attacks that killed at least 12 people across the country. Both sides have threatened immediate retaliation if the truce is breached.",
+      "url": "https://www.france24.com/en/europe/20261223-fragile-christmas-truce-begins-in-ukraine-after-deadly-russian-strikes",
+      "source": "France24",
+      "publishedAt": "2026-12-23T23:38:15Z",
+      "image": "https://s.france24.com/media/display/c3becd58-fed8-11f1-8135-93f4f5b28d02/w:1024/p:16x9/2026-12-23T123929Z-792971432-RC2ODPA325ZO-RTRMADP-3-UKRAINE-CRISIS-ATTACK-KYIV.jpg",
+      "categories": [
+        "conflict"
+      ],
+      "relevanceScore": 7,
+      "isAnalysis": false,
+      "tags": []
+    },
+    {
+      "id": "le -a4cbcb65d9b6",
+      "title": "UK and Israel pledge to forge 'more constructive' ties",
+      "description": "In their first phone call on Wednesday, Britain's Prime Minister Andy Burnham and his new Israeli counterpart Gadi Eisenkot agreed to work together to 'counter the threat from Iran,' a Downing Street spokeswoman said. Relations between the two countries have soured in recent years over the war in Gaza and rising Israel…",
+      "url": "https://www.lemonde.fr/en/international/article/2026/12/24/uk-and-israel-pledge-to-forge-more-constructive-ties_6811543_4.html",
+      "source": "Le Monde (EN)",
+      "publishedAt": "2026-12-23T23:10:45Z",
+      "image": "https://img.lemde.fr/2026/12/09/172/0/2032/1016/644/322/60/0/c7fd140_ftp-1-ldoqnjnykzyf-2026-12-09t113836z-938389265-rc2b4pap2yq7-rtrmadp-3-britain-politics-pmqs.JPG",
+      "categories": [
+        "conflict"
+      ],
+      "relevanceScore": 5,
+      "isAnalysis": false,
+      "tags": []
+    },
+    {
+      "id": "rfe-820044446946",
+      "title": "SpaceX Admits Starlink Curbs That Hamper Ukraine's War Effort As Kyiv Challenges Their Legality",
+      "description": "WASHINGTON -- SpaceX has acknowledged imposing restrictions on Ukraine’s access to its Starlink satellite network after discovering that it was being used for drone warfare, offering its first detailed explanation of disruptions that Kyiv says undermined its ability to defend against Russian attacks. In a statement pub…",
+      "url": "https://www.rferl.org/a/33926764.html",
+      "source": "RFE/RL",
+      "publishedAt": "2026-12-23T22:50:29Z",
+      "image": "https://gdb.rferl.org/1f67313a-da77-4024-75cb-08df13a869ed_w800_h450.jpg",
+      "categories": [
+        "conflict",
+        "analysis"
+      ],
+      "relevanceScore": 14,
+      "isAnalysis": true,
+      "tags": []
+    },
+    {
+      "id": "the-900111086871",
+      "title": "Democratic senators call on Eisenkot to lift ban on medical evacuation for ill Palestinians",
+      "description": "Letter by over 20 Democrats is delivered day after Israel’s new prime minister met with TrumpMore than 20 Democratic senators are calling on Israel’s new prime minister, Gadi Eisenkot, to lift a ban that keeps critically ill Palestinians in Gaza from receiving treatment at hospitals in East Jerusalem and the occupied W…",
+      "url": "https://www.theguardian.com/us-news/2026/dec/23/democrats-eisenkot-letter",
+      "source": "The Guardian",
+      "publishedAt": "2026-12-23T21:29:06Z",
+      "image": "https://i.guim.co.uk/img/media/f5350990aee10429efc0e401151aff0861af1cdd/1052_898_2676_2140/master/2676.jpg?width=140&quality=85&auto=format&fit=max&s=9dd027de6772667a9e77af04e6e565e2",
+      "categories": [
+        "conflict",
+        "humanitarian"
+      ],
+      "relevanceScore": 7,
+      "isAnalysis": false,
+      "tags": []
+    },
+    {
+      "id": "ans-d1602f666d34",
+      "title": "Scatta la tregua di Natale di 48 ore fra la Russia e l'Ucraina",
+      "description": "Seguiranno altri due cessate il fuoco: a Capodanno e tra il 6 e il 7 gennaio",
+      "url": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/23/scatta-la-tregua-di-natale-di-48-ore-fra-la-russia-e-lucraina_b4c259aa-68e0-41a7-85e5-693cac0a2290.html",
+      "source": "ANSA",
+      "publishedAt": "2026-12-23T21:05:59Z",
+      "image": "https://www.ansa.it/webimages/img_1280x720/2026/12/23/9506de317f8308a1c87357aaa9f5702f.jpg",
+      "categories": [
+        "conflict"
+      ],
+      "relevanceScore": 7,
+      "isAnalysis": false,
+      "tags": []
+    },
+    {
+      "id": "al -212924ad6ff6",
+      "title": "Russian strikes kill at least 20 across Ukraine before Christmas ceasefire",
+      "description": "Canada summons Moscow&#039;s ambassador after a Russian drone hit a Canadian diplomatic residential building in Kyiv.",
+      "url": "https://www.aljazeera.com/news/2026/12/23/russian-strikes-kill-at-least-7-in-kyiv-hours-before-christmas-ceasefire?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "2026-12-23T20:42:49Z",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b2c276a8861-1798055786.jpg?resize=1920%2C1440",
+      "categories": [
+        "conflict",
+        "humanitarian"
+      ],
+      "relevanceScore": 6,
       "isAnalysis": false,
       "tags": []
     },
@@ -35,33 +128,17 @@
       "tags": []
     },
     {
-      "id": "al -d16b82a08f4b",
-      "title": "Iran’s strategy for a wider war and building economic resilience",
-      "description": "Tehran is expanding the scope of military deterrence while restructuring the economy to withstand the US sanctions.",
-      "url": "https://www.aljazeera.com/opinions/2026/12/23/irans-strategy-for-a-wider-war-and-building-economic-resilience?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "2026-12-23T15:43:05Z",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b2bab53-1798024019.jpg?resize=1920%2C1440",
-      "categories": [
-        "conflict",
-        "analysis"
-      ],
-      "relevanceScore": 9,
-      "isAnalysis": true,
-      "tags": []
-    },
-    {
-      "id": "the-2911bdcc7ce2",
-      "title": "US military kills two people in strike on alleged drug boat in Caribbean",
-      "description": "Latest attack brings number killed in boat strikes to at least 259 since Trump administration began campaign in 2025The US military said it killed two people in a strike on Tuesday on a small boat in the Caribbean Sea, continuing the Trump administration’s campaign against alleged drug traffickers in Latin America.The …",
-      "url": "https://www.theguardian.com/us-news/2026/dec/23/us-military-caribbean-drug-boat-strike-pentagon",
-      "source": "The Guardian",
-      "publishedAt": "2026-12-23T13:35:13Z",
-      "image": "https://i.guim.co.uk/img/media/9505c3bfe7b51cd08f87bf89dfa53ff03eba4388/444_0_2123_1700/master/2123.jpg?width=140&quality=85&auto=format&fit=max&s=31323120b142784a54191501ae11f828",
+      "id": "deu-a9cc4a860bd0",
+      "title": "Could Russia-Ukraine Christmas truce lead to a longer ceasefire?",
+      "description": "A ceasefire between Russia and Ukraine over Christmas, New Year and Orthodox Christmas would bring three brief pauses in fighting. DW spoke to experts about why both sides need it now.",
+      "url": "https://www.dw.com/en/could-russia-ukraine-christmas-truce-lead-to-a-longer-ceasefire/a-80281193?maca=en-rss-en-world-4025-rdf",
+      "source": "Deutsche Welle",
+      "publishedAt": "2026-12-23T13:17:00Z",
+      "image": "https://static.dw.com/image/75225060_6.jpg",
       "categories": [
         "conflict"
       ],
-      "relevanceScore": 6,
+      "relevanceScore": 7,
       "isAnalysis": false,
       "tags": []
     },
@@ -81,19 +158,18 @@
       "tags": []
     },
     {
-      "id": "rfe-84fc553e0c4e",
-      "title": "Taliban Says Fresh Pakistani Air Strikes Kill Afghan Civilians",
-      "description": "Taliban authorities say an overnight Pakistani air strike killed 12 civilians, including women and children, in Afghanistan's border region, an area that Islamabad says is being used by anti-Pakistan militants for attacks in Pakistan's northwestern region.",
-      "url": "https://www.rferl.org/a/afghanistan-taliban-pakistan-air-strikes-civilians/33926377.html",
-      "source": "RFE/RL",
-      "publishedAt": "2026-12-23T10:37:31Z",
-      "image": "https://gdb.rferl.org/1695b93d-593a-40de-436f-08de3c92853e_cx0_cy4_cw0_w800_h450.jpg",
+      "id": "un -e9a1ace825a3",
+      "title": "World News in Brief: Deadly attacks in Ukraine, civilians killed in Afghanistan airstrike, Haiti appeal, record West Bank settler attacks",
+      "description": "At least 20 civilians were reportedly killed and more than 70 injured across Ukraine over the past day, as large-scale attacks hit the cities of Kyiv and Zaporizhzhia and hostilities continued in front-line areas, the UN aid coordination office (OCHA) said on Wednesday.",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169066",
+      "source": "UN News",
+      "publishedAt": "2026-12-23T12:00:00Z",
+      "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/10/19-10-2026-UNOCHA-Ukraine-05.jpg/image560x340cropped.jpg",
       "categories": [
-        "conflict",
-        "analysis"
+        "conflict"
       ],
-      "relevanceScore": 10,
-      "isAnalysis": true,
+      "relevanceScore": 9,
+      "isAnalysis": false,
       "tags": []
     },
     {
@@ -108,66 +184,6 @@
         "conflict"
       ],
       "relevanceScore": 5,
-      "isAnalysis": false,
-      "tags": []
-    },
-    {
-      "id": "ans-d2d0837f0b54",
-      "title": "Kiev, raid russo su ponte nord, 330mila senza elettricità",
-      "description": "Dieci morti in Ucraina in 48 ore alla vigilia della tregua",
-      "url": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/23/kiev-raid-russo-su-ponte-nord-330mila-senza-elettricita_4dd735d1-053c-4e17-b7d9-adabe75ef5c8.html",
-      "source": "ANSA",
-      "publishedAt": "2026-12-23T08:27:42Z",
-      "image": "https://www.ansa.it/webimages/img_1280x720/2026/12/23/1d3e2aa44e22cd5332128a7d7e34437e.jpg",
-      "categories": [
-        "conflict"
-      ],
-      "relevanceScore": 5,
-      "isAnalysis": false,
-      "tags": []
-    },
-    {
-      "id": "fra-41a266b5923b",
-      "title": "‘Music heals; explosions kill’: Ukrainian soldier swaps front line for bartending at Kyiv raves",
-      "description": "Stan, a 35-year-old National Guard soldier, returns to bartending at Kyiv's techno festivals when on leave from the front line. A former psychology student, he says rave culture offers a sense of community and helps him reconnect with civilian life amid the war. FRANCE 24 met him at the Laboratorium festival in Kyiv. P…",
-      "url": "https://www.france24.com/en/europe/20261223-music-explosions-kill-ukrainian-soldier-front-line-bartending-kyiv-raves",
-      "source": "France24",
-      "publishedAt": "2026-12-23T06:21:32Z",
-      "image": "https://s.france24.com/media/display/17f4dd2a-f1ac-11f1-a2dd-bb901a9e300d/w:1024/p:16x9/C9200T01-2.jpg",
-      "categories": [
-        "conflict"
-      ],
-      "relevanceScore": 7,
-      "isAnalysis": false,
-      "tags": []
-    },
-    {
-      "id": "deu-a9cc4a860bd0",
-      "title": "Could Russia-Ukraine Christmas truce lead to a longer ceasefire?",
-      "description": "A ceasefire between Russia and Ukraine over Christmas, New Year and Orthodox Christmas would bring three brief pauses in fighting. DW spoke to experts about why both sides need it now.",
-      "url": "https://www.dw.com/en/could-russia-ukraine-christmas-truce-lead-to-a-longer-ceasefire/a-80281193?maca=en-rss-en-world-4025-rdf",
-      "source": "Deutsche Welle",
-      "publishedAt": "2026-12-23T06:02:00Z",
-      "image": "https://static.dw.com/image/75225060_6.jpg",
-      "categories": [
-        "conflict"
-      ],
-      "relevanceScore": 7,
-      "isAnalysis": false,
-      "tags": []
-    },
-    {
-      "id": "le -b562822bbf46",
-      "title": "Inside the workshops where Ukraine's army turns armored vehicles into drone-resistant 'hedgehogs'",
-      "description": "With swarms of kamikaze drones saturating the front line, no tank survives without makeshift protection. This is the mission of the mechanics of the 46th Ukrainian Brigade, who, in field workshops, weld thousands of frayed steel cables onto their vehicles in assembly-line fashion.",
-      "url": "https://www.lemonde.fr/en/international/article/2026/12/23/war-in-ukraine-inside-the-workshops-where-the-ukrainian-army-turns-its-armored-vehicles-into-drone-resistant-hedgehogs_6810790_4.html",
-      "source": "Le Monde (EN)",
-      "publishedAt": "2026-12-23T03:40:23Z",
-      "image": "https://img.lemde.fr/2026/12/09/549/0/4000/2000/644/322/60/0/bcacece_upload-1-whh13aoumh0y-sujet-atelier-ve-hicules-militaire-1.jpg",
-      "categories": [
-        "conflict"
-      ],
-      "relevanceScore": 4,
       "isAnalysis": false,
       "tags": []
     },
@@ -200,22 +216,6 @@
       ],
       "relevanceScore": 7,
       "isAnalysis": true,
-      "tags": []
-    },
-    {
-      "id": "un -7e1a5094fc29",
-      "title": "Security Council LIVE: Drones, displacement and a widening war in Sudan",
-      "description": "Fighting in Sudan is spreading into Blue Nile State, drone strikes are killing civilians across the country and tensions with neighbouring Ethiopia are rising. The Security Council meets Monday as efforts to secure a ceasefire remain stalled and famine conditions persist in parts of the country. Follow our live meeting…",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1169038",
-      "source": "UN News",
-      "publishedAt": "2026-12-21T12:00:00Z",
-      "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/08-12-2026-UNFPA-Sudan.jpg/image560x340cropped.jpg",
-      "categories": [
-        "conflict",
-        "humanitarian"
-      ],
-      "relevanceScore": 7,
-      "isAnalysis": false,
       "tags": []
     }
   ]

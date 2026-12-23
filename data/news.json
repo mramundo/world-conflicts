@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T05:11:39Z",
+  "updated": "2026-12-23T13:17:23Z",
   "source": "Public RSS — international outlets (strict filter)",
   "feedsOk": 14,
   "feedsTotal": 15,
@@ -10,7 +10,7 @@
       "description": "",
       "url": "https://asia.nikkei.com/business/business-asia/pokemon-s-battle-in-india-gotta-catch-more-than-just-superfans",
       "source": "Nikkei Asia",
-      "publishedAt": "2026-12-23T05:11:36Z",
+      "publishedAt": "2026-12-23T13:17:20Z",
       "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fcms-image-bucket-productionv3-ap-northeast-1-a7d2.s3.ap-northeast-1.amazonaws.com%2Fimages%2F6%2F8%2F1%2F8%2F13638186-1-eng-GB%2Ff594c6ff8850-photo_SXM2024120700006781.jpg?fit=cover&amp;gravity=faces&amp;dpr=2&amp;quality=medium&amp;source=nar-cms&amp;format=jpg&amp;width=1260&amp;height=630",
       "categories": [
         "conflict"
@@ -20,12 +20,134 @@
       "tags": []
     },
     {
+      "id": "bbc-af5ddbcad48b",
+      "title": "Russian strikes kill at least 10 in Ukraine on eve of Christmas ceasefire",
+      "description": "Those killed include a mother and her two daughters in Zaporizhzhia, as a sustained attack on Kyiv cut power to thousands.",
+      "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "publishedAt": "2026-12-23T13:01:38Z",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c1ad/live/0e0c1990-fed1-11f1-83aa-1be806eb3ef7.jpg",
+      "categories": [
+        "conflict"
+      ],
+      "relevanceScore": 9,
+      "isAnalysis": false,
+      "tags": []
+    },
+    {
+      "id": "npr-814476ddf10b",
+      "title": "Trump, Eisenkot signal new approach to war. And, what to expect from holiday travel",
+      "description": "Trump and Eisenkot say they don't plan to strike Iran any time soon. And, a major winter storm will complicate what FAA says may be the busiest Christmas travel week in decades.",
+      "url": "https://www.npr.org/2026/12/23/g-s1-160904/up-first-newsletter-trump-gadi-eisenkot-american-red-cross-holiday-travel",
+      "source": "NPR World",
+      "publishedAt": "2026-12-23T12:14:37Z",
+      "image": "undefined",
+      "categories": [
+        "conflict"
+      ],
+      "relevanceScore": 3,
+      "isAnalysis": false,
+      "tags": []
+    },
+    {
+      "id": "rfe-84fc553e0c4e",
+      "title": "Taliban Says Fresh Pakistani Air Strikes Kill Afghan Civilians",
+      "description": "Taliban authorities say an overnight Pakistani air strike killed 12 civilians, including women and children, in Afghanistan's border region, an area that Islamabad says is being used by anti-Pakistan militants for attacks in Pakistan's northwestern region.",
+      "url": "https://www.rferl.org/a/afghanistan-taliban-pakistan-air-strikes-civilians/33926377.html",
+      "source": "RFE/RL",
+      "publishedAt": "2026-12-23T10:37:31Z",
+      "image": "https://gdb.rferl.org/1695b93d-593a-40de-436f-08de3c92853e_cx0_cy4_cw0_w800_h450.jpg",
+      "categories": [
+        "conflict",
+        "analysis"
+      ],
+      "relevanceScore": 10,
+      "isAnalysis": true,
+      "tags": []
+    },
+    {
+      "id": "the-625ed52bb139",
+      "title": "Drones Hit Russia, Missiles Pummel Ukraine Ahead of Holiday Truce",
+      "description": "Russia’s Defense Ministry said it intercepted 852 Ukrainian drones over 18 Russian regions and annexed Crimea overnight.",
+      "url": "https://www.themoscowtimes.com/2026/12/23/drones-hit-russia-missiles-pummel-ukraine-ahead-of-holiday-truce-a812602",
+      "source": "The Moscow Times",
+      "publishedAt": "2026-12-23T10:31:13Z",
+      "image": "https://static.themoscowtimes.com/image/og/b4/434880333-765128929133521-4887485434934602654-n.jpg",
+      "categories": [
+        "conflict"
+      ],
+      "relevanceScore": 5,
+      "isAnalysis": false,
+      "tags": []
+    },
+    {
+      "id": "al -83f9fd2d978f",
+      "title": "Are the US and Israel shifting strategy in the war on Iran?",
+      "description": "Analysts say sanctions, assassinations and sabotage could become central to efforts to weaken Iran.",
+      "url": "https://www.aljazeera.com/news/2026/12/23/are-the-us-and-israel-shifting-strategy-in-war-on-iran?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "2026-12-23T10:07:28Z",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-21T211551Z_1692693317_RC2LCPAWX5K7_RTRMADP_3_IRAQ-SECURITY-1797917883.jpg?resize=1920%2C1440",
+      "categories": [
+        "conflict",
+        "analysis"
+      ],
+      "relevanceScore": 9,
+      "isAnalysis": true,
+      "tags": []
+    },
+    {
+      "id": "ans-d2d0837f0b54",
+      "title": "Kiev, raid russo su ponte nord, 330mila senza elettricità",
+      "description": "Dieci morti in Ucraina in 48 ore alla vigilia della tregua",
+      "url": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/23/kiev-raid-russo-su-ponte-nord-330mila-senza-elettricita_4dd735d1-053c-4e17-b7d9-adabe75ef5c8.html",
+      "source": "ANSA",
+      "publishedAt": "2026-12-23T08:27:42Z",
+      "image": "https://www.ansa.it/webimages/img_1280x720/2026/12/23/1d3e2aa44e22cd5332128a7d7e34437e.jpg",
+      "categories": [
+        "conflict"
+      ],
+      "relevanceScore": 5,
+      "isAnalysis": false,
+      "tags": []
+    },
+    {
+      "id": "fra-41a266b5923b",
+      "title": "‘Music heals; explosions kill’: Ukrainian soldier swaps front line for bartending at Kyiv raves",
+      "description": "Stan, a 35-year-old National Guard soldier, returns to bartending at Kyiv's techno festivals when on leave from the front line. A former psychology student, he says rave culture offers a sense of community and helps him reconnect with civilian life amid the war. FRANCE 24 met him at the Laboratorium festival in Kyiv. P…",
+      "url": "https://www.france24.com/en/europe/20261223-music-explosions-kill-ukrainian-soldier-front-line-bartending-kyiv-raves",
+      "source": "France24",
+      "publishedAt": "2026-12-23T06:21:32Z",
+      "image": "https://s.france24.com/media/display/17f4dd2a-f1ac-11f1-a2dd-bb901a9e300d/w:1024/p:16x9/C9200T01-2.jpg",
+      "categories": [
+        "conflict"
+      ],
+      "relevanceScore": 7,
+      "isAnalysis": false,
+      "tags": []
+    },
+    {
+      "id": "deu-a9cc4a860bd0",
+      "title": "Could Russia-Ukraine Christmas truce lead to a longer ceasefire?",
+      "description": "A ceasefire between Russia and Ukraine over Christmas, New Year and Orthodox Christmas would bring three brief pauses in fighting. DW spoke to experts about why both sides need it now.",
+      "url": "https://www.dw.com/en/could-russia-ukraine-christmas-truce-lead-to-a-longer-ceasefire/a-80281193?maca=en-rss-en-world-4025-rdf",
+      "source": "Deutsche Welle",
+      "publishedAt": "2026-12-23T06:02:00Z",
+      "image": "https://static.dw.com/image/75225060_6.jpg",
+      "categories": [
+        "conflict"
+      ],
+      "relevanceScore": 7,
+      "isAnalysis": false,
+      "tags": []
+    },
+    {
       "id": "le -b40db22a2a54",
       "title": "Vladimir Putin: A dialogue of deception with Russians and G20 counterparts",
-      "description": "During his televised 'Direct Line' with Russians, as well as his mid-December videoconference appearance at the G20, the Russian leader was able to present his narrative without challenge. These carefully staged performances targeted not only Russian citizens but also European voters facing the ongoing war in Ukraine.",
+      "description": "During his televised 'Direct Line' with Russians, as well as his mid-December videoconference appearance at the G20, the Russian leader was able to present his narrative without challenge. These carefully staged performances target not only Russian citizens but also European voters facing the ongoing war in Ukraine.",
       "url": "https://www.lemonde.fr/en/opinion/article/2026/12/23/vladimir-putin-a-dialogue-of-deception-with-russians-and-g20-counterparts_6810791_23.html",
       "source": "Le Monde (EN)",
-      "publishedAt": "2026-12-23T03:46:29Z",
+      "publishedAt": "2026-12-23T03:46:27Z",
       "image": "https://img.lemde.fr/2026/12/10/499/0/5972/2986/644/322/60/0/50920b9_ftp-1-mnsmjp4fn9rq-2026-12-10t145259z-540028323-rc2x4paaq4fa-rtrmadp-3-russia-putin.JPG",
       "categories": [
         "conflict",
@@ -51,82 +173,6 @@
       "tags": []
     },
     {
-      "id": "al -33aa4ce00b05",
-      "title": "Russia pounds Ukraine’s Kyiv, Zaporizhzhia ahead of Christmas ceasefire",
-      "description": "Officials say one person was killed in a ballistic missile attack on Kyiv and six others in strikes on Zaporizhzhia.",
-      "url": "https://www.aljazeera.com/news/2026/12/23/russia-pounds-ukraines-kyiv-zaporizhzhia-ahead-of-christmas-ceasefire?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "2026-12-23T00:18:25Z",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b2afa9c-1797978780.jpg?resize=1920%2C1440",
-      "categories": [
-        "conflict"
-      ],
-      "relevanceScore": 12,
-      "isAnalysis": false,
-      "tags": []
-    },
-    {
-      "id": "deu-a9cc4a860bd0",
-      "title": "Could Russia-Ukraine Christmas truce lead to a longer ceasefire?",
-      "description": "A ceasefire between Russia and Ukraine over Christmas, New Year and Orthodox Christmas would bring three brief pauses in fighting. DW spoke to experts about why both sides need it now.",
-      "url": "https://www.dw.com/en/could-russia-ukraine-christmas-truce-lead-to-a-longer-ceasefire/a-80281193?maca=en-rss-en-world-4025-rdf",
-      "source": "Deutsche Welle",
-      "publishedAt": "2026-12-22T20:38:00Z",
-      "image": "https://static.dw.com/image/75225060_6.jpg",
-      "categories": [
-        "conflict"
-      ],
-      "relevanceScore": 7,
-      "isAnalysis": false,
-      "tags": []
-    },
-    {
-      "id": "bbc-9cde53a75af8",
-      "title": "What we know about Ukraine's new ballistic missile",
-      "description": "President Zelensky claims a ballistic missile developed in the country hit a Russian target successfully for the first time.",
-      "url": "https://www.bbc.co.uk/news/videos/c9lyylzgen4xo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "publishedAt": "2026-12-22T20:04:03Z",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c52d/live/4c430a20-fe40-11f1-b462-6bbda1ac84cb.jpg",
-      "categories": [
-        "conflict",
-        "analysis"
-      ],
-      "relevanceScore": 5,
-      "isAnalysis": true,
-      "tags": []
-    },
-    {
-      "id": "fra-4e883e5ef72a",
-      "title": "Knesset to probe claims of Iran strike",
-      "description": "Israeli Prime Minister Gadi Eisenkot has instructed a Knesset committee to investigate claims that former Prime Minister Benjamin Netanyahu was planning to launch a strike on Iran shortly before the new government was sworn in. The move comes just a day after Netanyahu claimed that it was Eisenkot himself who called of…",
-      "url": "https://www.france24.com/en/knesset-to-probe-claims-of-iran-strike",
-      "source": "France24",
-      "publishedAt": "2026-12-22T16:10:32Z",
-      "image": "https://s.france24.com/media/display/def8cdd8-fe21-11f1-8fba-93f4f5b28d02/w:1024/p:16x9/EN-20261222-160451-160629-CS-01.jpg",
-      "categories": [
-        "conflict"
-      ],
-      "relevanceScore": 4,
-      "isAnalysis": false,
-      "tags": []
-    },
-    {
-      "id": "the-7663fb3a3cb6",
-      "title": "Central Bank Deputy to Exit Ahead of Nabiullina Term Debate",
-      "description": "Chistyukhin will be the sixth deputy to leave the Bank of Russia since the February 2022 full-scale invasion of Ukraine.",
-      "url": "https://www.themoscowtimes.com/2026/12/22/central-bank-deputy-to-exit-ahead-of-nabiullina-term-debate-a812597",
-      "source": "The Moscow Times",
-      "publishedAt": "2026-12-22T14:51:18Z",
-      "image": "https://static.themoscowtimes.com/image/og/19/835554.jpg",
-      "categories": [
-        "conflict"
-      ],
-      "relevanceScore": 4,
-      "isAnalysis": false,
-      "tags": []
-    },
-    {
       "id": "kyi-14d5e032d2ff",
       "title": "Ukraine’s FP-7 Missile Scores First Clean Hit on Russian Forces, Zelensky Says",
       "description": "Ukraine has used its homegrown FP-7 ballistic missile in what President Volodymyr Zelensky called its first fully effective strike on a Russian military target. OSINT analysts said the missile hit Russian troops at a resort in occupied parts of Kherson region. Fire Point’s FP-7 is billed as a cheaper equivalent of the …",
@@ -138,21 +184,6 @@
         "conflict"
       ],
       "relevanceScore": 12,
-      "isAnalysis": false,
-      "tags": []
-    },
-    {
-      "id": "ans-d067081c3bb3",
-      "title": "Axios, 'vittima attentato Teheran era capo progetto armi chimiche'",
-      "description": "'Iran sospetta di Israele, Netanyahu aveva preso di mira quel settore bellico'",
-      "url": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/22/axios-vittima-attentato-teheran-era-capo-progetto-armi-chimiche_e4b75097-df52-4307-b27b-d8f318d93c1c.html",
-      "source": "ANSA",
-      "publishedAt": "2026-12-22T07:19:21Z",
-      "image": "https://www.ansa.it/webimages/img_1280x720/2026/12/21/aceeefcbdd874a7b1cf41742a6f6401d.jpg",
-      "categories": [
-        "conflict"
-      ],
-      "relevanceScore": 4,
       "isAnalysis": false,
       "tags": []
     },
@@ -185,37 +216,6 @@
         "humanitarian"
       ],
       "relevanceScore": 7,
-      "isAnalysis": false,
-      "tags": []
-    },
-    {
-      "id": "rfe-255efa4d5c8c",
-      "title": "Iran Presses UAE Over Ex-Commander's Air Raid Claims",
-      "description": "Iran has called on the United Arab Emirates to answer for a former Emirati air force commander's claim that the country carried out air operations inside Iran at the height of the war with the United States and Israel.",
-      "url": "https://www.rferl.org/a/iran-uae-attack-tehran-us-war/33924960.html",
-      "source": "RFE/RL",
-      "publishedAt": "2026-12-21T11:12:04Z",
-      "image": "https://gdb.rferl.org/c0ea553e-dfe3-4d72-f1e1-08df5c400b87_cx0_cy7_cw0_w800_h450.jpg",
-      "categories": [
-        "conflict",
-        "analysis"
-      ],
-      "relevanceScore": 9,
-      "isAnalysis": true,
-      "tags": []
-    },
-    {
-      "id": "npr-77f7a126462e",
-      "title": "Pope welcomes Christmas initiatives of Cuba prisoner release and ceasefire in Ukraine",
-      "description": "Leo made the comments at the close of his weekly Sunday noon blessing, his last before he presides over the Vatican's festive Christmas celebrations at the end of the week.",
-      "url": "https://www.npr.org/2026/12/20/g-s1-160583/pope-welcomes-christmas-initiatives-of-cuba-prisoner-release-and-ceasefire-in-ukraine",
-      "source": "NPR World",
-      "publishedAt": "2026-12-20T14:12:40Z",
-      "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/2570x1713+0+0/resize/2570x1713!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fda%2Fd3%2F0af0b854425a85af190303c336bd%2Fap26354417616161.jpg",
-      "categories": [
-        "conflict"
-      ],
-      "relevanceScore": 4,
       "isAnalysis": false,
       "tags": []
     }

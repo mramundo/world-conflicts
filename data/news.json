@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T23:59:36Z",
+  "updated": "2026-12-24T05:52:34Z",
   "source": "Public RSS — international outlets (strict filter)",
   "feedsOk": 14,
   "feedsTotal": 15,
@@ -10,8 +10,23 @@
       "description": "",
       "url": "https://asia.nikkei.com/politics/ukraine-war/southeast-asians-lured-into-russia-s-ukraine-war-by-fake-job-offers",
       "source": "Nikkei Asia",
-      "publishedAt": "2026-12-23T23:59:33Z",
+      "publishedAt": "2026-12-24T05:52:30Z",
       "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fcms-image-bucket-productionv3-ap-northeast-1-a7d2.s3.ap-northeast-1.amazonaws.com%2Fimages%2F9%2F5%2F7%2F0%2F13660759-2-eng-GB%2Fcda5e11154ba-photo_SXM2026122300005314.jpg?fit=cover&amp;gravity=faces&amp;dpr=2&amp;quality=medium&amp;source=nar-cms&amp;format=jpg&amp;width=1260&amp;height=630",
+      "categories": [
+        "conflict"
+      ],
+      "relevanceScore": 4,
+      "isAnalysis": false,
+      "tags": []
+    },
+    {
+      "id": "al -8432b03c8189",
+      "title": "Iran war live: Saudi downs Houthi missile, drones as fighting intensifies",
+      "description": "Saudi Arabia says its forces down a Houthi missile and drones as the group claims attacks on three energy sites.",
+      "url": "https://www.aljazeera.com/news/liveblog/2026/12/24/iran-war-live-houthi-drones-target-riyadh-four-tankers-ablaze-in-hormuz?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "2026-12-24T00:00:00Z",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-23T084144Z_53206523_RC2HDPA26BM1_RTRMADP_3_IRAN-CRISIS-YEMEN-AFTERMATH-1798091073.jpg?resize=1920%2C1440",
       "categories": [
         "conflict"
       ],
@@ -52,7 +67,7 @@
     {
       "id": "rfe-820044446946",
       "title": "SpaceX Admits Starlink Curbs That Hamper Ukraine's War Effort As Kyiv Challenges Their Legality",
-      "description": "WASHINGTON -- SpaceX has acknowledged imposing restrictions on Ukraine’s access to its Starlink satellite network after discovering that it was being used for drone warfare, offering its first detailed explanation of disruptions that Kyiv says undermined its ability to defend against Russian attacks. In a statement pub…",
+      "description": "SpaceX has acknowledged imposing restrictions on Ukraine’s access to its Starlink satellite network after discovering that it was being used for drone warfare, offering its first detailed explanation of disruptions that Kyiv says undermined its ability to defend against Russian attacks.",
       "url": "https://www.rferl.org/a/33926764.html",
       "source": "RFE/RL",
       "publishedAt": "2026-12-23T22:50:29Z",
@@ -61,24 +76,8 @@
         "conflict",
         "analysis"
       ],
-      "relevanceScore": 14,
+      "relevanceScore": 11,
       "isAnalysis": true,
-      "tags": []
-    },
-    {
-      "id": "the-900111086871",
-      "title": "Democratic senators call on Eisenkot to lift ban on medical evacuation for ill Palestinians",
-      "description": "Letter by over 20 Democrats is delivered day after Israel’s new prime minister met with TrumpMore than 20 Democratic senators are calling on Israel’s new prime minister, Gadi Eisenkot, to lift a ban that keeps critically ill Palestinians in Gaza from receiving treatment at hospitals in East Jerusalem and the occupied W…",
-      "url": "https://www.theguardian.com/us-news/2026/dec/23/democrats-eisenkot-letter",
-      "source": "The Guardian",
-      "publishedAt": "2026-12-23T21:29:06Z",
-      "image": "https://i.guim.co.uk/img/media/f5350990aee10429efc0e401151aff0861af1cdd/1052_898_2676_2140/master/2676.jpg?width=140&quality=85&auto=format&fit=max&s=9dd027de6772667a9e77af04e6e565e2",
-      "categories": [
-        "conflict",
-        "humanitarian"
-      ],
-      "relevanceScore": 7,
-      "isAnalysis": false,
       "tags": []
     },
     {
@@ -97,22 +96,6 @@
       "tags": []
     },
     {
-      "id": "al -212924ad6ff6",
-      "title": "Russian strikes kill at least 20 across Ukraine before Christmas ceasefire",
-      "description": "Canada summons Moscow&#039;s ambassador after a Russian drone hit a Canadian diplomatic residential building in Kyiv.",
-      "url": "https://www.aljazeera.com/news/2026/12/23/russian-strikes-kill-at-least-7-in-kyiv-hours-before-christmas-ceasefire?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "2026-12-23T20:42:49Z",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b2c276a8861-1798055786.jpg?resize=1920%2C1440",
-      "categories": [
-        "conflict",
-        "humanitarian"
-      ],
-      "relevanceScore": 6,
-      "isAnalysis": false,
-      "tags": []
-    },
-    {
       "id": "bbc-af5ddbcad48b",
       "title": "Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches",
       "description": "Those killed include a mother and her two daughters in Zaporizhzhia, as a sustained attack on Kyiv cut power to thousands.",
@@ -124,6 +107,21 @@
         "conflict"
       ],
       "relevanceScore": 9,
+      "isAnalysis": false,
+      "tags": []
+    },
+    {
+      "id": "the-2911bdcc7ce2",
+      "title": "US military kills two people in strike on alleged drug boat in Caribbean",
+      "description": "Latest attack brings number killed in boat strikes to at least 259 since Trump administration began campaign in 2025The US military said it killed two people in a strike on Tuesday on a small boat in the Caribbean Sea, continuing the Trump administration’s campaign against alleged drug traffickers in Latin America.The …",
+      "url": "https://www.theguardian.com/us-news/2026/dec/23/us-military-caribbean-drug-boat-strike-pentagon",
+      "source": "The Guardian",
+      "publishedAt": "2026-12-23T13:35:13Z",
+      "image": "https://i.guim.co.uk/img/media/9505c3bfe7b51cd08f87bf89dfa53ff03eba4388/444_0_2123_1700/master/2123.jpg?width=140&quality=85&auto=format&fit=max&s=31323120b142784a54191501ae11f828",
+      "categories": [
+        "conflict"
+      ],
+      "relevanceScore": 6,
       "isAnalysis": false,
       "tags": []
     },

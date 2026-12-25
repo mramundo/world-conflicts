@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T23:57:39Z",
+  "updated": "2026-12-25T05:41:20Z",
   "source": "Public RSS — international outlets (strict filter)",
   "feedsOk": 14,
   "feedsTotal": 15,
@@ -10,7 +10,7 @@
       "description": "",
       "url": "https://asia.nikkei.com/politics/ukraine-war/southeast-asians-lured-into-russia-s-ukraine-war-by-fake-job-offers",
       "source": "Nikkei Asia",
-      "publishedAt": "2026-12-24T23:57:36Z",
+      "publishedAt": "2026-12-25T05:41:18Z",
       "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fcms-image-bucket-productionv3-ap-northeast-1-a7d2.s3.ap-northeast-1.amazonaws.com%2Fimages%2F9%2F5%2F7%2F0%2F13660759-2-eng-GB%2Fcda5e11154ba-photo_SXM2026122300005314.jpg?fit=cover&amp;gravity=faces&amp;dpr=2&amp;quality=medium&amp;source=nar-cms&amp;format=jpg&amp;width=1260&amp;height=630",
       "categories": [
         "conflict"
@@ -20,17 +20,48 @@
       "tags": []
     },
     {
-      "id": "al -00e860ad0f45",
-      "title": "Libya’s eastern commander hands military command to son in succession move",
-      "description": "Eastern Libya&#039;s military commander Khalifa Haftar has handed control of the armed forces to his son, Saddam Haftar.",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/25-12-clip-libya-khalifa-haftar-saddam-haftar?traffic_source=rss",
+      "id": "al -0cb452a4c367",
+      "title": "Trump welcomes Russia-Ukraine Christmas ceasefire",
+      "description": "US President Donald Trump says he has spoken with Ukrainian President and Russian President Vladimir Putin.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/25-12-clip-trump-russia-ukraineceasefire?traffic_source=rss",
       "source": "Al Jazeera",
-      "publishedAt": "2026-12-24T23:28:18Z",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798154854.jpg?resize=1920%2C1080&amp;quality=80",
+      "publishedAt": "2026-12-25T03:58:01Z",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798171092.jpg?resize=1620%2C1080&amp;quality=80",
       "categories": [
         "conflict"
       ],
-      "relevanceScore": 4,
+      "relevanceScore": 5,
+      "isAnalysis": false,
+      "tags": []
+    },
+    {
+      "id": "rfe-3e6e8bc52797",
+      "title": "Russia-Ukraine Cease-Fire Mostly Holding As Kremlin Rebuffs Calls For Extension",
+      "description": "A Christmas truce between Ukraine and Russia was mostly holding early on December 25 despite claims of some violations along the front line over the first day of the US-brokered cease-fire.",
+      "url": "https://www.rferl.org/a/ukraine-russia--putin-zelenskyy-ceasefire-christmas-kyiv/33927380.html",
+      "source": "RFE/RL",
+      "publishedAt": "2026-12-25T02:47:05Z",
+      "image": "https://gdb.rferl.org/41fcdce9-d4ab-4c90-500e-08df5c40c93a_w800_h450.jpg",
+      "categories": [
+        "conflict",
+        "analysis"
+      ],
+      "relevanceScore": 14,
+      "isAnalysis": true,
+      "tags": []
+    },
+    {
+      "id": "ans-9fa7d47e485d",
+      "title": "Trump, 'parlato con Putin e Zelensky, speriamo che accordo regga'",
+      "description": "'Ottima cosa il cessate il fuoco, sarebbe fantastico mantenere la tregua'",
+      "url": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/25/trump-parlato-con-putin-e-zelensky-speriamo-che-accordo-regga_4d620401-7e5c-4ba4-aaf8-46ccdfc9332e.html",
+      "source": "ANSA",
+      "publishedAt": "2026-12-25T00:47:50Z",
+      "image": "https://www.ansa.it/webimages/img_1280x720/2026/12/23/fbeedb02d85893de40f3f81b3bfed827.jpg",
+      "categories": [
+        "conflict"
+      ],
+      "relevanceScore": 8,
       "isAnalysis": false,
       "tags": []
     },
@@ -40,8 +71,8 @@
       "description": "The US-brokered truce, which began late Wednesday, is the first of three 48-hour ceasefires between Russia and Ukraine to coincide with the December 25 Christmas, the New Year and the Orthodox Christmas in January.",
       "url": "https://www.lemonde.fr/en/international/article/2026/12/24/war-in-ukraine-christmas-truce-holds-despite-violations_6812302_4.html",
       "source": "Le Monde (EN)",
-      "publishedAt": "2026-12-24T22:56:08Z",
-      "image": "https://img.lemde.fr/2026/12/24/375/0/4500/2250/644/322/60/0/90d0b7a_ftp-1-wru1lzprspry-2026-12-24t170948z-1379722203-rc2gepa7ec9e-rtrmadp-3-christmas-season-ukraine.JPG",
+      "publishedAt": "2026-12-24T22:56:05Z",
+      "image": "https://img.lemde.fr/2026/12/24/660/0/7926/3963/644/322/60/0/064c6e3_ftp-1-ecm9obv0pyqh-44615d900d2841f6bc45ce1ecf9b45d4-0-177c1c2f0f8b47aeb04399423b629ed3.jpg",
       "categories": [
         "conflict"
       ],
@@ -122,37 +153,6 @@
       ],
       "relevanceScore": 10,
       "isAnalysis": false,
-      "tags": []
-    },
-    {
-      "id": "ans-862855937142",
-      "title": "Zelensky, 'tregua sia estesa ininterrottamente per due settimane'",
-      "description": "'L'Ucraina è pronta a porre fine alla guerra'",
-      "url": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/24/zelensky-tregua-sia-estesa-ininterrottamente-per-due-settimane_482d3944-92e3-4e76-9571-5550aad0437d.html",
-      "source": "ANSA",
-      "publishedAt": "2026-12-24T08:27:50Z",
-      "image": "https://www.ansa.it/webimages/img_1280x720/2026/12/22/34d8fc26400842d558c0c5968ad6ba09.jpg",
-      "categories": [
-        "conflict"
-      ],
-      "relevanceScore": 8,
-      "isAnalysis": false,
-      "tags": []
-    },
-    {
-      "id": "rfe-820044446946",
-      "title": "SpaceX Admits Starlink Curbs That Hamper Ukraine's War Effort As Kyiv Challenges Their Legality",
-      "description": "SpaceX has acknowledged imposing restrictions on Ukraine’s access to its Starlink satellite network after discovering that it was being used for drone warfare, offering its first detailed explanation of disruptions that Kyiv says undermined its ability to defend against Russian attacks.",
-      "url": "https://www.rferl.org/a/33926764.html",
-      "source": "RFE/RL",
-      "publishedAt": "2026-12-23T22:50:29Z",
-      "image": "https://gdb.rferl.org/1f67313a-da77-4024-75cb-08df13a869ed_w800_h450.jpg",
-      "categories": [
-        "conflict",
-        "analysis"
-      ],
-      "relevanceScore": 11,
-      "isAnalysis": true,
       "tags": []
     },
     {

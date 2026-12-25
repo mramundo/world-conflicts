@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-25T13:15:57Z",
+  "updated": "2026-12-25T19:36:57Z",
   "source": "Public RSS — international outlets (strict filter)",
-  "feedsOk": 14,
+  "feedsOk": 13,
   "feedsTotal": 15,
   "items": [
     {
@@ -10,7 +10,7 @@
       "description": "",
       "url": "https://asia.nikkei.com/politics/ukraine-war/southeast-asians-lured-into-russia-s-ukraine-war-by-fake-job-offers",
       "source": "Nikkei Asia",
-      "publishedAt": "2026-12-25T13:15:50Z",
+      "publishedAt": "2026-12-25T19:36:53Z",
       "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fcms-image-bucket-productionv3-ap-northeast-1-a7d2.s3.ap-northeast-1.amazonaws.com%2Fimages%2F9%2F5%2F7%2F0%2F13660759-2-eng-GB%2Fcda5e11154ba-photo_SXM2026122300005314.jpg?fit=cover&amp;gravity=faces&amp;dpr=2&amp;quality=medium&amp;source=nar-cms&amp;format=jpg&amp;width=1260&amp;height=630",
       "categories": [
         "conflict"
@@ -20,17 +20,33 @@
       "tags": []
     },
     {
-      "id": "al -7e3c3af9b212",
-      "title": "Israel finds its military most likely killed captive soldier in Gaza",
-      "description": "Sergeant Tamir Nimrodi was killed on October 9, 2023, during indiscriminate bombing of Gaza by Israeli forces.",
-      "url": "https://www.aljazeera.com/news/2026/12/25/israeli-army-probe-finds-it-killed-its-own-soldier-in-gaza?traffic_source=rss",
+      "id": "the-654caadd14ec",
+      "title": "Pope Leo laments ‘darkness of wars’ and warns of AI risks in Christmas message",
+      "description": "Pontiff decries civilian suffering in Ukraine, Sudan and Gaza and ‘grave violations of international humanitarian law’Pope Leo has lamented the “darkness of wars” while reiterating warnings over the risks associated with artificial intelligence during his traditional Christmas message.Leo addressed an estimated 25,000 …",
+      "url": "https://www.theguardian.com/world/2026/dec/25/pope-leo-laments-darkness-of-wars-warns-ai-risks-christmas-message",
+      "source": "The Guardian",
+      "publishedAt": "2026-12-25T14:57:53Z",
+      "image": "https://i.guim.co.uk/img/media/88cb9226c11a92b9df759fe2717a21e09d5c4adf/1448_423_1764_1411/master/1764.jpg?width=140&quality=85&auto=format&fit=max&s=5b76ca142e7b577ced88ccce2b602c11",
+      "categories": [
+        "conflict",
+        "humanitarian"
+      ],
+      "relevanceScore": 9,
+      "isAnalysis": false,
+      "tags": []
+    },
+    {
+      "id": "al -eb95bf02432b",
+      "title": "Russia says ceasefire holding as both sides report thousands of violations",
+      "description": "Ukraine reports 4,000 kamikaze drones in 24 hours as Russia accuses Kyiv of over 3,000 Christmas truce violations.",
+      "url": "https://www.aljazeera.com/news/2026/12/25/russia-says-ceasefire-holding-as-both-sides-report-thousands-of-violations?traffic_source=rss",
       "source": "Al Jazeera",
-      "publishedAt": "2026-12-25T09:54:06Z",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b2e316c2af02-1798189420.jpg?resize=1920%2C1440",
+      "publishedAt": "2026-12-25T13:23:27Z",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-25T081850Z_325935569_RC2HEPANLCWM_RTRMADP_3_CHRISTMAS-SEASON-UKRAINE-1798200602.jpg?resize=1920%2C1440",
       "categories": [
         "conflict"
       ],
-      "relevanceScore": 7,
+      "relevanceScore": 8,
       "isAnalysis": false,
       "tags": []
     },
@@ -96,17 +112,18 @@
       "tags": []
     },
     {
-      "id": "le -cb4192aa8883",
-      "title": "Ukraine and Russia report violations as Christmas truce nears end",
-      "description": "Despite a drop-off in large-scale attacks, Ukraine said Russian strikes had killed two people in the frontline Donetsk region, while Russia accused Ukraine of over 3,000 individual breaches.",
-      "url": "https://www.lemonde.fr/en/international/article/2026/12/24/war-in-ukraine-christmas-truce-holds-despite-violations_6812302_4.html",
+      "id": "le -7ef4f97ed99e",
+      "title": "Pope prays for end to 'darkness' in Gaza, Sudan, Ukraine during Christmas blessing",
+      "description": "Speaking in front of a crowd of thousands in St Peter's Square, Pope Leo XIV said civilian victims in Ukraine were becoming 'ever more numerous' and spoke of 'insufficient humanitarian aid' in Gaza and the 'seemingly endless war' in Sudan.",
+      "url": "https://www.lemonde.fr/en/international/article/2026/12/25/pope-prays-for-the-peace-of-christmas-to-spread-around-the-world_6812368_4.html",
       "source": "Le Monde (EN)",
-      "publishedAt": "2026-12-24T22:56:05Z",
-      "image": "https://img.lemde.fr/2026/12/24/660/0/7926/3963/644/322/60/0/064c6e3_ftp-1-ecm9obv0pyqh-44615d900d2841f6bc45ce1ecf9b45d4-0-177c1c2f0f8b47aeb04399423b629ed3.jpg",
+      "publishedAt": "2026-12-25T00:34:49Z",
+      "image": "https://img.lemde.fr/2026/12/25/376/0/4509/2254/644/322/60/0/6b6eeb1_ftp-1-pg9n0zuygt62-f35b2aa02dc0421695af6decdcdff74d-0-607201765f15413180859e4468a6d2f5.jpg",
       "categories": [
-        "conflict"
+        "conflict",
+        "humanitarian"
       ],
-      "relevanceScore": 8,
+      "relevanceScore": 6,
       "isAnalysis": false,
       "tags": []
     },
@@ -141,28 +158,13 @@
       "tags": []
     },
     {
-      "id": "the-b6835e37c7c3",
-      "title": "Russia has violated Christmas ceasefire but most parts are ‘calm’, says Zelenskyy – as it happened",
-      "description": "Ukrainian leader says there have been no missile attacks but accuses Moscow of artillery shelling and munitions dropped from dronesZelenskyy calls for two-week Christmas ceasefireUkraine received the bodies of 251 slain soldiers in an exchange with Russia, according to the Ukrainian security service (SBU), while Moscow…",
-      "url": "https://www.theguardian.com/world/live/2026/dec/24/europe-ukraine-russia-christmas-ceasefire-zelenskyy-putin-latest-news-updates",
-      "source": "The Guardian",
-      "publishedAt": "2026-12-24T14:06:53Z",
-      "image": "https://i.guim.co.uk/img/media/2f166bf071a7bd94bb2fc640c740102b50a4ecbf/437_0_6663_5333/master/6663.jpg?width=140&quality=85&auto=format&fit=max&s=1fc220941ad19f7b4ea9248060d9517a",
-      "categories": [
-        "conflict"
-      ],
-      "relevanceScore": 11,
-      "isAnalysis": false,
-      "tags": []
-    },
-    {
-      "id": "npr-440873416a16",
-      "title": "Nobel Peace Prize laureate discusses Christmas in Ukraine amid ongoing war",
-      "description": "NPR's Leila Fadel speaks with Nobel Peace Prize laureate Oleksandra Matviichuk about how Ukrainians are marking another Christmas under Russia's full-scale invasion.",
-      "url": "https://www.npr.org/2026/12/24/nx-s1-6089999/nobel-peace-prize-laureate-discusses-christmas-in-ukraine-amid-ongoing-war",
+      "id": "npr-fc309d1e2d3f",
+      "title": "Russian attack kills 2 as Moscow and Kyiv trade accusations of Christmas truce violations",
+      "description": "The ceasefire was scheduled to run from Wednesday to Friday, Christmas Day. Two more 48-hour ceasefires are planned for New Year's and Orthodox Christmas.",
+      "url": "https://www.npr.org/2026/12/24/nx-s1-6091208/russia-and-ukraine-accuse-each-other-of-violating-christmas-ceasefire",
       "source": "NPR World",
-      "publishedAt": "2026-12-24T09:46:00Z",
-      "image": "https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=nx-s1-6089999",
+      "publishedAt": "2026-12-24T14:40:34Z",
+      "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/8017x5344+0+0/resize/8017x5344!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F25%2Fe4%2F929c7f7b4e76b99f68b612546149%2Fap26359481498546.jpg",
       "categories": [
         "conflict"
       ],
@@ -197,21 +199,6 @@
         "conflict"
       ],
       "relevanceScore": 9,
-      "isAnalysis": false,
-      "tags": []
-    },
-    {
-      "id": "cs -1e923d3651da",
-      "title": "Austria has been neutral for 70 years. Russia is forcing a rethink.",
-      "description": "Russia's invasion of Ukraine is leading Austrians to reexamine the country's longtime commitment to neutrality.",
-      "url": "https://www.csmonitor.com/World/Europe/2026/1222/austria-neutrality-nato-eu-sky-shield-russia-ukraine?icid=rss",
-      "source": "CS Monitor",
-      "publishedAt": "2026-12-22T17:25:37Z",
-      "image": "https://images.csmonitor.com/csm/2026/12/1218_OAUSTRIANEUTRAL_lede.jpg?alias=standard_900x600",
-      "categories": [
-        "conflict"
-      ],
-      "relevanceScore": 4,
       "isAnalysis": false,
       "tags": []
     }

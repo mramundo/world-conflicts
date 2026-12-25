@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T05:41:20Z",
+  "updated": "2026-12-25T13:15:57Z",
   "source": "Public RSS — international outlets (strict filter)",
   "feedsOk": 14,
   "feedsTotal": 15,
@@ -10,7 +10,7 @@
       "description": "",
       "url": "https://asia.nikkei.com/politics/ukraine-war/southeast-asians-lured-into-russia-s-ukraine-war-by-fake-job-offers",
       "source": "Nikkei Asia",
-      "publishedAt": "2026-12-25T05:41:18Z",
+      "publishedAt": "2026-12-25T13:15:50Z",
       "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fcms-image-bucket-productionv3-ap-northeast-1-a7d2.s3.ap-northeast-1.amazonaws.com%2Fimages%2F9%2F5%2F7%2F0%2F13660759-2-eng-GB%2Fcda5e11154ba-photo_SXM2026122300005314.jpg?fit=cover&amp;gravity=faces&amp;dpr=2&amp;quality=medium&amp;source=nar-cms&amp;format=jpg&amp;width=1260&amp;height=630",
       "categories": [
         "conflict"
@@ -20,17 +20,47 @@
       "tags": []
     },
     {
-      "id": "al -0cb452a4c367",
-      "title": "Trump welcomes Russia-Ukraine Christmas ceasefire",
-      "description": "US President Donald Trump says he has spoken with Ukrainian President and Russian President Vladimir Putin.",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/25-12-clip-trump-russia-ukraineceasefire?traffic_source=rss",
+      "id": "al -7e3c3af9b212",
+      "title": "Israel finds its military most likely killed captive soldier in Gaza",
+      "description": "Sergeant Tamir Nimrodi was killed on October 9, 2023, during indiscriminate bombing of Gaza by Israeli forces.",
+      "url": "https://www.aljazeera.com/news/2026/12/25/israeli-army-probe-finds-it-killed-its-own-soldier-in-gaza?traffic_source=rss",
       "source": "Al Jazeera",
-      "publishedAt": "2026-12-25T03:58:01Z",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798171092.jpg?resize=1620%2C1080&amp;quality=80",
+      "publishedAt": "2026-12-25T09:54:06Z",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b2e316c2af02-1798189420.jpg?resize=1920%2C1440",
       "categories": [
         "conflict"
       ],
-      "relevanceScore": 5,
+      "relevanceScore": 7,
+      "isAnalysis": false,
+      "tags": []
+    },
+    {
+      "id": "the-95fba2dd0810",
+      "title": "Russia Accuses Ukraine of 3,210 Ceasefire Violations",
+      "description": "The Kremlin claimed that Russian troops were strictly observing the temporary truce despite Ukrainian President Zelensky reporting civilian deaths near the front lines.",
+      "url": "https://www.themoscowtimes.com/2026/12/25/russia-accuses-ukraine-of-3-210-ceasefire-violations-a812613",
+      "source": "The Moscow Times",
+      "publishedAt": "2026-12-25T09:19:35Z",
+      "image": "https://static.themoscowtimes.com/image/og/d6/2026-12-24t084249z-2132290894-rc2vdpaaxyyv-rtrmadp-3-ukraine.jpg",
+      "categories": [
+        "conflict"
+      ],
+      "relevanceScore": 12,
+      "isAnalysis": false,
+      "tags": []
+    },
+    {
+      "id": "kyi-6dcd13e5827f",
+      "title": "Russia Launches 101 Assaults, Over 4,000 Drones Despite Christmas Truce",
+      "description": "Despite the start of a US-brokered 48-hour Christmas ceasefire on Thursday, Ukraine’s General Staff has reported 101 combat clashes, 4,033 Russian kamikaze drones, and 655 shelling attacks. In the Zaporizhzhia region alone, 516 Russian strikes hit 47 settlements and wounded four people, while Moscow claimed it observed…",
+      "url": "https://www.kyivpost.com/post/93909",
+      "source": "Kyiv Post",
+      "publishedAt": "2026-12-25T07:31:00Z",
+      "image": "https://static.kyivpost.com/storage/2026/12/25/2098417febc4f1ac95a249fa6f9bd63e.png?w=640&q=90&f=jpg",
+      "categories": [
+        "conflict"
+      ],
+      "relevanceScore": 12,
       "isAnalysis": false,
       "tags": []
     },
@@ -41,7 +71,7 @@
       "url": "https://www.rferl.org/a/ukraine-russia--putin-zelenskyy-ceasefire-christmas-kyiv/33927380.html",
       "source": "RFE/RL",
       "publishedAt": "2026-12-25T02:47:05Z",
-      "image": "https://gdb.rferl.org/41fcdce9-d4ab-4c90-500e-08df5c40c93a_w800_h450.jpg",
+      "image": "https://gdb.rferl.org/73c0312c-1208-4c69-502c-08df5c40c93a_w800_h450.jpg",
       "categories": [
         "conflict",
         "analysis"
@@ -67,8 +97,8 @@
     },
     {
       "id": "le -cb4192aa8883",
-      "title": "War in Ukraine: Christmas truce holds despite violations",
-      "description": "The US-brokered truce, which began late Wednesday, is the first of three 48-hour ceasefires between Russia and Ukraine to coincide with the December 25 Christmas, the New Year and the Orthodox Christmas in January.",
+      "title": "Ukraine and Russia report violations as Christmas truce nears end",
+      "description": "Despite a drop-off in large-scale attacks, Ukraine said Russian strikes had killed two people in the frontline Donetsk region, while Russia accused Ukraine of over 3,000 individual breaches.",
       "url": "https://www.lemonde.fr/en/international/article/2026/12/24/war-in-ukraine-christmas-truce-holds-despite-violations_6812302_4.html",
       "source": "Le Monde (EN)",
       "publishedAt": "2026-12-24T22:56:05Z",
@@ -76,7 +106,7 @@
       "categories": [
         "conflict"
       ],
-      "relevanceScore": 7,
+      "relevanceScore": 8,
       "isAnalysis": false,
       "tags": []
     },
@@ -141,21 +171,6 @@
       "tags": []
     },
     {
-      "id": "the-073f4902a101",
-      "title": "As Christmas Truce Begins, Russia and Ukraine Trade Blame Over Ceasefire Violations",
-      "description": "Though Ukrainian and Russian cities have been spared air strikes, both sides have accused the other of violating the ceasefire on the battlefield.",
-      "url": "https://www.themoscowtimes.com/2026/12/24/as-christmas-truce-begins-russia-and-ukraine-trade-blame-over-ceasefire-a812609",
-      "source": "The Moscow Times",
-      "publishedAt": "2026-12-24T08:38:11Z",
-      "image": "https://static.themoscowtimes.com/image/og/17/photo-2026-12-24-11-26-20.jpg",
-      "categories": [
-        "conflict"
-      ],
-      "relevanceScore": 10,
-      "isAnalysis": false,
-      "tags": []
-    },
-    {
       "id": "deu-a9cc4a860bd0",
       "title": "Could Russia-Ukraine Christmas truce lead to a longer ceasefire?",
       "description": "A ceasefire between Russia and Ukraine over Christmas, New Year and Orthodox Christmas would bring three brief pauses in fighting. DW spoke to experts about why both sides need it now.",
@@ -197,21 +212,6 @@
         "conflict"
       ],
       "relevanceScore": 4,
-      "isAnalysis": false,
-      "tags": []
-    },
-    {
-      "id": "kyi-14d5e032d2ff",
-      "title": "Ukraine’s FP-7 Missile Scores First Clean Hit on Russian Forces, Zelensky Says",
-      "description": "Ukraine has used its homegrown FP-7 ballistic missile in what President Volodymyr Zelensky called its first fully effective strike on a Russian military target. OSINT analysts said the missile hit Russian troops at a resort in occupied parts of Kherson region. Fire Point’s FP-7 is billed as a cheaper equivalent of the …",
-      "url": "https://www.kyivpost.com/post/93644",
-      "source": "Kyiv Post",
-      "publishedAt": "2026-12-22T09:26:31Z",
-      "image": "https://static.kyivpost.com/storage/2026/09/20/ac2bb5357fb73c6b68a969eccd1ae463.webp?w=640&q=90&f=jpg",
-      "categories": [
-        "conflict"
-      ],
-      "relevanceScore": 12,
       "isAnalysis": false,
       "tags": []
     }

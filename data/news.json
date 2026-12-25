@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T19:36:57Z",
+  "updated": "2026-12-25T23:44:56Z",
   "source": "Public RSS — international outlets (strict filter)",
   "feedsOk": 13,
   "feedsTotal": 15,
@@ -10,12 +10,42 @@
       "description": "",
       "url": "https://asia.nikkei.com/politics/ukraine-war/southeast-asians-lured-into-russia-s-ukraine-war-by-fake-job-offers",
       "source": "Nikkei Asia",
-      "publishedAt": "2026-12-25T19:36:53Z",
+      "publishedAt": "2026-12-25T23:44:54Z",
       "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fcms-image-bucket-productionv3-ap-northeast-1-a7d2.s3.ap-northeast-1.amazonaws.com%2Fimages%2F9%2F5%2F7%2F0%2F13660759-2-eng-GB%2Fcda5e11154ba-photo_SXM2026122300005314.jpg?fit=cover&amp;gravity=faces&amp;dpr=2&amp;quality=medium&amp;source=nar-cms&amp;format=jpg&amp;width=1260&amp;height=630",
       "categories": [
         "conflict"
       ],
       "relevanceScore": 4,
+      "isAnalysis": false,
+      "tags": []
+    },
+    {
+      "id": "kyi-ba78a42d9d9a",
+      "title": "Russia Carries Out 38 Attacks Despite Christmas Truce, General Staff Says",
+      "description": "Russian forces carried out 38 attacks on Ukrainian positions on Friday, Dec. 25, despite the Christmas ceasefire, the General Staff of Ukraine’s Armed Forces (AFU) said in its evening operational update. Russia reportedly also used 2,949 kamikaze drones and shelled settlements and frontline positions 144 times, althoug…",
+      "url": "https://www.kyivpost.com/post/93988",
+      "source": "Kyiv Post",
+      "publishedAt": "2026-12-25T20:43:10Z",
+      "image": "https://static.kyivpost.com/storage/2026/12/25/a7b7c98013237145e434d4ab7dc2faee.jpeg?w=640&q=90&f=jpg",
+      "categories": [
+        "conflict"
+      ],
+      "relevanceScore": 12,
+      "isAnalysis": false,
+      "tags": []
+    },
+    {
+      "id": "al -9b23b41a22f0",
+      "title": "Air strike hits Yemen fuel port as Houthis claim gains in Taiz",
+      "description": "Houthi media report two dead in the Ras Isa attack as thousands of families flee fighting in southwestern Yemen.",
+      "url": "https://www.aljazeera.com/news/2026/12/25/air-attack-kills-two-at-yemen-fuel-port?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "2026-12-25T17:51:58Z",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-25T142840Z_1383231651_RC20FPAES29C_RTRMADP_3_IRAN-CRISIS-YEMEN-TAIZ-1798216165.jpg?resize=1920%2C1440",
+      "categories": [
+        "conflict"
+      ],
+      "relevanceScore": 8,
       "isAnalysis": false,
       "tags": []
     },
@@ -36,21 +66,6 @@
       "tags": []
     },
     {
-      "id": "al -eb95bf02432b",
-      "title": "Russia says ceasefire holding as both sides report thousands of violations",
-      "description": "Ukraine reports 4,000 kamikaze drones in 24 hours as Russia accuses Kyiv of over 3,000 Christmas truce violations.",
-      "url": "https://www.aljazeera.com/news/2026/12/25/russia-says-ceasefire-holding-as-both-sides-report-thousands-of-violations?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "2026-12-25T13:23:27Z",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-25T081850Z_325935569_RC2HEPANLCWM_RTRMADP_3_CHRISTMAS-SEASON-UKRAINE-1798200602.jpg?resize=1920%2C1440",
-      "categories": [
-        "conflict"
-      ],
-      "relevanceScore": 8,
-      "isAnalysis": false,
-      "tags": []
-    },
-    {
       "id": "the-95fba2dd0810",
       "title": "Russia Accuses Ukraine of 3,210 Ceasefire Violations",
       "description": "The Kremlin claimed that Russian troops were strictly observing the temporary truce despite Ukrainian President Zelensky reporting civilian deaths near the front lines.",
@@ -58,21 +73,6 @@
       "source": "The Moscow Times",
       "publishedAt": "2026-12-25T09:19:35Z",
       "image": "https://static.themoscowtimes.com/image/og/d6/2026-12-24t084249z-2132290894-rc2vdpaaxyyv-rtrmadp-3-ukraine.jpg",
-      "categories": [
-        "conflict"
-      ],
-      "relevanceScore": 12,
-      "isAnalysis": false,
-      "tags": []
-    },
-    {
-      "id": "kyi-6dcd13e5827f",
-      "title": "Russia Launches 101 Assaults, Over 4,000 Drones Despite Christmas Truce",
-      "description": "Despite the start of a US-brokered 48-hour Christmas ceasefire on Thursday, Ukraine’s General Staff has reported 101 combat clashes, 4,033 Russian kamikaze drones, and 655 shelling attacks. In the Zaporizhzhia region alone, 516 Russian strikes hit 47 settlements and wounded four people, while Moscow claimed it observed…",
-      "url": "https://www.kyivpost.com/post/93909",
-      "source": "Kyiv Post",
-      "publishedAt": "2026-12-25T07:31:00Z",
-      "image": "https://static.kyivpost.com/storage/2026/12/25/2098417febc4f1ac95a249fa6f9bd63e.png?w=640&q=90&f=jpg",
       "categories": [
         "conflict"
       ],
@@ -128,21 +128,6 @@
       "tags": []
     },
     {
-      "id": "bbc-ce86bfbe4218",
-      "title": "'We're on constant combat alert': Uneasy Christmas near Ukraine front line as ceasefire begins",
-      "description": "Troops near Sumy tell the BBC they won't hesitate to act if Russian forces appear to be preparing to attack.",
-      "url": "https://www.bbc.co.uk/news/articles/cmd77n2q87qno?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "publishedAt": "2026-12-24T20:56:02Z",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3b83/live/71de7e80-ffe0-11f1-857b-116d6e26972c.jpg",
-      "categories": [
-        "conflict"
-      ],
-      "relevanceScore": 11,
-      "isAnalysis": false,
-      "tags": []
-    },
-    {
       "id": "fra-f93aa5e6ce4a",
       "title": "Ukraine, Russia say Christmas truce largely holding despite violations reported by both sides",
       "description": "A temporary US-brokered Christmas truce on Thursday was largely holding between Kyiv and Moscow, despite each accusing the other of violations along the front line. The 48-hour ceasefire is the first of three planned around the holidays, but negotiations to end the war remain deadlocked.",
@@ -154,6 +139,21 @@
         "conflict"
       ],
       "relevanceScore": 11,
+      "isAnalysis": false,
+      "tags": []
+    },
+    {
+      "id": "bbc-47ac43ffc1d9",
+      "title": "'The silence frightens us': Ceasefire brings uneasy Christmas calm for Ukrainians",
+      "description": "A family tells the BBC's Paul Adams how the Christmas truce brings little reprieve for the war-weary city of Sumy.",
+      "url": "https://www.bbc.co.uk/news/videos/c37004k7zk2ro?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "publishedAt": "2026-12-24T19:53:56Z",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3059/live/8a761170-ffd0-11f1-857b-116d6e26972c.jpg",
+      "categories": [
+        "conflict"
+      ],
+      "relevanceScore": 9,
       "isAnalysis": false,
       "tags": []
     },

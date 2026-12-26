@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T23:44:56Z",
+  "updated": "2026-12-26T04:59:14Z",
   "source": "Public RSS — international outlets (strict filter)",
   "feedsOk": 13,
   "feedsTotal": 15,
@@ -10,12 +10,27 @@
       "description": "",
       "url": "https://asia.nikkei.com/politics/ukraine-war/southeast-asians-lured-into-russia-s-ukraine-war-by-fake-job-offers",
       "source": "Nikkei Asia",
-      "publishedAt": "2026-12-25T23:44:54Z",
+      "publishedAt": "2026-12-26T04:59:08Z",
       "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fcms-image-bucket-productionv3-ap-northeast-1-a7d2.s3.ap-northeast-1.amazonaws.com%2Fimages%2F9%2F5%2F7%2F0%2F13660759-2-eng-GB%2Fcda5e11154ba-photo_SXM2026122300005314.jpg?fit=cover&amp;gravity=faces&amp;dpr=2&amp;quality=medium&amp;source=nar-cms&amp;format=jpg&amp;width=1260&amp;height=630",
       "categories": [
         "conflict"
       ],
       "relevanceScore": 4,
+      "isAnalysis": false,
+      "tags": []
+    },
+    {
+      "id": "al -b11f8a71fa22",
+      "title": "Russian missile attack hits Kyiv after Christmas truce ends, says mayor",
+      "description": "Ballistic missile attack hits infrastructure facility, Mayor Vitali Klitschko says after 48-hour ceasefire expires.",
+      "url": "https://www.aljazeera.com/news/2026/12/26/russian-missile-attack-hits-kyiv-after-christmas-truce-ends-says-mayor?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "2026-12-26T01:27:27Z",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/epa_6b2f04bdb43a-1798243517.jpg?resize=1920%2C1440",
+      "categories": [
+        "conflict"
+      ],
+      "relevanceScore": 10,
       "isAnalysis": false,
       "tags": []
     },
@@ -35,17 +50,17 @@
       "tags": []
     },
     {
-      "id": "al -9b23b41a22f0",
-      "title": "Air strike hits Yemen fuel port as Houthis claim gains in Taiz",
-      "description": "Houthi media report two dead in the Ras Isa attack as thousands of families flee fighting in southwestern Yemen.",
-      "url": "https://www.aljazeera.com/news/2026/12/25/air-attack-kills-two-at-yemen-fuel-port?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "2026-12-25T17:51:58Z",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-25T142840Z_1383231651_RC20FPAES29C_RTRMADP_3_IRAN-CRISIS-YEMEN-TAIZ-1798216165.jpg?resize=1920%2C1440",
+      "id": "ans-07eb24fa5b92",
+      "title": "'Israele ha fissato al 15 aprile la scadenza per smantellare Hamas'",
+      "description": "Eisenkot vede Netanyahu dopo l'incontro con Trump, 'con gli Usa creeremo un forum strategico incentrato su obiettivi di guerra'",
+      "url": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/25/israele-ha-fissato-al-15-aprile-la-scadenza-per-smantellare-hamas_cb51a1e9-6199-422b-9d08-0bcd998a0e6f.html",
+      "source": "ANSA",
+      "publishedAt": "2026-12-25T20:25:48Z",
+      "image": "https://www.ansa.it/webimages/img_1280x720/2026/12/6/484eb518810c5d158877d7985ebb7641.jpg",
       "categories": [
         "conflict"
       ],
-      "relevanceScore": 8,
+      "relevanceScore": 5,
       "isAnalysis": false,
       "tags": []
     },
@@ -62,6 +77,21 @@
         "humanitarian"
       ],
       "relevanceScore": 9,
+      "isAnalysis": false,
+      "tags": []
+    },
+    {
+      "id": "le -5ef8584879a7",
+      "title": "SpaceX admits to restricting Starlink, hindering Kyiv's offensive and defensive capabilities",
+      "description": "Elon Musk, the company's CEO, stands by the decision, accusing Ukraine of violating Starlink's terms of service. US lawmakers are now calling for an investigation.",
+      "url": "https://www.lemonde.fr/en/international/article/2026/12/25/spacex-admits-to-restricting-starlink-hindering-kyiv-s-offensive-and-defensive-capabilities_6812797_4.html",
+      "source": "Le Monde (EN)",
+      "publishedAt": "2026-12-25T14:55:26Z",
+      "image": "https://img.lemde.fr/2026/12/25/485/0/5821/2910/644/322/60/0/3095de0_upload-1-exriicyknywd-afp-20261020-d3v477b-v1-highres-ukrainerussiaconflictwar.jpg",
+      "categories": [
+        "conflict"
+      ],
+      "relevanceScore": 5,
       "isAnalysis": false,
       "tags": []
     },
@@ -94,37 +124,6 @@
       ],
       "relevanceScore": 14,
       "isAnalysis": true,
-      "tags": []
-    },
-    {
-      "id": "ans-9fa7d47e485d",
-      "title": "Trump, 'parlato con Putin e Zelensky, speriamo che accordo regga'",
-      "description": "'Ottima cosa il cessate il fuoco, sarebbe fantastico mantenere la tregua'",
-      "url": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/25/trump-parlato-con-putin-e-zelensky-speriamo-che-accordo-regga_4d620401-7e5c-4ba4-aaf8-46ccdfc9332e.html",
-      "source": "ANSA",
-      "publishedAt": "2026-12-25T00:47:50Z",
-      "image": "https://www.ansa.it/webimages/img_1280x720/2026/12/23/fbeedb02d85893de40f3f81b3bfed827.jpg",
-      "categories": [
-        "conflict"
-      ],
-      "relevanceScore": 8,
-      "isAnalysis": false,
-      "tags": []
-    },
-    {
-      "id": "le -7ef4f97ed99e",
-      "title": "Pope prays for end to 'darkness' in Gaza, Sudan, Ukraine during Christmas blessing",
-      "description": "Speaking in front of a crowd of thousands in St Peter's Square, Pope Leo XIV said civilian victims in Ukraine were becoming 'ever more numerous' and spoke of 'insufficient humanitarian aid' in Gaza and the 'seemingly endless war' in Sudan.",
-      "url": "https://www.lemonde.fr/en/international/article/2026/12/25/pope-prays-for-the-peace-of-christmas-to-spread-around-the-world_6812368_4.html",
-      "source": "Le Monde (EN)",
-      "publishedAt": "2026-12-25T00:34:49Z",
-      "image": "https://img.lemde.fr/2026/12/25/376/0/4509/2254/644/322/60/0/6b6eeb1_ftp-1-pg9n0zuygt62-f35b2aa02dc0421695af6decdcdff74d-0-607201765f15413180859e4468a6d2f5.jpg",
-      "categories": [
-        "conflict",
-        "humanitarian"
-      ],
-      "relevanceScore": 6,
-      "isAnalysis": false,
       "tags": []
     },
     {

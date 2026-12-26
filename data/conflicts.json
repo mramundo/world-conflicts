@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T11:34:55Z",
+  "updated": "2026-12-26T17:27:53Z",
   "source": "curated seed + live Wikipedia infobox scrape + news cross-reference",
   "wikipediaListRevision": "2026-12-23T15:28:18Z",
   "items": [
@@ -24,7 +24,7 @@
       "wikipediaPage": "Russo-Ukrainian_War",
       "lastUpdate": "2026-12-21",
       "wikipediaRevision": "2026-12-21T16:02:49Z",
-      "recentNewsCount": 7
+      "recentNewsCount": 6
     },
     {
       "id": "il-ps",
@@ -45,9 +45,9 @@
         "Asymmetric"
       ],
       "wikipediaPage": "Gaza_war",
-      "lastUpdate": "2026-12-25",
-      "wikipediaRevision": "2026-12-25T15:00:43Z",
-      "recentNewsCount": 0
+      "lastUpdate": "2026-12-26",
+      "wikipediaRevision": "2026-12-26T13:16:00Z",
+      "recentNewsCount": 1
     },
     {
       "id": "sd-war",
@@ -227,7 +227,7 @@
       "wikipediaPage": "Boko_Haram_insurgency",
       "lastUpdate": "2026-12-10",
       "wikipediaRevision": "2026-12-10T06:31:03Z",
-      "recentNewsCount": 2
+      "recentNewsCount": 1
     },
     {
       "id": "mx-cartels",
@@ -270,7 +270,7 @@
       ],
       "wikipediaPage": "Haitian_crisis_(2018%E2%80%93present)",
       "lastUpdate": "2026-04-21",
-      "recentNewsCount": 1
+      "recentNewsCount": 0
     },
     {
       "id": "af-tb",
@@ -293,7 +293,7 @@
       "lastUpdate": "2026-12-26",
       "casualtiesSource": "wikipedia",
       "wikipediaRevision": "2026-12-26T10:36:57Z",
-      "recentNewsCount": 1
+      "recentNewsCount": 0
     },
     {
       "id": "ir-proxy",
@@ -316,7 +316,7 @@
       ],
       "wikipediaPage": "Iran%E2%80%93Israel_proxy_conflict",
       "lastUpdate": "2026-04-21",
-      "recentNewsCount": 0
+      "recentNewsCount": 2
     },
     {
       "id": "et-am",
@@ -428,7 +428,7 @@
       "wikipediaPage": "Red_Sea_crisis",
       "lastUpdate": "2026-12-22",
       "wikipediaRevision": "2026-12-22T03:42:19Z",
-      "recentNewsCount": 0
+      "recentNewsCount": 1
     },
     {
       "id": "wb-isr",

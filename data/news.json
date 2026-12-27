@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-27T08:23:31Z",
+  "updated": "2026-12-27T15:55:43Z",
   "source": "Public RSS — international outlets (strict filter)",
-  "feedsOk": 13,
+  "feedsOk": 12,
   "feedsTotal": 15,
   "items": [
     {
@@ -10,7 +10,7 @@
       "description": "",
       "url": "https://asia.nikkei.com/photos/in-focus-thai-cambodian-border-a-year-after-latest-ceasefire",
       "source": "Nikkei Asia",
-      "publishedAt": "2026-12-27T08:23:28Z",
+      "publishedAt": "2026-12-27T15:55:40Z",
       "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fcms-image-bucket-productionv3-ap-northeast-1-a7d2.s3.ap-northeast-1.amazonaws.com%2Fimages%2F9%2F6%2F6%2F3%2F13633669-1-eng-GB%2Fafa6d56c2c33-thai1.png?fit=cover&amp;gravity=faces&amp;dpr=2&amp;quality=medium&amp;source=nar-cms&amp;format=jpg&amp;width=1260&amp;height=630",
       "categories": [
         "conflict"
@@ -20,32 +20,63 @@
       "tags": []
     },
     {
-      "id": "ans-28347b13ea80",
-      "title": "Ultimatum di Israele ad Hamas, manifestazioni a Tel Aviv",
-      "description": "'Oltre 120 feriti fra cui 37 agenti', 29 gli arresti'. Raid su Gaza, 11 morti. Gli Houthi attaccano Yemen e Riad. Ucciso un capo di Hezbollah",
-      "url": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/27/ultimatum-di-israele-ad-hamas-manifestazioni-a-tel-aviv_cb51a1e9-6199-422b-9d08-0bcd998a0e6f.html",
-      "source": "ANSA",
-      "publishedAt": "2026-12-27T07:40:51Z",
-      "image": "https://www.ansa.it/webimages/img_1280x720/2026/12/27/c89a93c12319d28b3f72cdce306e2c4c.jpg",
+      "id": "al -98c27c9a2328",
+      "title": "‘The first wish is to feel safe’: Gaza’s youth write their hopes for 2027",
+      "description": "After years of war and displacement, young Palestinians are slowly reclaiming routines and ambitions for the year ahead.",
+      "url": "https://www.aljazeera.com/features/longform/2026/12/27/the-first-wish-is-to-feel-safe-gazas-youth-write-their-hopes-for-2027?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "2026-12-27T14:54:31Z",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/873A3149-copy-1798362947.jpeg?resize=1920%2C1440",
+      "categories": [
+        "conflict",
+        "analysis"
+      ],
+      "relevanceScore": 7,
+      "isAnalysis": true,
+      "tags": []
+    },
+    {
+      "id": "le -b7746dcd2ffb",
+      "title": "Lebanon slams 'dangerous escalation' after Israeli strike kills Hezbollah commander",
+      "description": "Hezbollah said senior commander Mohammad Ali Sharaf, known as Abu Issa, was killed in an Israeli attack near Beirut late on Saturday.",
+      "url": "https://www.lemonde.fr/en/international/article/2026/12/27/hezbollah-confirms-death-of-senior-commander-in-israeli-strike_6813919_4.html",
+      "source": "Le Monde (EN)",
+      "publishedAt": "2026-12-27T09:42:14Z",
+      "image": "https://img.lemde.fr/2026/12/27/500/0/6000/3000/644/322/60/0/8d3f90e_ftp-1-thbh1jbhho00-2026-12-27t100038z-2098594925-rc26gpa06vk2-rtrmadp-3-lebanon-israel.JPG",
       "categories": [
         "conflict"
       ],
-      "relevanceScore": 3,
+      "relevanceScore": 5,
       "isAnalysis": false,
       "tags": []
     },
     {
-      "id": "bbc-9f92ca6717ab",
-      "title": "Hezbollah's top military commander killed in Israeli air strike",
-      "description": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
-      "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "publishedAt": "2026-12-27T06:48:17Z",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a6cf/live/ce43c980-01a4-11f2-83aa-1be806eb3ef7.jpg",
+      "id": "deu-11729fd66730",
+      "title": "Israel: Pro-Netanyahu protesters clash with police in Tel Aviv",
+      "description": "Another protest against the new Israeli government has turned violent, with several police officers hurt in clashes. Former Prime Minister Benjamin Netanyahu has urged nonviolence but appealed for further rallies.",
+      "url": "https://www.dw.com/en/israel-pro-netanyahu-protesters-clash-with-police-in-tel-aviv/a-80299682?maca=en-rss-en-world-4025-rdf",
+      "source": "Deutsche Welle",
+      "publishedAt": "2026-12-27T08:44:00Z",
+      "image": "https://static.dw.com/image/80299667_6.jpg",
       "categories": [
         "conflict"
       ],
-      "relevanceScore": 10,
+      "relevanceScore": 7,
+      "isAnalysis": false,
+      "tags": []
+    },
+    {
+      "id": "ans-28347b13ea80",
+      "title": "Ultimatum di Israele ad Hamas, 'disarmi per il 15 aprile o sarà guerra'",
+      "description": "Ancora raid su Gaza, 11 morti. Gli Houthi colpiscono Yemen e Riad, caos Hezbollah a Beirut",
+      "url": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/27/ultimatum-di-israele-ad-hamas-manifestazioni-a-tel-aviv_cb51a1e9-6199-422b-9d08-0bcd998a0e6f.html",
+      "source": "ANSA",
+      "publishedAt": "2026-12-27T08:42:43Z",
+      "image": "https://www.ansa.it/webimages/img_1280x720/2026/12/27/c89a93c12319d28b3f72cdce306e2c4c.jpg",
+      "categories": [
+        "conflict"
+      ],
+      "relevanceScore": 6,
       "isAnalysis": false,
       "tags": []
     },
@@ -65,62 +96,17 @@
       "tags": []
     },
     {
-      "id": "al -1dcdd691929a",
-      "title": "Iran war live: Israel kills Hezbollah chief of staff in strike near Beirut",
-      "description": "Israel&#039;s military claims attack on Hezbollah chief of staff as the group&#039;s supporters resume protests in Beirut.",
-      "url": "https://www.aljazeera.com/news/liveblog/2026/12/27/iran-war-live-israel-claims-killing-hezbollah-official-iraq-on-high-alert?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "2026-12-27T00:00:00Z",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-04T070034Z_17172986_RC2XYOABD211_RTRMADP_3_IRAN-CRISIS-OMAN-ATTACKS-1796550511.jpg?resize=1200%2C630",
-      "categories": [
-        "conflict"
-      ],
-      "relevanceScore": 7,
-      "isAnalysis": false,
-      "tags": []
-    },
-    {
-      "id": "le -c387a641734d",
-      "title": "Ukraine's Lviv-Kremenchuk night train on Christmas Eve: 'I only wish for one thing: a sky without Russian missiles'",
-      "description": "On the evening of December 24, taking advantage of a 48-hour truce between Ukraine and Russia, around 500 passengers boarded the train linking Lviv, in the west, to Kremenchuk, on the banks of the Dnipro River. Displaced people, retirees, students and railway workers told the story of a country exhausted by war.",
-      "url": "https://www.lemonde.fr/en/international/article/2026/12/26/ukraine-s-lviv-kremenchuk-night-train-on-christmas-eve-i-only-wish-for-one-thing-a-sky-without-russian-missiles_6813589_4.html",
-      "source": "Le Monde (EN)",
-      "publishedAt": "2026-12-26T18:34:28Z",
-      "image": "https://img.lemde.fr/2026/12/26/980/0/6427/3213/644/322/60/0/7be831d_upload-1-5zzjjupwrygx-sitararajh-lemonde-25.jpg",
-      "categories": [
-        "conflict"
-      ],
-      "relevanceScore": 10,
-      "isAnalysis": false,
-      "tags": []
-    },
-    {
-      "id": "fra-808cd471046a",
-      "title": "Russia restarts strikes across Ukraine",
-      "description": "The brief Christmas ceasefire between Russia and Ukraine has come to an end, with fresh Russian attacks reported on Kyiv. Ukrainian authorities say at least one person has been killed and 13 wounded in overnight strikes on the capital. The 48-hour truce had raised hopes of a temporary pause in the fighting, with Presid…",
-      "url": "https://www.france24.com/en/russia-restarts-strikes-across-ukraine",
+      "id": "fra-5e7c7265fede",
+      "title": "Ukraine: One killed, 13 wounded in Kyiv as Christmas ceasefire ends",
+      "description": "Russian ballistic missiles struck Kyiv about an hour after the 48-hour Christmas ceasefire expired, killing at least one and wounding 13 people. Explosions rocked the Ukrainian capital and residents were urged to take shelter, Kyiv Mayor Vitali Klitschko said. Jack Pownall reports.",
+      "url": "https://www.france24.com/en/ukraine-one-killed-13-wounded-in-kyiv-as-christmas-ceasefire-ends",
       "source": "France24",
-      "publishedAt": "2026-12-26T14:18:37Z",
-      "image": "https://s.france24.com/media/display/4dba28a4-0136-11f2-8268-dda51d11c6f2/w:1024/p:16x9/EN-20261226-150142-150433-CS.jpg",
+      "publishedAt": "2026-12-26T16:58:49Z",
+      "image": "https://s.france24.com/media/display/0124e9aa-014c-11f2-b65c-b345180e84f4/w:1024/p:16x9/EN-20261226-160754-160932-CS.jpg",
       "categories": [
         "conflict"
       ],
-      "relevanceScore": 12,
-      "isAnalysis": false,
-      "tags": []
-    },
-    {
-      "id": "deu-821cf8dc13c4",
-      "title": "Sudan: Rival armies clash near Ethiopian border, both claim victory",
-      "description": "Sudan's army accused the Rapid Support Forces (RSF) paramilitaries of attacking from Ethiopian territory. Artillery fire also hit Ethiopian towns, injuring dozens of civilians.",
-      "url": "https://www.dw.com/en/sudan-rival-armies-clash-near-ethiopian-border-both-claim-victory/a-80296295?maca=en-rss-en-world-4025-rdf",
-      "source": "Deutsche Welle",
-      "publishedAt": "2026-12-26T10:10:00Z",
-      "image": "https://static.dw.com/image/79659416_6.jpg",
-      "categories": [
-        "conflict"
-      ],
-      "relevanceScore": 7,
+      "relevanceScore": 8,
       "isAnalysis": false,
       "tags": []
     },
@@ -186,17 +172,17 @@
       "tags": []
     },
     {
-      "id": "un -996529db433a",
-      "title": "Making Christmas miracles possible in Ukraine’s frontline communities",
-      "description": "In the Ukrainian village of Mala Shesternia, in the Kherson region, five children have written letters to Saint Nicholas. Alongside the toys they have long dreamed of, they have asked for something that no parent can give them – an end to the war, so that they no longer have to be afraid.",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1169063",
-      "source": "UN News",
-      "publishedAt": "2026-12-24T12:00:00Z",
-      "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/21-12-2023-UNICEF-Ukraine.jpg/image560x340cropped.jpg",
+      "id": "bbc-47ac43ffc1d9",
+      "title": "'The silence frightens us': Ceasefire brings uneasy Christmas calm for Ukrainians",
+      "description": "A family tells the BBC's Paul Adams how the Christmas truce brings little reprieve for the war-weary city of Sumy.",
+      "url": "https://www.bbc.co.uk/news/videos/c37004k7zk2ro?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "publishedAt": "2026-12-24T19:53:56Z",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3059/live/8a761170-ffd0-11f1-857b-116d6e26972c.jpg",
       "categories": [
         "conflict"
       ],
-      "relevanceScore": 7,
+      "relevanceScore": 9,
       "isAnalysis": false,
       "tags": []
     }

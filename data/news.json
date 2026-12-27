@@ -1,17 +1,17 @@
 {
-  "updated": "2026-12-26T21:30:06Z",
+  "updated": "2026-12-27T01:15:31Z",
   "source": "Public RSS — international outlets (strict filter)",
   "feedsOk": 13,
   "feedsTotal": 15,
   "items": [
     {
-      "id": "nik-d986be8cdd90",
-      "title": "US and China extend trade truce by 6 months to July 10",
+      "id": "nik-a798b5c26987",
+      "title": "In Focus: Thai-Cambodian border, a year after latest ceasefire",
       "description": "",
-      "url": "https://asia.nikkei.com/politics/international-relations/us-china-tensions/us-and-china-extend-trade-truce-by-6-months-to-july-10",
+      "url": "https://asia.nikkei.com/photos/in-focus-thai-cambodian-border-a-year-after-latest-ceasefire",
       "source": "Nikkei Asia",
-      "publishedAt": "2026-12-26T21:30:02Z",
-      "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fcms-image-bucket-productionv3-ap-northeast-1-a7d2.s3.ap-northeast-1.amazonaws.com%2Fimages%2F7%2F7%2F8%2F1%2F13661877-2-eng-GB%2Fe1709b562fd2-2026-12-16T062549Z_703177169_RC2G8PATIXO8_RTRMADP_3_G20-SUMMIT-CHINA.JPG?fit=cover&amp;gravity=faces&amp;dpr=2&amp;quality=medium&amp;source=nar-cms&amp;format=jpg&amp;width=1260&amp;height=630",
+      "publishedAt": "2026-12-27T01:15:26Z",
+      "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fcms-image-bucket-productionv3-ap-northeast-1-a7d2.s3.ap-northeast-1.amazonaws.com%2Fimages%2F9%2F6%2F6%2F3%2F13633669-1-eng-GB%2Fafa6d56c2c33-thai1.png?fit=cover&amp;gravity=faces&amp;dpr=2&amp;quality=medium&amp;source=nar-cms&amp;format=jpg&amp;width=1260&amp;height=630",
       "categories": [
         "conflict"
       ],
@@ -20,17 +20,32 @@
       "tags": []
     },
     {
-      "id": "ans-07eb24fa5b92",
-      "title": "Ultimatum di Israele ad Hamas, 'disarmi per il 15 aprile o sarà guerra'",
-      "description": "Ancora raid su Gaza, 11 morti. Gli Houthi attaccano Yemen e Riad. Idf: 'Colpito un alto esponente di Hezbollah in Libano'",
-      "url": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/25/israele-ha-fissato-al-15-aprile-la-scadenza-per-smantellare-hamas_cb51a1e9-6199-422b-9d08-0bcd998a0e6f.html",
+      "id": "ans-28347b13ea80",
+      "title": "Ultimatum di Israele ad Hamas, manifestazioni a Tel Aviv",
+      "description": "Ancora raid su Gaza, 11 morti. Gli Houthi attaccano Yemen e Riad. 'Almeno 67 feriti fra cui 31 agenti', 29 gli arresti'",
+      "url": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/27/ultimatum-di-israele-ad-hamas-manifestazioni-a-tel-aviv_cb51a1e9-6199-422b-9d08-0bcd998a0e6f.html",
       "source": "ANSA",
-      "publishedAt": "2026-12-26T19:49:28Z",
-      "image": "https://www.ansa.it/webimages/img_1280x720/2026/12/19/e734fbac0ad636c34c94f0d4ccef3d82.jpg",
+      "publishedAt": "2026-12-26T23:27:31Z",
+      "image": "https://www.ansa.it/webimages/img_1280x720/2026/12/27/c89a93c12319d28b3f72cdce306e2c4c.jpg",
       "categories": [
         "conflict"
       ],
-      "relevanceScore": 6,
+      "relevanceScore": 3,
+      "isAnalysis": false,
+      "tags": []
+    },
+    {
+      "id": "al -b87fb1f27573",
+      "title": "Poland and Finland report new Russian military airspace violations",
+      "description": "The latest incidents raise more concerns that Russia’s war in Ukraine could spread to NATO countries",
+      "url": "https://www.aljazeera.com/news/2026/12/26/poland-and-finland-report-new-russian-military-airspace-violations?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "2026-12-26T21:25:48Z",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b29bfb9-1797898169.jpg?resize=1920%2C1440",
+      "categories": [
+        "conflict"
+      ],
+      "relevanceScore": 5,
       "isAnalysis": false,
       "tags": []
     },
@@ -76,21 +91,6 @@
         "conflict"
       ],
       "relevanceScore": 12,
-      "isAnalysis": false,
-      "tags": []
-    },
-    {
-      "id": "al -8893567b161f",
-      "title": "Israeli attacks on Gaza kill at least 11 Palestinians, including child",
-      "description": "The number of people killed in Israeli attacks across Gaza since last year&#039;s &#039;ceasefire&#039; has exceeded 1,830.",
-      "url": "https://www.aljazeera.com/news/2026/12/26/israeli-attacks-on-gaza-kill-at-least-four-palestinians-wound-girl?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "2026-12-26T13:13:59Z",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b301221-1798312481.jpg?resize=1920%2C1440",
-      "categories": [
-        "conflict"
-      ],
-      "relevanceScore": 7,
       "isAnalysis": false,
       "tags": []
     },

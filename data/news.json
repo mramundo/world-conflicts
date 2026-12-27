@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T01:15:31Z",
+  "updated": "2026-12-27T08:23:31Z",
   "source": "Public RSS — international outlets (strict filter)",
   "feedsOk": 13,
   "feedsTotal": 15,
@@ -10,7 +10,7 @@
       "description": "",
       "url": "https://asia.nikkei.com/photos/in-focus-thai-cambodian-border-a-year-after-latest-ceasefire",
       "source": "Nikkei Asia",
-      "publishedAt": "2026-12-27T01:15:26Z",
+      "publishedAt": "2026-12-27T08:23:28Z",
       "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fcms-image-bucket-productionv3-ap-northeast-1-a7d2.s3.ap-northeast-1.amazonaws.com%2Fimages%2F9%2F6%2F6%2F3%2F13633669-1-eng-GB%2Fafa6d56c2c33-thai1.png?fit=cover&amp;gravity=faces&amp;dpr=2&amp;quality=medium&amp;source=nar-cms&amp;format=jpg&amp;width=1260&amp;height=630",
       "categories": [
         "conflict"
@@ -22,10 +22,10 @@
     {
       "id": "ans-28347b13ea80",
       "title": "Ultimatum di Israele ad Hamas, manifestazioni a Tel Aviv",
-      "description": "Ancora raid su Gaza, 11 morti. Gli Houthi attaccano Yemen e Riad. 'Almeno 67 feriti fra cui 31 agenti', 29 gli arresti'",
+      "description": "'Oltre 120 feriti fra cui 37 agenti', 29 gli arresti'. Raid su Gaza, 11 morti. Gli Houthi attaccano Yemen e Riad. Ucciso un capo di Hezbollah",
       "url": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/27/ultimatum-di-israele-ad-hamas-manifestazioni-a-tel-aviv_cb51a1e9-6199-422b-9d08-0bcd998a0e6f.html",
       "source": "ANSA",
-      "publishedAt": "2026-12-26T23:27:31Z",
+      "publishedAt": "2026-12-27T07:40:51Z",
       "image": "https://www.ansa.it/webimages/img_1280x720/2026/12/27/c89a93c12319d28b3f72cdce306e2c4c.jpg",
       "categories": [
         "conflict"
@@ -35,17 +35,47 @@
       "tags": []
     },
     {
-      "id": "al -b87fb1f27573",
-      "title": "Poland and Finland report new Russian military airspace violations",
-      "description": "The latest incidents raise more concerns that Russia’s war in Ukraine could spread to NATO countries",
-      "url": "https://www.aljazeera.com/news/2026/12/26/poland-and-finland-report-new-russian-military-airspace-violations?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "2026-12-26T21:25:48Z",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b29bfb9-1797898169.jpg?resize=1920%2C1440",
+      "id": "bbc-9f92ca6717ab",
+      "title": "Hezbollah's top military commander killed in Israeli air strike",
+      "description": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
+      "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "publishedAt": "2026-12-27T06:48:17Z",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a6cf/live/ce43c980-01a4-11f2-83aa-1be806eb3ef7.jpg",
       "categories": [
         "conflict"
       ],
-      "relevanceScore": 5,
+      "relevanceScore": 10,
+      "isAnalysis": false,
+      "tags": []
+    },
+    {
+      "id": "the-776b7d770d2c",
+      "title": "Hezbollah says top commander killed in Israeli strike near Beirut",
+      "description": "Abu Issa killed in first such strike on a senior Hezbollah figure under Israel’s new leadershipThe Israeli military killed Hezbollah’s military ⁠commander south of Beirut, the Iran-backed militant group said on Sunday, the first such strike on a senior Hezbollah figure under Israel’s new leadership.Saturday’s ⁠strike i…",
+      "url": "https://www.theguardian.com/world/2026/dec/26/israel-hits-military-target-near-beirut-in-worst-breach-of-june-ceasefire",
+      "source": "The Guardian",
+      "publishedAt": "2026-12-27T05:40:00Z",
+      "image": "https://i.guim.co.uk/img/media/bd2c415501aa44ce4115c61958549fd40258d372/411_291_1600_1280/master/1600.jpg?width=140&quality=85&auto=format&fit=max&s=aab97a4a7f1d5bf0b19a1dd927337993",
+      "categories": [
+        "conflict"
+      ],
+      "relevanceScore": 11,
+      "isAnalysis": false,
+      "tags": []
+    },
+    {
+      "id": "al -1dcdd691929a",
+      "title": "Iran war live: Israel kills Hezbollah chief of staff in strike near Beirut",
+      "description": "Israel&#039;s military claims attack on Hezbollah chief of staff as the group&#039;s supporters resume protests in Beirut.",
+      "url": "https://www.aljazeera.com/news/liveblog/2026/12/27/iran-war-live-israel-claims-killing-hezbollah-official-iraq-on-high-alert?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "2026-12-27T00:00:00Z",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-04T070034Z_17172986_RC2XYOABD211_RTRMADP_3_IRAN-CRISIS-OMAN-ATTACKS-1796550511.jpg?resize=1200%2C630",
+      "categories": [
+        "conflict"
+      ],
+      "relevanceScore": 7,
       "isAnalysis": false,
       "tags": []
     },
@@ -61,21 +91,6 @@
         "conflict"
       ],
       "relevanceScore": 10,
-      "isAnalysis": false,
-      "tags": []
-    },
-    {
-      "id": "the-5d35c3f20efe",
-      "title": "Houthi drone strike reportedly kills seven at school in Yemeni city of Taiz",
-      "description": "People flee overnight as Iran-aligned group takes control of strategic Mount al-Arous which overlooks besieged cityA Houthi drone strike killed seven civilians and wounded 60 others at a school hosting displaced people in the Yemeni city of Taiz, Yemeni government authorities said.The spokesperson for the Saudi-backed …",
-      "url": "https://www.theguardian.com/world/2026/dec/26/houthi-drone-strike-reportedly-kills-seven-at-school-in-yemeni-city-of-taiz",
-      "source": "The Guardian",
-      "publishedAt": "2026-12-26T16:23:08Z",
-      "image": "https://i.guim.co.uk/img/media/9891ce70e9f80f65074ded66062c735a7f2fd3b8/331_0_3308_2647/master/3308.jpg?width=140&quality=85&auto=format&fit=max&s=ee249fcca8a24de6e2ceade0bf910137",
-      "categories": [
-        "conflict"
-      ],
-      "relevanceScore": 11,
       "isAnalysis": false,
       "tags": []
     },
@@ -168,21 +183,6 @@
       ],
       "relevanceScore": 14,
       "isAnalysis": true,
-      "tags": []
-    },
-    {
-      "id": "bbc-47ac43ffc1d9",
-      "title": "'The silence frightens us': Ceasefire brings uneasy Christmas calm for Ukrainians",
-      "description": "A family tells the BBC's Paul Adams how the Christmas truce brings little reprieve for the war-weary city of Sumy.",
-      "url": "https://www.bbc.co.uk/news/videos/c37004k7zk2ro?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "publishedAt": "2026-12-24T19:53:56Z",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3059/live/8a761170-ffd0-11f1-857b-116d6e26972c.jpg",
-      "categories": [
-        "conflict"
-      ],
-      "relevanceScore": 9,
-      "isAnalysis": false,
       "tags": []
     },
     {

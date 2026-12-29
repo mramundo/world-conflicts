@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T02:13:39Z",
+  "updated": "2026-12-29T10:32:55Z",
   "source": "Public RSS — international outlets (strict filter)",
   "feedsOk": 14,
   "feedsTotal": 15,
@@ -10,7 +10,7 @@
       "description": "",
       "url": "https://asia.nikkei.com/opinion/a-year-since-truce-thai-cluster-bombs-still-threaten-cambodia",
       "source": "Nikkei Asia",
-      "publishedAt": "2026-12-29T02:13:35Z",
+      "publishedAt": "2026-12-29T10:32:52Z",
       "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fcms-image-bucket-productionv3-ap-northeast-1-a7d2.s3.ap-northeast-1.amazonaws.com%2Fimages%2F2%2F4%2F3%2F9%2F13669342-1-eng-GB%2F3ef3f3550a5e-2026-02-13T092558Z_286635112_RC2FKJAIT1F1_RTRMADP_3_THAILAND-CAMBODIA.JPG?fit=cover&amp;gravity=faces&amp;dpr=2&amp;quality=medium&amp;source=nar-cms&amp;format=jpg&amp;width=1260&amp;height=630",
       "categories": [
         "conflict",
@@ -21,33 +21,94 @@
       "tags": []
     },
     {
-      "id": "fra-ee6e8e564679",
-      "title": "Sudan clashes with Ethiopia over RSF cross border attacks",
-      "description": "The UN expresses concern over reports that RSF fighters, who are battling the military in Sudan's war, crossed over from neighboring Ethiopia to launch attacks. Khartoum declares Addis Ababa an aggressor state and recalled its envoy from the country. Then, police in Nigeria issues new rules for anyone planning to hand …",
-      "url": "https://www.france24.com/en/tv-shows/eye-on-africa/20261229-sudan-clashes-with-ethiopia-over-rsf-cross-border-attacks",
-      "source": "France24",
-      "publishedAt": "2026-12-29T00:38:49Z",
-      "image": "https://s.france24.com/media/display/ffa70548-0305-11f2-8eea-b345180e84f4/w:1024/p:16x9/DN00001707-VOD-00013531.jpg",
+      "id": "ans-8346b7897ad4",
+      "title": "Australia, 'non sosteniamo l'escalation a Cuba e non vogliamo un'altra guerra'",
+      "description": "Premier Albanese: 'Usa principale partner e alleato, ma non siamo d'accordo'",
+      "url": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/29/australia-non-sosteniamo-lescalation-a-cuba-e-non-vogliamo-unaltra-guerra_8d0ccce2-a684-4e67-b164-8494a0825349.html",
+      "source": "ANSA",
+      "publishedAt": "2026-12-29T06:58:44Z",
+      "image": "https://www.ansa.it/webimages/img_1280x720/2026/12/28/2dbb25763c1403024a349cd6756b32f9.jpg",
       "categories": [
-        "conflict",
-        "humanitarian"
+        "conflict"
       ],
-      "relevanceScore": 9,
+      "relevanceScore": 3,
       "isAnalysis": false,
       "tags": []
     },
     {
-      "id": "al -76127b905d50",
-      "title": "Yemeni army commander leading troops against Houthis killed in Taiz",
-      "description": "Major-General Hamdi Shukri was described as &#039;leading the battle to break the siege of Taiz&#039; by the Yemeni presidency.",
-      "url": "https://www.aljazeera.com/news/2026/12/28/yemeni-army-commander-leading-troops-against-houthis-killed-in-taiz?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "2026-12-28T20:23:58Z",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b32b94ebf9b5-1798486350.jpg?resize=1920%2C1440",
+      "id": "npr-fc9b4eda4bf8",
+      "title": "Palestinian death toll from the Israel-Hamas war has reached 75,000",
+      "description": "The Palestinian death toll from the Israel-Hamas war has reached 75,000, Gaza's Health Ministry said Monday. Israel says that it's targeting Hamas and other militants who pose a threat and responding to ceasefire violations.",
+      "url": "https://www.npr.org/2026/12/29/nx-s1-6095016/palestinian-death-toll-gaza",
+      "source": "NPR World",
+      "publishedAt": "2026-12-29T06:57:28Z",
+      "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/7668x5112+0+0/resize/7668x5112!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Ff2%2Fe3%2F71bd224342a0819f573f200b12a9%2Fap26361614400561.jpg",
       "categories": [
         "conflict"
       ],
-      "relevanceScore": 10,
+      "relevanceScore": 11,
+      "isAnalysis": false,
+      "tags": []
+    },
+    {
+      "id": "al -b5d7bd5da952",
+      "title": "China’s Wang slams US attack on Cuba but hails ‘historic’ year in US ties",
+      "description": "Foreign minister&#039;s yearend speech on US-China relations includes criticism of &#039;arbitrary&#039; US attack on Cuba.",
+      "url": "https://www.aljazeera.com/news/2026/12/29/chinas-wang-slams-us-attack-on-cuba-but-hails-historic-year-in-us-ties?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "2026-12-29T06:31:25Z",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b333ec8-1798520520.jpg?resize=1920%2C1440",
+      "categories": [
+        "conflict",
+        "humanitarian"
+      ],
+      "relevanceScore": 4,
+      "isAnalysis": false,
+      "tags": []
+    },
+    {
+      "id": "the-bae43cbc4ba5",
+      "title": "Ukraine on track to connect most renewable energy in almost five years",
+      "description": "Country expected to add enough new wind and solar projects to power the equivalent of nearly 2m homesUkraine is on track to connect more renewable energy capacity in 2026 than in any year since Russia’s full-scale invasion almost five years ago, according to industry figures.The war-torn country is expected to add enou…",
+      "url": "https://www.theguardian.com/environment/2026/dec/29/ukraine-renewable-energy-wind-solar-power",
+      "source": "The Guardian",
+      "publishedAt": "2026-12-29T06:00:42Z",
+      "image": "https://i.guim.co.uk/img/media/579cfd43e1451f955bcf0f6d4753433180f76fc8/161_0_3750_3000/master/3750.jpg?width=140&quality=85&auto=format&fit=max&s=a5f9785f8ccdc402e028ad6478e5ca6b",
+      "categories": [
+        "conflict",
+        "humanitarian"
+      ],
+      "relevanceScore": 8,
+      "isAnalysis": false,
+      "tags": []
+    },
+    {
+      "id": "le -1726520ba223",
+      "title": "Nearly five years after Russia launched its offensive in Ukraine, Putin's army struggles to recruit",
+      "description": "Russia has intensified forced enlistment of all kinds: migrants, students, prisoners and other vulnerable or easily manipulated people. Recruitment through threats and blackmail has become a lucrative business. On the front lines, however, officers complain that they are being sent men unfit for combat.",
+      "url": "https://www.lemonde.fr/en/international/article/2026/12/29/war-in-ukraine-nearly-five-years-after-russia-launched-its-offensive-putin-s-army-struggles-to-recruit_6815206_4.html",
+      "source": "Le Monde (EN)",
+      "publishedAt": "2026-12-29T04:23:37Z",
+      "image": "https://img.lemde.fr/2026/12/10/16/0/8061/4030/644/322/60/0/97a3e5a_ftp-1-xbj2h19lhtn1-c7917914e6194148a951ef0c0789809d-0-58e0c74d21d5414799375e32d959694b.jpg",
+      "categories": [
+        "conflict"
+      ],
+      "relevanceScore": 8,
+      "isAnalysis": false,
+      "tags": []
+    },
+    {
+      "id": "fra-cdb3c2f54b8b",
+      "title": "Death toll in Gaza Strip reaches 75,000, health ministry says",
+      "description": "Gaza's health ministry said Monday that the territory's death toll has reached 75,000, more than a year after a US-brokered ceasefire took effect. Thousands more people remain missing beneath the rubble, while continued Israeli strikes have killed at least 1,849 Palestinians since the truce began.",
+      "url": "https://www.france24.com/en/middle-east/20261229-death-toll-in-gaza-strip-reaches-75-000-health-ministry-says",
+      "source": "France24",
+      "publishedAt": "2026-12-29T00:47:40Z",
+      "image": "https://s.france24.com/media/display/39ac2aee-0300-11f2-94ef-c96e65c7c051/w:1024/p:16x9/1e6ffd39d0a1473af35ae1b1ec7af081fef9b039.jpg",
+      "categories": [
+        "conflict"
+      ],
+      "relevanceScore": 8,
       "isAnalysis": false,
       "tags": []
     },
@@ -82,23 +143,6 @@
       "tags": []
     },
     {
-      "id": "deu-e26d77880cb1",
-      "title": "Why Cuba's economy is collapsing",
-      "description": "Donald Trump's airstrikes on Cuba have drawn international condemnation and threaten to deepen an economic and humanitarian crisis already worsened by US sanctions and fuel shortages.",
-      "url": "https://www.dw.com/en/why-cuba-s-economy-is-collapsing/a-80303624?maca=en-rss-en-world-4025-rdf",
-      "source": "Deutsche Welle",
-      "publishedAt": "2026-12-28T16:33:00Z",
-      "image": "https://static.dw.com/image/77214773_6.jpg",
-      "categories": [
-        "conflict",
-        "humanitarian",
-        "analysis"
-      ],
-      "relevanceScore": 7,
-      "isAnalysis": true,
-      "tags": []
-    },
-    {
       "id": "un -8e789c6c2275",
       "title": "UN envoy urges stronger protection for children caught in armed conflict",
       "description": "World leaders must make investing in peace and protecting young lives affected by war top priorities in 2027, the Special Representative of the UN Secretary-General for Children and Armed Conflict said in a new year’s message published on Monday.",
@@ -111,36 +155,6 @@
         "humanitarian"
       ],
       "relevanceScore": 4,
-      "isAnalysis": false,
-      "tags": []
-    },
-    {
-      "id": "ans-bc014b4fc191",
-      "title": "Tajani, l'Italia chiede agli Usa di fermare attacchi su Cuba",
-      "description": "'Ho parlato con Meloni, non abbiamo bisogno di un'altra guerra'",
-      "url": "https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/28/tajani-litalia-chiede-agli-usa-di-fermare-attacchi-su-cuba_91b1ef52-4038-42eb-9718-2e5ca508c539.html",
-      "source": "ANSA",
-      "publishedAt": "2026-12-28T10:16:22Z",
-      "image": "https://www.ansa.it/webimages/img_1280x720/2026/12/18/52967fb9afd4adaa64875e0e4c365d6b.jpg",
-      "categories": [
-        "conflict"
-      ],
-      "relevanceScore": 3,
-      "isAnalysis": false,
-      "tags": []
-    },
-    {
-      "id": "npr-ef32b57f7000",
-      "title": "War-weary Americans grow less willing to defend Taiwan against a possible Chinese attack",
-      "description": "Amid the wars, data shows Americans' support for direct intervention in a potential Chinese invasion of Taiwan dropped this year. Though overall support stays high, experts cite conflict fatigue.",
-      "url": "https://www.npr.org/2026/12/28/nx-s1-6085695/poll-americans-support-for-u-s-involvement-in-china-taiwan-conflict-has-dropped",
-      "source": "NPR World",
-      "publishedAt": "2026-12-28T09:49:18Z",
-      "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/6000x4000+0+0/resize/6000x4000!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F84%2Fd1%2Ffe401bb749bd872973d321837246%2Freservist-military-drills-2.png",
-      "categories": [
-        "conflict"
-      ],
-      "relevanceScore": 6,
       "isAnalysis": false,
       "tags": []
     },
@@ -160,21 +174,6 @@
       "tags": []
     },
     {
-      "id": "le -a773bc02e5cf",
-      "title": "'StravaLeaks': Putin's private movements traceable via bodyguards' fitness app data",
-      "description": "Despite the ongoing war in Ukraine and previous exposés by Le Monde about security flaws in the Strava fitness app, some of the Russian president's bodyguards have continued to update their personal profiles – inadvertently revealing information about the movements and vacation spots of the Russian leader.",
-      "url": "https://www.lemonde.fr/en/international/article/2026/12/28/stravaleaks-putin-s-private-movements-traceable-via-bodyguards-fitness-app-data_6814414_4.html",
-      "source": "Le Monde (EN)",
-      "publishedAt": "2026-12-28T04:00:08Z",
-      "image": "https://img.lemde.fr/2026/12/22/61/0/1920/960/644/322/60/0/a2446d2_upload-1-ckn1yybzaxsc-strava-villas-poutine-sans.png",
-      "categories": [
-        "conflict"
-      ],
-      "relevanceScore": 5,
-      "isAnalysis": false,
-      "tags": []
-    },
-    {
       "id": "bbc-9f92ca6717ab",
       "title": "Funeral held for Hezbollah commander killed in Israeli strike",
       "description": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
@@ -190,34 +189,34 @@
       "tags": []
     },
     {
-      "id": "rfe-a2befc522499",
-      "title": "Iraqi Delegation In Tehran As Militia Claims Attack On Kuwait",
-      "description": "A high-level Iraqi political and security delegation arrived in Tehran on December 26, a day after Iran-backed militia Kataib Hezbollah claimed a drone attack on Kuwait that drew condemnation across the Persian Gulf.",
-      "url": "https://www.rferl.org/a/iraq-delegation-iran-kuwait-tanker-attack/33928245.html",
+      "id": "deu-11729fd66730",
+      "title": "Israel: Pro-Netanyahu protesters clash with police in Tel Aviv",
+      "description": "Another protest against the new Israeli government has turned violent, with several police officers hurt in clashes. Former Prime Minister Benjamin Netanyahu has urged nonviolence but appealed for further rallies.",
+      "url": "https://www.dw.com/en/israel-pro-netanyahu-protesters-clash-with-police-in-tel-aviv/a-80299682?maca=en-rss-en-world-4025-rdf",
+      "source": "Deutsche Welle",
+      "publishedAt": "2026-12-27T08:44:00Z",
+      "image": "https://static.dw.com/image/80299667_6.jpg",
+      "categories": [
+        "conflict"
+      ],
+      "relevanceScore": 7,
+      "isAnalysis": false,
+      "tags": []
+    },
+    {
+      "id": "rfe-0893c110d41b",
+      "title": "Russia's War Dead In Ukraine: Are Regions Paying The Price For Kremlin Decisions?",
+      "description": "",
+      "url": "https://www.rferl.org/a/russia-ukraine-regions-war-statistics/33926668.html",
       "source": "RFE/RL",
-      "publishedAt": "2026-12-26T10:29:15Z",
-      "image": "https://gdb.rferl.org/c958ab48-4c37-42b8-b8b8-28623c03b895_cx0_cy10_cw0_w800_h450.jpg",
+      "publishedAt": "2026-12-27T08:12:19Z",
+      "image": "https://gdb.rferl.org/8703f059-ab4e-495e-b223-89a24fb6891d_w1200_h630.jpg",
       "categories": [
         "conflict",
         "analysis"
       ],
-      "relevanceScore": 13,
+      "relevanceScore": 11,
       "isAnalysis": true,
-      "tags": []
-    },
-    {
-      "id": "the-ec64b96615ce",
-      "title": "Boko Haram kills 56 Chadian soldiers amid surge in jihadist violence",
-      "description": "Army says it killed more than 200 of jihadist group’s fighters in clash in Lake Chad areaAn attack by Boko Haram militants on a Chadian military patrol killed 56 soldiers and wounded 145 in the Lake Chad region, the country’s army said late Friday, a day after the clash.The heavy toll comes amid a resurgence of jihadis…",
-      "url": "https://www.theguardian.com/world/2026/dec/26/boko-haram-attack-chad-military",
-      "source": "The Guardian",
-      "publishedAt": "2026-12-26T07:15:27Z",
-      "image": "https://i.guim.co.uk/img/media/83eebe0ed26c5f0d4cca21d7ed9ab0b3824326c2/864_0_4320_3456/master/4320.jpg?width=140&quality=85&auto=format&fit=max&s=0fb2ad7d0a50aaf72d82fbee5a52ef81",
-      "categories": [
-        "conflict"
-      ],
-      "relevanceScore": 10,
-      "isAnalysis": false,
       "tags": []
     }
   ]

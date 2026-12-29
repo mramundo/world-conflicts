@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T10:32:55Z",
+  "updated": "2026-12-29T18:36:11Z",
   "source": "Public RSS — international outlets (strict filter)",
   "feedsOk": 14,
   "feedsTotal": 15,
@@ -10,13 +10,106 @@
       "description": "",
       "url": "https://asia.nikkei.com/opinion/a-year-since-truce-thai-cluster-bombs-still-threaten-cambodia",
       "source": "Nikkei Asia",
-      "publishedAt": "2026-12-29T10:32:52Z",
+      "publishedAt": "2026-12-29T18:36:06Z",
       "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fcms-image-bucket-productionv3-ap-northeast-1-a7d2.s3.ap-northeast-1.amazonaws.com%2Fimages%2F2%2F4%2F3%2F9%2F13669342-1-eng-GB%2F3ef3f3550a5e-2026-02-13T092558Z_286635112_RC2FKJAIT1F1_RTRMADP_3_THAILAND-CAMBODIA.JPG?fit=cover&amp;gravity=faces&amp;dpr=2&amp;quality=medium&amp;source=nar-cms&amp;format=jpg&amp;width=1260&amp;height=630",
       "categories": [
         "conflict",
         "analysis"
       ],
       "relevanceScore": 6,
+      "isAnalysis": true,
+      "tags": []
+    },
+    {
+      "id": "le -7ad5705db98e",
+      "title": "Cuba, an island nation on the brink of collapse",
+      "description": "Weakened by decades of embargo, a deep economic crisis and dwindling oil supplies, Cuba is going through a period of uncertainty not seen since the collapse of the Soviet Union. On December 28, the United States bombed a military facility in the port of Havana, exerting even more pressure on the island nation.",
+      "url": "https://www.lemonde.fr/en/international/visuel/2026/12/29/cuba-an-island-nation-on-the-brink-of-collapse_6815866_4.html",
+      "source": "Le Monde (EN)",
+      "publishedAt": "2026-12-29T18:00:02Z",
+      "image": "https://img.lemde.fr/2026/06/26/199/0/2341/1170/644/322/60/0/248088d_upload-1-2hr5hjcdqasn-2606-cuba-media-appel-3.png",
+      "categories": [
+        "conflict"
+      ],
+      "relevanceScore": 3,
+      "isAnalysis": false,
+      "tags": []
+    },
+    {
+      "id": "deu-a92928864c00",
+      "title": "Can Iraq's crackdown on Kataib Hezbollah help Lebanon?",
+      "description": "In both Iraq and Lebanon, a paramilitary group with the name Hezbollah, supported by Iran, is challenging the government. Can the two be compared and if so, could one country offer lessons for the actors in the other?",
+      "url": "https://www.dw.com/en/can-iraq-s-crackdown-on-kataib-hezbollah-help-lebanon/a-80316366?maca=en-rss-en-world-4025-rdf",
+      "source": "Deutsche Welle",
+      "publishedAt": "2026-12-29T17:33:00Z",
+      "image": "https://static.dw.com/image/80299984_6.jpg",
+      "categories": [
+        "conflict",
+        "analysis"
+      ],
+      "relevanceScore": 7,
+      "isAnalysis": true,
+      "tags": []
+    },
+    {
+      "id": "fra-994c8ac9c11e",
+      "title": "Russian strikes on Ukraine's Zaporizhzhia kill at least 3 ahead of second holiday ceasefire",
+      "description": "Russian drone and rocket attacks on the Ukrainian city of Zaporizhzhia killed three people and wounded eight, police said on Tuesday, ahead of the second of three planned holiday truces. The city, which straddles the Dnipro river near the front line, has been facing intensified Russian bombing for several weeks.",
+      "url": "https://www.france24.com/en/europe/20261229-russian-drone-strikes-ukraine-zaporizhzhia-kill-3-ahead-planned-holiday-ceasefire",
+      "source": "France24",
+      "publishedAt": "2026-12-29T14:43:12Z",
+      "image": "https://s.france24.com/media/display/93cc4c5c-0391-11f2-8f72-c96e65c7c051/w:1024/p:16x9/2026-12-29T133829Z-172146173-RC2MHPACAAZ3-RTRMADP-3-UKRAINE-CRISIS-ATTACK-ZAPORIZHZHIA.jpg",
+      "categories": [
+        "conflict"
+      ],
+      "relevanceScore": 11,
+      "isAnalysis": false,
+      "tags": []
+    },
+    {
+      "id": "kyi-59517128e301",
+      "title": "2026: The Year Russia’s Invasion of Ukraine Went From Bad to Worse",
+      "description": "Russia’s war effort in Ukraine in 2026 was its least successful yet. Leaked casualty counts put confirmed Russian deaths above 420,000, while Russian forces gained only about 940 square kilometers. Ukrainian drones dominated the battlefield, and Ukrainian long-range strikes shut down a large share of Russia’s refining …",
+      "url": "https://www.kyivpost.com/post/91419",
+      "source": "Kyiv Post",
+      "publishedAt": "2026-12-29T13:30:00Z",
+      "image": "https://static.kyivpost.com/storage/2022/11/21/747e82f0309281e49982e3b75eef5581.jpg?w=640&q=90&f=jpg",
+      "categories": [
+        "conflict"
+      ],
+      "relevanceScore": 12,
+      "isAnalysis": false,
+      "tags": []
+    },
+    {
+      "id": "un -2af467eb67dd",
+      "title": "Security Council LIVE: US attack on Cuba",
+      "description": "An emergency meeting of the UN Security Council is underway in New York to discuss the missile attack by the United States on Cuba. In what is expected to be his final appearance in the Council before stepping down, the UN chief has said that the “force of law must prevail over the law of force.”",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169085",
+      "source": "UN News",
+      "publishedAt": "2026-12-29T12:00:00Z",
+      "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/10/29-10-2026-Adobe-Stock-Cuba-Havana-02.jpg/image560x340cropped.jpg",
+      "categories": [
+        "conflict",
+        "humanitarian"
+      ],
+      "relevanceScore": 7,
+      "isAnalysis": false,
+      "tags": []
+    },
+    {
+      "id": "al -5baa042eb042",
+      "title": "Why has Sudan’s army accused Ethiopia of supporting rebel RSF?",
+      "description": "Sudan says it has evidence RSF paramilitary has amassed fighters and weapons on its border with Ethiopia.",
+      "url": "https://www.aljazeera.com/news/2026/12/29/why-has-sudans-army-accused-ethiopia-of-supporting-rebel-rsf?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "2026-12-29T11:55:12Z",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b2fcf06bba9-1798295302.jpg?resize=1920%2C1440",
+      "categories": [
+        "conflict",
+        "analysis"
+      ],
+      "relevanceScore": 10,
       "isAnalysis": true,
       "tags": []
     },
@@ -51,22 +144,6 @@
       "tags": []
     },
     {
-      "id": "al -b5d7bd5da952",
-      "title": "China’s Wang slams US attack on Cuba but hails ‘historic’ year in US ties",
-      "description": "Foreign minister&#039;s yearend speech on US-China relations includes criticism of &#039;arbitrary&#039; US attack on Cuba.",
-      "url": "https://www.aljazeera.com/news/2026/12/29/chinas-wang-slams-us-attack-on-cuba-but-hails-historic-year-in-us-ties?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "2026-12-29T06:31:25Z",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b333ec8-1798520520.jpg?resize=1920%2C1440",
-      "categories": [
-        "conflict",
-        "humanitarian"
-      ],
-      "relevanceScore": 4,
-      "isAnalysis": false,
-      "tags": []
-    },
-    {
       "id": "the-bae43cbc4ba5",
       "title": "Ukraine on track to connect most renewable energy in almost five years",
       "description": "Country expected to add enough new wind and solar projects to power the equivalent of nearly 2m homesUkraine is on track to connect more renewable energy capacity in 2026 than in any year since Russia’s full-scale invasion almost five years ago, according to industry figures.The war-torn country is expected to add enou…",
@@ -83,51 +160,6 @@
       "tags": []
     },
     {
-      "id": "le -1726520ba223",
-      "title": "Nearly five years after Russia launched its offensive in Ukraine, Putin's army struggles to recruit",
-      "description": "Russia has intensified forced enlistment of all kinds: migrants, students, prisoners and other vulnerable or easily manipulated people. Recruitment through threats and blackmail has become a lucrative business. On the front lines, however, officers complain that they are being sent men unfit for combat.",
-      "url": "https://www.lemonde.fr/en/international/article/2026/12/29/war-in-ukraine-nearly-five-years-after-russia-launched-its-offensive-putin-s-army-struggles-to-recruit_6815206_4.html",
-      "source": "Le Monde (EN)",
-      "publishedAt": "2026-12-29T04:23:37Z",
-      "image": "https://img.lemde.fr/2026/12/10/16/0/8061/4030/644/322/60/0/97a3e5a_ftp-1-xbj2h19lhtn1-c7917914e6194148a951ef0c0789809d-0-58e0c74d21d5414799375e32d959694b.jpg",
-      "categories": [
-        "conflict"
-      ],
-      "relevanceScore": 8,
-      "isAnalysis": false,
-      "tags": []
-    },
-    {
-      "id": "fra-cdb3c2f54b8b",
-      "title": "Death toll in Gaza Strip reaches 75,000, health ministry says",
-      "description": "Gaza's health ministry said Monday that the territory's death toll has reached 75,000, more than a year after a US-brokered ceasefire took effect. Thousands more people remain missing beneath the rubble, while continued Israeli strikes have killed at least 1,849 Palestinians since the truce began.",
-      "url": "https://www.france24.com/en/middle-east/20261229-death-toll-in-gaza-strip-reaches-75-000-health-ministry-says",
-      "source": "France24",
-      "publishedAt": "2026-12-29T00:47:40Z",
-      "image": "https://s.france24.com/media/display/39ac2aee-0300-11f2-94ef-c96e65c7c051/w:1024/p:16x9/1e6ffd39d0a1473af35ae1b1ec7af081fef9b039.jpg",
-      "categories": [
-        "conflict"
-      ],
-      "relevanceScore": 8,
-      "isAnalysis": false,
-      "tags": []
-    },
-    {
-      "id": "kyi-a12a482c1824",
-      "title": "Ukraine Strikes Pantsir-S2 Near Adler, Drone Port in Occupied Donetsk",
-      "description": "Ukraine’s Defense Forces struck a Russian Pantsir-S2 air defense system near Adler in Russia’s Krasnodar region, a drone port in the occupied city of Donetsk and a concentration of Russian military personnel near Rublene in the occupied part of Kharkiv region overnight into Monday, Dec. 28. According to the General Sta…",
-      "url": "https://www.kyivpost.com/post/94122",
-      "source": "Kyiv Post",
-      "publishedAt": "2026-12-28T18:53:51Z",
-      "image": "https://static.kyivpost.com/storage/2026/05/31/d1e32c109899ac494ccafc7badb0da28.jpg?w=640&q=90&f=jpg",
-      "categories": [
-        "conflict"
-      ],
-      "relevanceScore": 12,
-      "isAnalysis": false,
-      "tags": []
-    },
-    {
       "id": "cs -6969b9ce95c9",
       "title": "With attack on Cuba, US crosses a line it held for decades",
       "description": "The Trump administration has been threatening the Communist regime in Cuba all year. Now, it has taken direct military action.",
@@ -139,22 +171,6 @@
         "conflict"
       ],
       "relevanceScore": 3,
-      "isAnalysis": false,
-      "tags": []
-    },
-    {
-      "id": "un -8e789c6c2275",
-      "title": "UN envoy urges stronger protection for children caught in armed conflict",
-      "description": "World leaders must make investing in peace and protecting young lives affected by war top priorities in 2027, the Special Representative of the UN Secretary-General for Children and Armed Conflict said in a new year’s message published on Monday.",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1169079",
-      "source": "UN News",
-      "publishedAt": "2026-12-28T12:00:00Z",
-      "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Libraries/Production%20Library/26-06-2024-UNICEF-Ukraine.jpg/image560x340cropped.jpg",
-      "categories": [
-        "conflict",
-        "humanitarian"
-      ],
-      "relevanceScore": 4,
       "isAnalysis": false,
       "tags": []
     },
@@ -185,21 +201,6 @@
         "conflict"
       ],
       "relevanceScore": 8,
-      "isAnalysis": false,
-      "tags": []
-    },
-    {
-      "id": "deu-11729fd66730",
-      "title": "Israel: Pro-Netanyahu protesters clash with police in Tel Aviv",
-      "description": "Another protest against the new Israeli government has turned violent, with several police officers hurt in clashes. Former Prime Minister Benjamin Netanyahu has urged nonviolence but appealed for further rallies.",
-      "url": "https://www.dw.com/en/israel-pro-netanyahu-protesters-clash-with-police-in-tel-aviv/a-80299682?maca=en-rss-en-world-4025-rdf",
-      "source": "Deutsche Welle",
-      "publishedAt": "2026-12-27T08:44:00Z",
-      "image": "https://static.dw.com/image/80299667_6.jpg",
-      "categories": [
-        "conflict"
-      ],
-      "relevanceScore": 7,
       "isAnalysis": false,
       "tags": []
     },

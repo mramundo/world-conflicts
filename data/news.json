@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-30T07:41:22Z",
+  "updated": "2026-12-30T15:51:31Z",
   "source": "Public RSS — international outlets (strict filter)",
-  "feedsOk": 14,
+  "feedsOk": 13,
   "feedsTotal": 15,
   "items": [
     {
@@ -10,7 +10,7 @@
       "description": "",
       "url": "https://asia.nikkei.com/spotlight/comment/icj-s-genocide-ruling-pushes-myanmar-away-from-return-to-asean",
       "source": "Nikkei Asia",
-      "publishedAt": "2026-12-30T07:41:18Z",
+      "publishedAt": "2026-12-30T15:51:25Z",
       "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fcms-image-bucket-productionv3-ap-northeast-1-a7d2.s3.ap-northeast-1.amazonaws.com%2Fimages%2F7%2F3%2F2%2F6%2F13646237-1-eng-GB%2Fbd9efa34e6fe-photo_SXM2026122000006510.jpg?fit=cover&amp;gravity=faces&amp;dpr=2&amp;quality=medium&amp;source=nar-cms&amp;format=jpg&amp;width=1260&amp;height=630",
       "categories": [
         "conflict",
@@ -22,29 +22,28 @@
       "tags": []
     },
     {
-      "id": "al -5423ff9ecde0",
-      "title": "Between blueberries and a ‘ceasefire’: A year of fighting for life in Gaza",
-      "description": "Gaza correspondent Maram Humaid writes on trying to return to normal in Gaza, even when the reality is anything but that",
-      "url": "https://www.aljazeera.com/features/2026/12/30/between-blueberries-and-a-ceasefire-in-gaza-a-year-of-fighting-for-life?traffic_source=rss",
+      "id": "al -4bf6fb45a1cc",
+      "title": "Russia strikes Kyiv, damaging kindergarten ahead of New Year ceasefire",
+      "description": "Russian strikes damaged at least three high-rise buildings and a kindergarten in Kyiv.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/30/30-12-clip-russia-strikes-kyiv-kindergarten-ceasefire?traffic_source=rss",
       "source": "Al Jazeera",
-      "publishedAt": "2026-12-30T07:24:08Z",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/IMG_2497-1798576613.jpg?resize=1920%2C1440",
+      "publishedAt": "2026-12-30T15:31:35Z",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798644606.jpg?resize=1620%2C1080&amp;quality=80",
       "categories": [
-        "conflict",
-        "analysis"
+        "conflict"
       ],
-      "relevanceScore": 7,
-      "isAnalysis": true,
+      "relevanceScore": 4,
+      "isAnalysis": false,
       "tags": []
     },
     {
-      "id": "rfe-20b7764499d1",
-      "title": "Russian Missiles, Drones Attack Ukraine Ahead Of New Cease-Fire And POW Exchange",
-      "description": "Russia attacked Kyiv with ballistic missiles and drones overnight, just hours before the second phase of an agreed cease-fire was due to begin and another prisoner-of-war (POW) exchange between the two countries.",
-      "url": "https://www.rferl.org/a/russia-attacks-ukraine-ahead-of-ceasefire-and-pow-exchange/33930537.html",
+      "id": "rfe-5571d782e9b9",
+      "title": "Russian Missiles Hit Kyiv Ahead Of Planned Cease-Fire",
+      "description": "Russia launched attacks on Ukraine, including ballistic missiles targeting Kyiv, just hours before the second phase of an agreed cease-fire. Five people, including a 14-year-old girl, were injured in the ongoing attack on the capital.",
+      "url": "https://www.rferl.org/a/russian-missiles-hit-kyiv-ahead-of-planned-cease-fire/33930826.html",
       "source": "RFE/RL",
-      "publishedAt": "2026-12-30T07:22:06Z",
-      "image": "https://gdb.rferl.org/26833139-4597-415e-aaff-9bbf70ebf35b_w800_h450.jpg",
+      "publishedAt": "2026-12-30T14:42:18Z",
+      "image": "https://gdb.rferl.org/18c19ae8-0c73-4b45-2cbb-08df5c4259f0_tv_w800_h450.jpg",
       "categories": [
         "conflict",
         "analysis"
@@ -54,18 +53,79 @@
       "tags": []
     },
     {
-      "id": "le -ce1b252aee3f",
-      "title": "Hundreds of Ukraine miners trapped by blackout after Russian strike",
-      "description": "The strike on President Zelensky's hometown has left the city 'in a complete blackout,' just hours before a US-brokered New Year's ceasefire comes into effect.",
-      "url": "https://www.lemonde.fr/en/international/article/2026/12/30/hundreds-of-ukraine-miners-trapped-by-blackout-after-russian-strike_6816100_4.html",
-      "source": "Le Monde (EN)",
-      "publishedAt": "2026-12-30T04:42:21Z",
-      "image": "https://img.lemde.fr/2026/12/29/699/0/6000/3000/644/322/60/0/987a20d_ftp-1-ed8gaef6nvpy-374bb45f91d541d1a9400bee5fede9fb-1-634e29af77ef429ea553a55c73518129.jpg",
+      "id": "the-4ddbbd0f5041",
+      "title": "Trump and Putin Discuss Ukraine War in Phone Call as POW Exchange Continues",
+      "description": "Trump said he has a “strong feeling” that Putin wants to end the war despite nearly two years of U.S.-led peace talks yielding few results.",
+      "url": "https://www.themoscowtimes.com/2026/12/30/trump-and-putin-discuss-ukraine-war-in-phone-call-as-pow-exchange-continues-a812644",
+      "source": "The Moscow Times",
+      "publishedAt": "2026-12-30T14:37:38Z",
+      "image": "https://static.themoscowtimes.com/image/og/b4/03292877283nfnf.jpg",
       "categories": [
         "conflict"
       ],
       "relevanceScore": 8,
       "isAnalysis": false,
+      "tags": []
+    },
+    {
+      "id": "bbc-afc08a7ef38f",
+      "title": "Russia and Ukraine carry out deadly strikes ahead of new year ceasefire",
+      "description": "The attacks took place as a large prisoner exchange between Moscow and Kyiv was due to be carried out.",
+      "url": "https://www.bbc.co.uk/news/articles/cm4gg0113lwwo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "publishedAt": "2026-12-30T13:14:06Z",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6a5e/live/7e0d7a90-043f-11f2-867a-3f6d23f2a099.jpg",
+      "categories": [
+        "conflict"
+      ],
+      "relevanceScore": 5,
+      "isAnalysis": false,
+      "tags": []
+    },
+    {
+      "id": "the-56fee2a72263",
+      "title": "Ukraine hit by huge missile and drone attack on eve of new year ceasefire",
+      "description": "Kyiv says Moscow targeted energy, heating and water infrastructure in attack involving more than 50 missiles and 350 dronesRussia has launched a massive missile and drone attack on Ukraine, on the eve of the second of three short ceasefires marking the Christmas and new year holidays, which was due to start later on We…",
+      "url": "https://www.theguardian.com/world/2026/dec/30/ukraine-hit-by-huge-missile-and-drone-attack-on-eve-of-new-year-ceasefire",
+      "source": "The Guardian",
+      "publishedAt": "2026-12-30T12:12:35Z",
+      "image": "https://i.guim.co.uk/img/media/e0c2ac16fb74bb688fdfc640849f1c00bb1b7d64/610_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=55a3d371194d409075489c8d9c407260",
+      "categories": [
+        "conflict"
+      ],
+      "relevanceScore": 12,
+      "isAnalysis": false,
+      "tags": []
+    },
+    {
+      "id": "fra-f48850d9e0af",
+      "title": "Cuba: Trump defends strikes and hails \"extremely good\" talks",
+      "description": "Donald Trump has defended the US strike on Cuba, saying he ordered the bombing partly to “drive communism out of our hemisphere”. The remarks come after Monday’s attack on a Cuban shipyard sparked widespread international condemnation. The US president nevertheless insisted the site had been producing “very powerful” w…",
+      "url": "https://www.france24.com/en/cuba-trump-defends-strikes-and-hails-extremely-good-talks",
+      "source": "France24",
+      "publishedAt": "2026-12-30T11:35:36Z",
+      "image": "https://s.france24.com/media/display/a39f122e-0443-11f2-90e0-b345180e84f4/w:1024/p:16x9/EN-20261230-110314-110731-CS.jpg",
+      "categories": [
+        "conflict"
+      ],
+      "relevanceScore": 9,
+      "isAnalysis": false,
+      "tags": []
+    },
+    {
+      "id": "kyi-40e398dac43f",
+      "title": "Stability á la Ukraine",
+      "description": "In wartime Ukraine, stability has taken on an entirely different meaning. While the front lines remain largely unchanged and Kyiv residents endure scheduled blackouts, the property market continues to function and Ukrainian businesses have expanded internationally. Yet behind this resilience lie striking contradictions…",
+      "url": "https://www.kyivpost.com/opinion/94203",
+      "source": "Kyiv Post",
+      "publishedAt": "2026-12-30T07:40:54Z",
+      "image": "https://static.kyivpost.com/storage/2026/10/06/fbb2cf806d232bd034b6c0e381e264ec.jpg?w=640&q=90&f=jpg",
+      "categories": [
+        "conflict",
+        "analysis"
+      ],
+      "relevanceScore": 14,
+      "isAnalysis": true,
       "tags": []
     },
     {
@@ -84,17 +144,17 @@
       "tags": []
     },
     {
-      "id": "the-6fb007e68411",
-      "title": "Top conservative personalities criticize ‘lack of clarity’ in Trump’s Cuba strikes",
-      "description": "Ben Shapiro and Steve Bannon question US military action, though Fox News conservatives remain supportiveUS attack on Cuba – latest updatesProminent conservative media personalities, many of whom have broken with Donald Trump over his ongoing and unpopular war against Iran, reacted skeptically throughout Monday to the …",
-      "url": "https://www.theguardian.com/us-news/2026/dec/29/us-cuba-strikes-conservative-media-response",
-      "source": "The Guardian",
-      "publishedAt": "2026-12-29T18:55:49Z",
-      "image": "https://i.guim.co.uk/img/media/581f15a7a58744c235821196c7e667022d286bd9/0_124_2744_2195/master/2744.jpg?width=140&quality=85&auto=format&fit=max&s=ca621967c7f979bffc0b6ad0846e363e",
+      "id": "le -6f4da63b2755",
+      "title": "In Israel, new government's military ambitions clash with budgetary constraints",
+      "description": "After three years of war, the new government plans to further increase military spending, while honoring financial commitments to its coalition partners. Passing the budget, on which the government's survival depends, looks set to be perilous.",
+      "url": "https://www.lemonde.fr/en/international/article/2026/12/30/in-israel-new-government-s-military-ambitions-clash-with-budgetary-constraints_6815965_4.html",
+      "source": "Le Monde (EN)",
+      "publishedAt": "2026-12-30T00:09:15Z",
+      "image": "https://img.lemde.fr/2026/10/24/221/0/8017/4008/644/322/60/0/23bb313_ftp-1-2o6oogivqo06-62c7b02bb4b44a22972ac42002b1da91-0-d5e49638b7ed4ae186b9d4fa4271dd10.jpg",
       "categories": [
         "conflict"
       ],
-      "relevanceScore": 9,
+      "relevanceScore": 6,
       "isAnalysis": false,
       "tags": []
     },
@@ -115,36 +175,6 @@
       "tags": []
     },
     {
-      "id": "fra-994c8ac9c11e",
-      "title": "Russian strikes on Ukraine's Zaporizhzhia kill several ahead of second holiday ceasefire",
-      "description": "Russian drone and rocket attacks on the Ukrainian city of Zaporizhzhia killed at least five people, ‌regional Governor Mykhailo Semikin said Tuesday, ahead of the second of three planned holiday truces. The city, which straddles the Dnipro river near the front line, has been facing intensified Russian bombing for sever…",
-      "url": "https://www.france24.com/en/europe/20261229-russian-drone-strikes-ukraine-zaporizhzhia-kill-3-ahead-planned-holiday-ceasefire",
-      "source": "France24",
-      "publishedAt": "2026-12-29T14:43:12Z",
-      "image": "https://s.france24.com/media/display/93cc4c5c-0391-11f2-8f72-c96e65c7c051/w:1024/p:16x9/2026-12-29T133829Z-172146173-RC2MHPACAAZ3-RTRMADP-3-UKRAINE-CRISIS-ATTACK-ZAPORIZHZHIA.jpg",
-      "categories": [
-        "conflict"
-      ],
-      "relevanceScore": 11,
-      "isAnalysis": false,
-      "tags": []
-    },
-    {
-      "id": "kyi-59517128e301",
-      "title": "2026: The Year Russia’s Invasion of Ukraine Went From Bad to Worse",
-      "description": "Russia’s war effort in Ukraine in 2026 was its least successful yet. Leaked casualty counts put confirmed Russian deaths above 420,000, while Russian forces gained only about 940 square kilometers. Ukrainian drones dominated the battlefield, and Ukrainian long-range strikes shut down a large share of Russia’s refining …",
-      "url": "https://www.kyivpost.com/post/91419",
-      "source": "Kyiv Post",
-      "publishedAt": "2026-12-29T13:30:00Z",
-      "image": "https://static.kyivpost.com/storage/2022/11/21/747e82f0309281e49982e3b75eef5581.jpg?w=640&q=90&f=jpg",
-      "categories": [
-        "conflict"
-      ],
-      "relevanceScore": 12,
-      "isAnalysis": false,
-      "tags": []
-    },
-    {
       "id": "un -2af467eb67dd",
       "title": "Security Council LIVE: US attack on Cuba",
       "description": "The “force of law must prevail over the law of force.” That’s what the UN Secretary-General António Guterres told the Security Council on Tuesday as it held an emergency debate on the missile attack by the United States on Cuba.",
@@ -160,22 +190,6 @@
       "tags": []
     },
     {
-      "id": "npr-cee4b7b1aebe",
-      "title": "Why well-timed Polymarket trades on Cuban strikes raise suspicion of insider trading",
-      "description": "New Polymarket accounts bet on U.S. attack on Cuba hours before the missiles hit, and then withdraw profits \"into the wind,\" analyst says",
-      "url": "https://www.npr.org/2026/12/29/nx-s1-6094138/why-well-timed-polymarket-trades-on-cuban-strikes-raise-suspicion-of-insider-trading",
-      "source": "NPR World",
-      "publishedAt": "2026-12-29T10:00:00Z",
-      "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3768x2524+0+0/resize/3768x2524!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-brightspot.s3.amazonaws.com%2Fb8%2F8d%2F8a0e17294694872f89a1cda2bdcd%2Fgettyimages-2267141542-1.jpg",
-      "categories": [
-        "conflict",
-        "analysis"
-      ],
-      "relevanceScore": 6,
-      "isAnalysis": true,
-      "tags": []
-    },
-    {
       "id": "cs -6969b9ce95c9",
       "title": "With attack on Cuba, US crosses a line it held for decades",
       "description": "The Trump administration has been threatening the Communist regime in Cuba all year. Now, it has taken direct military action.",
@@ -187,36 +201,6 @@
         "conflict"
       ],
       "relevanceScore": 3,
-      "isAnalysis": false,
-      "tags": []
-    },
-    {
-      "id": "the-aac2999aa861",
-      "title": "Russia Won't Agree to Permanent Ceasefire, Lavrov Tells TASS",
-      "description": "Lavrov told TASS he believed Ukraine was calling for the permanent truce “to regroup and restore” its military.",
-      "url": "https://www.themoscowtimes.com/2026/12/28/russia-wont-agree-to-permanent-ceasefire-lavrov-tells-tass-a812624",
-      "source": "The Moscow Times",
-      "publishedAt": "2026-12-28T09:06:49Z",
-      "image": "https://static.themoscowtimes.com/image/og/25/2026-12-23t114615z-804972558-rc2mdpaggoho-rtrmadp-3-russia-f.jpg",
-      "categories": [
-        "conflict"
-      ],
-      "relevanceScore": 7,
-      "isAnalysis": false,
-      "tags": []
-    },
-    {
-      "id": "bbc-9f92ca6717ab",
-      "title": "Funeral held for Hezbollah commander killed in Israeli strike",
-      "description": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
-      "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "publishedAt": "2026-12-27T17:51:10Z",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2488/live/fe05b970-01f5-11f2-aefa-21b6bf996b48.jpg",
-      "categories": [
-        "conflict"
-      ],
-      "relevanceScore": 8,
       "isAnalysis": false,
       "tags": []
     }

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T07:41:34Z",
+  "updated": "2026-12-30T15:51:40Z",
   "source": "curated seed + live Wikipedia infobox scrape + news cross-reference",
   "wikipediaListRevision": "2026-12-30T00:38:27Z",
   "items": [
@@ -24,7 +24,7 @@
       "wikipediaPage": "Russo-Ukrainian_War",
       "lastUpdate": "2026-12-28",
       "wikipediaRevision": "2026-12-28T19:12:25Z",
-      "recentNewsCount": 5
+      "recentNewsCount": 6
     },
     {
       "id": "il-ps",
@@ -47,7 +47,7 @@
       "wikipediaPage": "Gaza_war",
       "lastUpdate": "2026-12-29",
       "wikipediaRevision": "2026-12-29T19:39:12Z",
-      "recentNewsCount": 0
+      "recentNewsCount": 1
     },
     {
       "id": "sd-war",
@@ -290,9 +290,9 @@
         "Terrorism"
       ],
       "wikipediaPage": "Republican_insurgency_in_Afghanistan",
-      "lastUpdate": "2026-12-29",
+      "lastUpdate": "2026-12-30",
       "casualtiesSource": "wikipedia",
-      "wikipediaRevision": "2026-12-29T11:17:15Z",
+      "wikipediaRevision": "2026-12-30T11:39:08Z",
       "recentNewsCount": 0
     },
     {
@@ -449,7 +449,7 @@
       ],
       "wikipediaPage": "2023%E2%80%93present_Israeli_invasion_of_the_West_Bank",
       "lastUpdate": "2026-04-21",
-      "recentNewsCount": 0
+      "recentNewsCount": 1
     }
   ]
 }

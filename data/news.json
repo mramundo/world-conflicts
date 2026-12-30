@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T18:36:11Z",
+  "updated": "2026-12-30T00:12:39Z",
   "source": "Public RSS — international outlets (strict filter)",
   "feedsOk": 14,
   "feedsTotal": 15,
@@ -10,7 +10,7 @@
       "description": "",
       "url": "https://asia.nikkei.com/opinion/a-year-since-truce-thai-cluster-bombs-still-threaten-cambodia",
       "source": "Nikkei Asia",
-      "publishedAt": "2026-12-29T18:36:06Z",
+      "publishedAt": "2026-12-30T00:12:35Z",
       "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fcms-image-bucket-productionv3-ap-northeast-1-a7d2.s3.ap-northeast-1.amazonaws.com%2Fimages%2F2%2F4%2F3%2F9%2F13669342-1-eng-GB%2F3ef3f3550a5e-2026-02-13T092558Z_286635112_RC2FKJAIT1F1_RTRMADP_3_THAILAND-CAMBODIA.JPG?fit=cover&amp;gravity=faces&amp;dpr=2&amp;quality=medium&amp;source=nar-cms&amp;format=jpg&amp;width=1260&amp;height=630",
       "categories": [
         "conflict",
@@ -21,17 +21,47 @@
       "tags": []
     },
     {
-      "id": "le -7ad5705db98e",
-      "title": "Cuba, an island nation on the brink of collapse",
-      "description": "Weakened by decades of embargo, a deep economic crisis and dwindling oil supplies, Cuba is going through a period of uncertainty not seen since the collapse of the Soviet Union. On December 28, the United States bombed a military facility in the port of Havana, exerting even more pressure on the island nation.",
-      "url": "https://www.lemonde.fr/en/international/visuel/2026/12/29/cuba-an-island-nation-on-the-brink-of-collapse_6815866_4.html",
+      "id": "le -1eca18d1ccec",
+      "title": "Côte d'Ivoire sends troops to fight gangs in Haiti",
+      "description": "The West African country is joining the international Gang Suppression Force in Haiti. The first troops, due to arrive on December 29, will be tasked with 'securing' the country alongside soldiers deployed since April.",
+      "url": "https://www.lemonde.fr/en/le-monde-africa/article/2026/12/30/cote-d-ivoire-sends-troops-to-fight-gangs-in-haiti_6815932_124.html",
       "source": "Le Monde (EN)",
-      "publishedAt": "2026-12-29T18:00:02Z",
-      "image": "https://img.lemde.fr/2026/06/26/199/0/2341/1170/644/322/60/0/248088d_upload-1-2hr5hjcdqasn-2606-cuba-media-appel-3.png",
+      "publishedAt": "2026-12-29T23:31:05Z",
+      "image": "https://img.lemde.fr/2026/12/08/30/0/6720/3360/644/322/60/0/a90cf76_ftp-1-uirl5t3pfgfi-77dd61b85aa9408ba3f7199f8c683ec1-0-df7794959b36456ab6cf39743bdd2b09.jpg",
       "categories": [
         "conflict"
       ],
-      "relevanceScore": 3,
+      "relevanceScore": 6,
+      "isAnalysis": false,
+      "tags": []
+    },
+    {
+      "id": "al -bf9daa73e89e",
+      "title": "Zelenskyy warns Russia planning significant New Year’s Eve missile attack",
+      "description": "Ukraine says Moscow has about 70 missiles ready before a New Year truce as Kyiv urges residents to stock up on water.",
+      "url": "https://www.aljazeera.com/news/2026/12/29/zelenskyy-warns-russia-planning-massive-new-years-eve-missile-strike?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "2026-12-29T23:24:49Z",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/GettyImages-2308164923-1796659786.jpg?resize=1920%2C1440",
+      "categories": [
+        "conflict"
+      ],
+      "relevanceScore": 9,
+      "isAnalysis": false,
+      "tags": []
+    },
+    {
+      "id": "the-6fb007e68411",
+      "title": "Top conservative personalities criticize ‘lack of clarity’ in Trump’s Cuba strikes",
+      "description": "Ben Shapiro and Steve Bannon question US military action, though Fox News conservatives remain supportiveUS attack on Cuba – latest updatesProminent conservative media personalities, many of whom have broken with Donald Trump over his ongoing and unpopular war against Iran, reacted skeptically throughout Monday to the …",
+      "url": "https://www.theguardian.com/us-news/2026/dec/29/us-cuba-strikes-conservative-media-response",
+      "source": "The Guardian",
+      "publishedAt": "2026-12-29T18:55:49Z",
+      "image": "https://i.guim.co.uk/img/media/581f15a7a58744c235821196c7e667022d286bd9/0_124_2744_2195/master/2744.jpg?width=140&quality=85&auto=format&fit=max&s=ca621967c7f979bffc0b6ad0846e363e",
+      "categories": [
+        "conflict"
+      ],
+      "relevanceScore": 9,
       "isAnalysis": false,
       "tags": []
     },
@@ -53,8 +83,8 @@
     },
     {
       "id": "fra-994c8ac9c11e",
-      "title": "Russian strikes on Ukraine's Zaporizhzhia kill at least 3 ahead of second holiday ceasefire",
-      "description": "Russian drone and rocket attacks on the Ukrainian city of Zaporizhzhia killed three people and wounded eight, police said on Tuesday, ahead of the second of three planned holiday truces. The city, which straddles the Dnipro river near the front line, has been facing intensified Russian bombing for several weeks.",
+      "title": "Russian strikes on Ukraine's Zaporizhzhia kill several ahead of second holiday ceasefire",
+      "description": "Russian drone and rocket attacks on the Ukrainian city of Zaporizhzhia killed at least five people, ‌regional Governor Mykhailo Semikin said Tuesday, ahead of the second of three planned holiday truces. The city, which straddles the Dnipro river near the front line, has been facing intensified Russian bombing for sever…",
       "url": "https://www.france24.com/en/europe/20261229-russian-drone-strikes-ukraine-zaporizhzhia-kill-3-ahead-planned-holiday-ceasefire",
       "source": "France24",
       "publishedAt": "2026-12-29T14:43:12Z",
@@ -84,33 +114,16 @@
     {
       "id": "un -2af467eb67dd",
       "title": "Security Council LIVE: US attack on Cuba",
-      "description": "An emergency meeting of the UN Security Council is underway in New York to discuss the missile attack by the United States on Cuba. In what is expected to be his final appearance in the Council before stepping down, the UN chief has said that the “force of law must prevail over the law of force.”",
+      "description": "The “force of law must prevail over the law of force.” That’s what the UN Secretary-General António Guterres told the Security Council on Tuesday as it held an emergency debate on the missile attack by the United States on Cuba.",
       "url": "https://news.un.org/feed/view/en/story/2026/12/1169085",
       "source": "UN News",
       "publishedAt": "2026-12-29T12:00:00Z",
       "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/10/29-10-2026-Adobe-Stock-Cuba-Havana-02.jpg/image560x340cropped.jpg",
       "categories": [
-        "conflict",
-        "humanitarian"
+        "conflict"
       ],
-      "relevanceScore": 7,
+      "relevanceScore": 6,
       "isAnalysis": false,
-      "tags": []
-    },
-    {
-      "id": "al -5baa042eb042",
-      "title": "Why has Sudan’s army accused Ethiopia of supporting rebel RSF?",
-      "description": "Sudan says it has evidence RSF paramilitary has amassed fighters and weapons on its border with Ethiopia.",
-      "url": "https://www.aljazeera.com/news/2026/12/29/why-has-sudans-army-accused-ethiopia-of-supporting-rebel-rsf?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "2026-12-29T11:55:12Z",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b2fcf06bba9-1798295302.jpg?resize=1920%2C1440",
-      "categories": [
-        "conflict",
-        "analysis"
-      ],
-      "relevanceScore": 10,
-      "isAnalysis": true,
       "tags": []
     },
     {
@@ -140,22 +153,6 @@
         "conflict"
       ],
       "relevanceScore": 11,
-      "isAnalysis": false,
-      "tags": []
-    },
-    {
-      "id": "the-bae43cbc4ba5",
-      "title": "Ukraine on track to connect most renewable energy in almost five years",
-      "description": "Country expected to add enough new wind and solar projects to power the equivalent of nearly 2m homesUkraine is on track to connect more renewable energy capacity in 2026 than in any year since Russia’s full-scale invasion almost five years ago, according to industry figures.The war-torn country is expected to add enou…",
-      "url": "https://www.theguardian.com/environment/2026/dec/29/ukraine-renewable-energy-wind-solar-power",
-      "source": "The Guardian",
-      "publishedAt": "2026-12-29T06:00:42Z",
-      "image": "https://i.guim.co.uk/img/media/579cfd43e1451f955bcf0f6d4753433180f76fc8/161_0_3750_3000/master/3750.jpg?width=140&quality=85&auto=format&fit=max&s=a5f9785f8ccdc402e028ad6478e5ca6b",
-      "categories": [
-        "conflict",
-        "humanitarian"
-      ],
-      "relevanceScore": 8,
       "isAnalysis": false,
       "tags": []
     },

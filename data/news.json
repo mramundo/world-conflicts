@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-31T02:15:27Z",
+  "updated": "2026-12-31T10:19:59Z",
   "source": "Public RSS — international outlets (strict filter)",
-  "feedsOk": 13,
+  "feedsOk": 12,
   "feedsTotal": 15,
   "items": [
     {
@@ -10,7 +10,7 @@
       "description": "",
       "url": "https://asia.nikkei.com/spotlight/comment/icj-s-genocide-ruling-pushes-myanmar-away-from-return-to-asean",
       "source": "Nikkei Asia",
-      "publishedAt": "2026-12-31T02:15:23Z",
+      "publishedAt": "2026-12-31T10:19:57Z",
       "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fcms-image-bucket-productionv3-ap-northeast-1-a7d2.s3.ap-northeast-1.amazonaws.com%2Fimages%2F7%2F3%2F2%2F6%2F13646237-1-eng-GB%2Fbd9efa34e6fe-photo_SXM2026122000006510.jpg?fit=cover&amp;gravity=faces&amp;dpr=2&amp;quality=medium&amp;source=nar-cms&amp;format=jpg&amp;width=1260&amp;height=630",
       "categories": [
         "conflict",
@@ -19,6 +19,83 @@
       ],
       "relevanceScore": 8,
       "isAnalysis": true,
+      "tags": []
+    },
+    {
+      "id": "npr-9ef3835bb9c0",
+      "title": "Russia and Ukraine enter 2-day New Year ceasefire, set to swap more prisoners",
+      "description": "Following a 48-hour ceasefire around Christmas last week, another two-day truce started at midnight Moscow time. A third holiday ceasefire is set to last from Jan. 6 to Jan. 8 for Orthodox Christmas.",
+      "url": "https://www.npr.org/2026/12/31/g-s1-161835/russia-ukraine-ceasefire",
+      "source": "NPR World",
+      "publishedAt": "2026-12-31T09:56:52Z",
+      "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/8640x5760+0+0/resize/8640x5760!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F64%2Fa3%2Fd1b0ac0444bfb15eaf1545a9661a%2Fap26364361865681.jpg",
+      "categories": [
+        "conflict"
+      ],
+      "relevanceScore": 7,
+      "isAnalysis": false,
+      "tags": []
+    },
+    {
+      "id": "rfe-92722a60215d",
+      "title": "Ukraine, Russia Continue POW Exchange As New Cease-Fire Takes Hold",
+      "description": "Russia and Ukraine are expected to release an additional 350 prisoners of war each in the final stage of what is described as the largest prisoner exchange of the nearly five-year war, as a New Year's cease-fire largely holds along the front line.",
+      "url": "https://www.rferl.org/a/ukraine-russia-prisoner-exchange-new-years-ceasefire-pows/33931190.html",
+      "source": "RFE/RL",
+      "publishedAt": "2026-12-31T08:46:40Z",
+      "image": "https://gdb.rferl.org/c5484426-6f7b-472e-809f-a7a69db99441_cx0_cy6_cw0_w800_h450.jpg",
+      "categories": [
+        "conflict",
+        "analysis"
+      ],
+      "relevanceScore": 13,
+      "isAnalysis": true,
+      "tags": []
+    },
+    {
+      "id": "al -01c23240da13",
+      "title": "I study war for a living. Here’s why I’m hopeful about 2027",
+      "description": "The world is at war. But that’s not the whole story.",
+      "url": "https://www.aljazeera.com/opinions/2026/12/31/i-study-war-for-a-living-heres-why-im-hopeful-about-2027?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "2026-12-31T06:35:08Z",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b35f6f5-1798698741.jpg?resize=1920%2C1440",
+      "categories": [
+        "conflict",
+        "analysis"
+      ],
+      "relevanceScore": 6,
+      "isAnalysis": true,
+      "tags": []
+    },
+    {
+      "id": "bbc-1e6b3f29fffb",
+      "title": "Al Jazeera cameraman killed in drone strike on hotel in Sudan",
+      "description": "Al-Tayeb Hassan died in an attack on a hotel, Al Jazeera says, amid reports of multiple explosions across Gedaref city.",
+      "url": "https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "publishedAt": "2026-12-31T06:32:41Z",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/fa00/live/deace920-04cc-11f2-9537-e3c511590280.jpg",
+      "categories": [
+        "conflict"
+      ],
+      "relevanceScore": 9,
+      "isAnalysis": false,
+      "tags": []
+    },
+    {
+      "id": "fra-2af29ef7fb5c",
+      "title": "Live: Russia accuses Ukraine of more than 420 truce violations as both countries swap POWs",
+      "description": "Russia's Defence Ministry on Thusday accused Ukraine of 420 violations of the temporary ceasefire set in place for the New Year, adding that its own forces were strictly observing the truce. The two countries on Thursday also swapped 350 prisoners of war each in the latest stage of a US-brokered exchange. Follow our li…",
+      "url": "https://www.france24.com/en/europe/20261231-live-new-year-s-ceasefire-between-ukraine-and-russia-begins-as-us-monitors",
+      "source": "France24",
+      "publishedAt": "2026-12-31T06:31:38Z",
+      "image": "https://s.france24.com/media/display/da20d260-0501-11f2-8565-c96e65c7c051/w:1024/p:16x9/AP26364707614963.jpg",
+      "categories": [
+        "conflict"
+      ],
+      "relevanceScore": 10,
+      "isAnalysis": false,
       "tags": []
     },
     {
@@ -37,67 +114,6 @@
       "tags": []
     },
     {
-      "id": "bbc-201de138a446",
-      "title": "Second 48-hour ceasefire between Ukraine and Russia takes effect",
-      "description": "The New Year truce, which is due to remain in place until the evening of 1 January, follows deadly strikes from both sides.",
-      "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "publishedAt": "2026-12-30T21:03:27Z",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d66c/live/0050c140-046f-11f2-bf77-69cfcc2b6d8b.jpg",
-      "categories": [
-        "conflict"
-      ],
-      "relevanceScore": 7,
-      "isAnalysis": false,
-      "tags": []
-    },
-    {
-      "id": "al -0a6749b8cfa5",
-      "title": "Three Colombian soldiers killed in drone attacks blamed on rebel group",
-      "description": "President Abelardo de la Espriella has blamed Cuba for supporting groups allegedly behind a series of attacks.",
-      "url": "https://www.aljazeera.com/news/2026/12/30/three-colombian-soldiers-killed-in-drone-attacks-blamed-on-rebel-group?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "2026-12-30T20:41:40Z",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b3559639347d-1798658403.jpg?resize=1920%2C1440",
-      "categories": [
-        "conflict"
-      ],
-      "relevanceScore": 9,
-      "isAnalysis": false,
-      "tags": []
-    },
-    {
-      "id": "fra-2277425bcfcc",
-      "title": "Ukraine war: The battle goes underground",
-      "description": "As drone attacks become an increasingly serious threat on the battlefield, Russian and Ukrainian forces are moving underground, building artillery positions, training camps and field hospitals deep beneath the earth's surface to protect troops and military operations. Loïc Chalavon and Yuka Royer report.",
-      "url": "https://www.france24.com/en/ukraine-war-the-battle-goes-underground",
-      "source": "France24",
-      "publishedAt": "2026-12-30T17:27:23Z",
-      "image": "https://s.france24.com/media/display/f853f2d0-0475-11f2-80e8-dda51d11c6f2/w:1024/p:16x9/EN-20261230-160250-160425-CS.jpg",
-      "categories": [
-        "conflict"
-      ],
-      "relevanceScore": 10,
-      "isAnalysis": false,
-      "tags": []
-    },
-    {
-      "id": "rfe-5571d782e9b9",
-      "title": "Russian Missiles Hit Kyiv Ahead Of Planned Cease-Fire",
-      "description": "Russia launched attacks on Ukraine, including ballistic missiles targeting Kyiv, just hours before the second phase of an agreed cease-fire. Five people, including a 14-year-old girl, were injured in the ongoing attack on the capital.",
-      "url": "https://www.rferl.org/a/russian-missiles-hit-kyiv-ahead-of-planned-cease-fire/33930826.html",
-      "source": "RFE/RL",
-      "publishedAt": "2026-12-30T14:42:18Z",
-      "image": "https://gdb.rferl.org/18c19ae8-0c73-4b45-2cbb-08df5c4259f0_tv_w800_h450.jpg",
-      "categories": [
-        "conflict",
-        "analysis"
-      ],
-      "relevanceScore": 11,
-      "isAnalysis": true,
-      "tags": []
-    },
-    {
       "id": "the-aaa5fc17177f",
       "title": "Trump and Putin Discuss Ukraine War, Attack on Cuba in Latest Phone Call",
       "description": "Trump said he has a “strong feeling” that Putin wants to end the war despite nearly two years of U.S.-led peace talks yielding few results.",
@@ -109,21 +125,6 @@
         "conflict"
       ],
       "relevanceScore": 11,
-      "isAnalysis": false,
-      "tags": []
-    },
-    {
-      "id": "le -972c0cf523fe",
-      "title": "New Year ceasefire between Russia and Ukraine begins just hours after an exchange of deadly strikes",
-      "description": "Moscow and Kyiv, earlier on Wednesday, traded accusations of deadly strikes in the run-up to the ceasefire, which is set to last until 2101 GMT on January 1.",
-      "url": "https://www.lemonde.fr/en/international/article/2026/12/30/russia-fires-missiles-on-kyiv-hours-before-new-year-truce_6816130_4.html",
-      "source": "Le Monde (EN)",
-      "publishedAt": "2026-12-30T09:39:49Z",
-      "image": "https://img.lemde.fr/2026/12/30/504/0/4032/2016/644/322/60/0/c41396e_ftp-1-7egoysbilkgz-2026-12-30t101311z-467336703-rc27ipas4n15-rtrmadp-3-ukraine-crisis-attack-kyiv.JPG",
-      "categories": [
-        "conflict"
-      ],
-      "relevanceScore": 5,
       "isAnalysis": false,
       "tags": []
     },
@@ -141,21 +142,6 @@
       ],
       "relevanceScore": 14,
       "isAnalysis": true,
-      "tags": []
-    },
-    {
-      "id": "ans-72b290ed6cda",
-      "title": "Raid russi nella notte su Kiev, un morto e quattro feriti",
-      "description": "Stasera entrerà in vigore la tregua di Capodanno",
-      "url": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/30/raid-russi-nella-notte-su-kiev-un-morto-e-quattro-feriti_60f0fe30-2dcc-48e4-8dd9-f26a82b03bf1.html",
-      "source": "ANSA",
-      "publishedAt": "2026-12-30T04:01:18Z",
-      "image": "https://www.ansa.it/webimages/img_1280x720/2026/12/23/5f01010910d84e54685fdccb81dd05fe.jpg",
-      "categories": [
-        "conflict"
-      ],
-      "relevanceScore": 4,
-      "isAnalysis": false,
       "tags": []
     },
     {

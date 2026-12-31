@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-31T10:19:59Z",
+  "updated": "2026-12-31T18:28:48Z",
   "source": "Public RSS — international outlets (strict filter)",
-  "feedsOk": 12,
+  "feedsOk": 13,
   "feedsTotal": 15,
   "items": [
     {
@@ -10,7 +10,7 @@
       "description": "",
       "url": "https://asia.nikkei.com/spotlight/comment/icj-s-genocide-ruling-pushes-myanmar-away-from-return-to-asean",
       "source": "Nikkei Asia",
-      "publishedAt": "2026-12-31T10:19:57Z",
+      "publishedAt": "2026-12-31T18:28:43Z",
       "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fcms-image-bucket-productionv3-ap-northeast-1-a7d2.s3.ap-northeast-1.amazonaws.com%2Fimages%2F7%2F3%2F2%2F6%2F13646237-1-eng-GB%2Fbd9efa34e6fe-photo_SXM2026122000006510.jpg?fit=cover&amp;gravity=faces&amp;dpr=2&amp;quality=medium&amp;source=nar-cms&amp;format=jpg&amp;width=1260&amp;height=630",
       "categories": [
         "conflict",
@@ -19,6 +19,143 @@
       ],
       "relevanceScore": 8,
       "isAnalysis": true,
+      "tags": []
+    },
+    {
+      "id": "al -2be14665fe19",
+      "title": "2026 in review: Wars, elections and the year’s biggest stories",
+      "description": "From the US raid in Venezuela to its strike on Cuba, the war involving Iran, ongoing genocide in Gaza and the Ukraine.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/2026-year-in-review-biggest-world-news-stories?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "2026-12-31T17:06:28Z",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798736726.jpg?resize=1920%2C1080&amp;quality=80",
+      "categories": [
+        "conflict"
+      ],
+      "relevanceScore": 11,
+      "isAnalysis": false,
+      "tags": []
+    },
+    {
+      "id": "rfe-b86a79a47cd4",
+      "title": "Kyiv Up Close After Russian Air Strike On Eve Of New Year's Truce",
+      "description": "RFE/RL Correspondent Serhiy Nuzhnenko views the aftermath of Russia's December 30 strikes on Ukraine's capital, Kyiv, which took place just hours before a 48-hour New Year's cease-fire was set to begin.",
+      "url": "https://www.rferl.org/a/kyiv-ukraine-russia-missile-attack-cease-fire/33931317.html",
+      "source": "RFE/RL",
+      "publishedAt": "2026-12-31T15:26:36Z",
+      "image": "https://gdb.rferl.org/60cdd8c1-123d-4bab-f7da-08df5c40fe43_w800_h450.jpg",
+      "categories": [
+        "conflict",
+        "analysis"
+      ],
+      "relevanceScore": 14,
+      "isAnalysis": true,
+      "tags": []
+    },
+    {
+      "id": "un -1e55cb7ff3b3",
+      "title": "Refugee and migrant deaths at sea rise despite fewer crossings",
+      "description": "At least 4,400 refugees and migrants were reported dead or missing across six major maritime routes this year, equivalent to almost 90 people a week, the UN refugee agency, UNHCR, said&nbsp;in a fresh call for action to save lives at sea.",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169092",
+      "source": "UN News",
+      "publishedAt": "2026-12-31T12:00:00Z",
+      "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/23-10-2015-SOS-mediterranean-17.jpg/image560x340cropped.jpg",
+      "categories": [
+        "conflict"
+      ],
+      "relevanceScore": 6,
+      "isAnalysis": false,
+      "tags": []
+    },
+    {
+      "id": "fra-42101da6edf4",
+      "title": "Russia-Ukraine New Year's truce appears to hold",
+      "description": "A US-brokered, 48-hour New Year ceasefire between Russia and Ukraine began late Wednesday, after Moscow and Kyiv accused each other of deadly strikes that killed more than 20 people. The ceasefire began at 2101 GMT and will last until the same time on January 1, according to the Russian and Ukrainian militaries. Moscow…",
+      "url": "https://www.france24.com/en/video/20261231-russia-ukraine-new-year-s-truce-appears-to-hold",
+      "source": "France24",
+      "publishedAt": "2026-12-31T11:51:23Z",
+      "image": "https://s.france24.com/media/display/2be55ce0-0504-11f2-aaaf-595a5dbdf734/w:1024/p:16x9/EN-20261231-110134-110404-CS.jpg",
+      "categories": [
+        "conflict"
+      ],
+      "relevanceScore": 9,
+      "isAnalysis": false,
+      "tags": []
+    },
+    {
+      "id": "le -99a5901012cd",
+      "title": "Russia-Ukraine New Year truce appears to hold",
+      "description": "The 48-hour pause in the war came into effect on Wednesday night, and is the second of three US-brokered Christmas and New Year ceasefires.",
+      "url": "https://www.lemonde.fr/en/international/article/2026/12/31/ukraine-and-russia-observe-new-year-s-truce-despite-russian-claims-of-violations_6816832_4.html",
+      "source": "Le Monde (EN)",
+      "publishedAt": "2026-12-31T11:44:05Z",
+      "image": "https://img.lemde.fr/2026/12/30/0/0/4116/2058/644/322/60/0/b38579f_ftp-1-vpfdnu36okcu-2026-12-30t125214z-10254614-rc2aipa59zfc-rtrmadp-3-ukraine-crisis-attack-kyiv.JPG",
+      "categories": [
+        "conflict"
+      ],
+      "relevanceScore": 7,
+      "isAnalysis": false,
+      "tags": []
+    },
+    {
+      "id": "the-422bd13d4dbb",
+      "title": "Iran says it is ‘locked and loaded’ after reports Trump is planning large-scale attack",
+      "description": "Foreign minister says Iranian forces are more prepared for war than at any time since conflict began in FebruaryIran has said it is “locked and loaded” and ready to wage war if Donald Trump goes ahead with reported plans for a major attack to force Tehran back to the negotiating table on terms acceptable to Washington.…",
+      "url": "https://www.theguardian.com/world/2026/dec/31/trump-us-mulling-new-iran-strikes-reports",
+      "source": "The Guardian",
+      "publishedAt": "2026-12-31T11:43:09Z",
+      "image": "https://i.guim.co.uk/img/media/0316e0b599637d06672c86abfc6afd28ea9ecb2d/107_0_3518_2815/master/3518.jpg?width=140&quality=85&auto=format&fit=max&s=d8d42164f7b967116e247b7cf74484ed",
+      "categories": [
+        "conflict",
+        "humanitarian"
+      ],
+      "relevanceScore": 7,
+      "isAnalysis": false,
+      "tags": []
+    },
+    {
+      "id": "bbc-1e6b3f29fffb",
+      "title": "Al Jazeera cameraman killed in drone strike on hotel in Sudan",
+      "description": "Al-Tayeb Hassan died in an attack on a hotel, Al Jazeera says, amid reports of multiple explosions across Gedaref city.",
+      "url": "https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "publishedAt": "2026-12-31T10:52:37Z",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/fa00/live/deace920-04cc-11f2-9537-e3c511590280.jpg",
+      "categories": [
+        "conflict"
+      ],
+      "relevanceScore": 9,
+      "isAnalysis": false,
+      "tags": []
+    },
+    {
+      "id": "ans-85e8fd77a501",
+      "title": "Araghchi, 'l'Iran è più pronto che mai alla guerra'",
+      "description": "Il ministro degli Esteri ha messo in guardia gli Usa: 'Non ci arrenderemo'",
+      "url": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/31/araghchi-liran-e-piu-pronto-che-mai-alla-guerra_78db977e-a828-4baf-9e96-c48964aae0ad.html",
+      "source": "ANSA",
+      "publishedAt": "2026-12-31T10:47:51Z",
+      "image": "https://www.ansa.it/webimages/img_1280x720/2026/12/31/13842f102bcfabf17f6dd3ed15ab3b65.jpg",
+      "categories": [
+        "conflict"
+      ],
+      "relevanceScore": 3,
+      "isAnalysis": false,
+      "tags": []
+    },
+    {
+      "id": "the-309a7cd11590",
+      "title": "Russia and Ukraine Accuse Each Other of Violating New Year’s Ceasefire as Prisoner Swap Concludes",
+      "description": "Ukrainian officials in the northeastern city of Kharkiv said a child was killed in a Russian drone strike on a vehicle.",
+      "url": "https://www.themoscowtimes.com/2026/12/31/russia-and-ukraine-accuse-each-other-of-violating-new-years-ceasefire-as-a812647",
+      "source": "The Moscow Times",
+      "publishedAt": "2026-12-31T10:22:14Z",
+      "image": "https://static.themoscowtimes.com/image/og/a7/photo-2026-12-29-15-21-52.jpg",
+      "categories": [
+        "conflict"
+      ],
+      "relevanceScore": 11,
+      "isAnalysis": false,
       "tags": []
     },
     {
@@ -33,98 +170,6 @@
         "conflict"
       ],
       "relevanceScore": 7,
-      "isAnalysis": false,
-      "tags": []
-    },
-    {
-      "id": "rfe-92722a60215d",
-      "title": "Ukraine, Russia Continue POW Exchange As New Cease-Fire Takes Hold",
-      "description": "Russia and Ukraine are expected to release an additional 350 prisoners of war each in the final stage of what is described as the largest prisoner exchange of the nearly five-year war, as a New Year's cease-fire largely holds along the front line.",
-      "url": "https://www.rferl.org/a/ukraine-russia-prisoner-exchange-new-years-ceasefire-pows/33931190.html",
-      "source": "RFE/RL",
-      "publishedAt": "2026-12-31T08:46:40Z",
-      "image": "https://gdb.rferl.org/c5484426-6f7b-472e-809f-a7a69db99441_cx0_cy6_cw0_w800_h450.jpg",
-      "categories": [
-        "conflict",
-        "analysis"
-      ],
-      "relevanceScore": 13,
-      "isAnalysis": true,
-      "tags": []
-    },
-    {
-      "id": "al -01c23240da13",
-      "title": "I study war for a living. Here’s why I’m hopeful about 2027",
-      "description": "The world is at war. But that’s not the whole story.",
-      "url": "https://www.aljazeera.com/opinions/2026/12/31/i-study-war-for-a-living-heres-why-im-hopeful-about-2027?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "2026-12-31T06:35:08Z",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b35f6f5-1798698741.jpg?resize=1920%2C1440",
-      "categories": [
-        "conflict",
-        "analysis"
-      ],
-      "relevanceScore": 6,
-      "isAnalysis": true,
-      "tags": []
-    },
-    {
-      "id": "bbc-1e6b3f29fffb",
-      "title": "Al Jazeera cameraman killed in drone strike on hotel in Sudan",
-      "description": "Al-Tayeb Hassan died in an attack on a hotel, Al Jazeera says, amid reports of multiple explosions across Gedaref city.",
-      "url": "https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "publishedAt": "2026-12-31T06:32:41Z",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/fa00/live/deace920-04cc-11f2-9537-e3c511590280.jpg",
-      "categories": [
-        "conflict"
-      ],
-      "relevanceScore": 9,
-      "isAnalysis": false,
-      "tags": []
-    },
-    {
-      "id": "fra-2af29ef7fb5c",
-      "title": "Live: Russia accuses Ukraine of more than 420 truce violations as both countries swap POWs",
-      "description": "Russia's Defence Ministry on Thusday accused Ukraine of 420 violations of the temporary ceasefire set in place for the New Year, adding that its own forces were strictly observing the truce. The two countries on Thursday also swapped 350 prisoners of war each in the latest stage of a US-brokered exchange. Follow our li…",
-      "url": "https://www.france24.com/en/europe/20261231-live-new-year-s-ceasefire-between-ukraine-and-russia-begins-as-us-monitors",
-      "source": "France24",
-      "publishedAt": "2026-12-31T06:31:38Z",
-      "image": "https://s.france24.com/media/display/da20d260-0501-11f2-8565-c96e65c7c051/w:1024/p:16x9/AP26364707614963.jpg",
-      "categories": [
-        "conflict"
-      ],
-      "relevanceScore": 10,
-      "isAnalysis": false,
-      "tags": []
-    },
-    {
-      "id": "the-56fee2a72263",
-      "title": "Ukraine hit by huge missile and drone attack shortly before start of ceasefire",
-      "description": "Russian attacks came as Trump said call with Putin had left him with ‘strong feeling’ that Moscow wanted to end warRussia has launched a huge missile and drone attack on Ukraine, shortly before the second of three short ceasefires marking the Christmas and new year holidays began on Wednesday.The latest deadly Russian …",
-      "url": "https://www.theguardian.com/world/2026/dec/30/ukraine-hit-by-huge-missile-and-drone-attack-on-eve-of-new-year-ceasefire",
-      "source": "The Guardian",
-      "publishedAt": "2026-12-30T23:18:16Z",
-      "image": "https://i.guim.co.uk/img/media/e0c2ac16fb74bb688fdfc640849f1c00bb1b7d64/610_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=55a3d371194d409075489c8d9c407260",
-      "categories": [
-        "conflict"
-      ],
-      "relevanceScore": 8,
-      "isAnalysis": false,
-      "tags": []
-    },
-    {
-      "id": "the-aaa5fc17177f",
-      "title": "Trump and Putin Discuss Ukraine War, Attack on Cuba in Latest Phone Call",
-      "description": "Trump said he has a “strong feeling” that Putin wants to end the war despite nearly two years of U.S.-led peace talks yielding few results.",
-      "url": "https://www.themoscowtimes.com/2026/12/30/trump-and-putin-discuss-ukraine-war-attack-on-cuba-in-latest-phone-call-a812644",
-      "source": "The Moscow Times",
-      "publishedAt": "2026-12-30T14:37:38Z",
-      "image": "https://static.themoscowtimes.com/image/og/b4/03292877283nfnf.jpg",
-      "categories": [
-        "conflict"
-      ],
-      "relevanceScore": 11,
       "isAnalysis": false,
       "tags": []
     },
@@ -158,36 +203,6 @@
       ],
       "relevanceScore": 7,
       "isAnalysis": true,
-      "tags": []
-    },
-    {
-      "id": "un -2af467eb67dd",
-      "title": "Security Council LIVE: US attack on Cuba",
-      "description": "The “force of law must prevail over the law of force.” That’s what the UN Secretary-General António Guterres told the Security Council on Tuesday as it held an emergency debate on the missile attack by the United States on Cuba.",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1169085",
-      "source": "UN News",
-      "publishedAt": "2026-12-29T12:00:00Z",
-      "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/10/29-10-2026-Adobe-Stock-Cuba-Havana-02.jpg/image560x340cropped.jpg",
-      "categories": [
-        "conflict"
-      ],
-      "relevanceScore": 6,
-      "isAnalysis": false,
-      "tags": []
-    },
-    {
-      "id": "cs -6969b9ce95c9",
-      "title": "With attack on Cuba, US crosses a line it held for decades",
-      "description": "The Trump administration has been threatening the Communist regime in Cuba all year. Now, it has taken direct military action.",
-      "url": "https://www.csmonitor.com/World/Americas/2026/1228/cuba-havana-trump-strike-drone-facility-communist-regime?icid=rss",
-      "source": "CS Monitor",
-      "publishedAt": "2026-12-28T17:02:42Z",
-      "image": "https://images.csmonitor.com/csm/2026/12/1228_OCUBA_celebration_LEDE.jpg?alias=standard_900x600",
-      "categories": [
-        "conflict"
-      ],
-      "relevanceScore": 3,
-      "isAnalysis": false,
       "tags": []
     }
   ]

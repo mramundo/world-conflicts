@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T00:04:21Z",
+  "updated": "2027-01-01T07:55:46Z",
   "source": "Public RSS — international outlets (strict filter)",
   "feedsOk": 13,
   "feedsTotal": 15,
@@ -10,7 +10,7 @@
       "description": "",
       "url": "https://asia.nikkei.com/spotlight/comment/icj-s-genocide-ruling-pushes-myanmar-away-from-return-to-asean",
       "source": "Nikkei Asia",
-      "publishedAt": "2027-01-01T00:04:18Z",
+      "publishedAt": "2027-01-01T07:55:42Z",
       "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fcms-image-bucket-productionv3-ap-northeast-1-a7d2.s3.ap-northeast-1.amazonaws.com%2Fimages%2F7%2F3%2F2%2F6%2F13646237-1-eng-GB%2Fbd9efa34e6fe-photo_SXM2026122000006510.jpg?fit=cover&amp;gravity=faces&amp;dpr=2&amp;quality=medium&amp;source=nar-cms&amp;format=jpg&amp;width=1260&amp;height=630",
       "categories": [
         "conflict",
@@ -22,13 +22,43 @@
       "tags": []
     },
     {
+      "id": "ans-fe7629c42bdb",
+      "title": "Kiev, 6 morti e 15 feriti in violazioni della tregua da parte dei russi",
+      "description": "Lo riferiscono le Forze armate che parlano di attacchi con droni e bombardamenti",
+      "url": "https://www.ansa.it/sito/notizie/mondo/europa/2027/01/01/kiev-6-morti-e-15-feriti-in-violazioni-della-tregua-da-parte-dei-russi_2ac626a8-677d-4ae0-937b-9a4b02d71a33.html",
+      "source": "ANSA",
+      "publishedAt": "2027-01-01T07:13:25Z",
+      "image": "https://www.ansa.it/webimages/img_1280x720/2026/12/30/8d64d43da0ad47f0fabca89c3aeca585.jpg",
+      "categories": [
+        "conflict"
+      ],
+      "relevanceScore": 4,
+      "isAnalysis": false,
+      "tags": []
+    },
+    {
+      "id": "al -4670c852774a",
+      "title": "Kenya aid cuts deepen refugee hunger",
+      "description": "More than 625,000 refugees risk losing food assistance as funding runs short.",
+      "url": "https://www.aljazeera.com/news/2027/1/1/kenya-aid-cuts-deepen-refugee-hunger?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "2027-01-01T00:32:37Z",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/WF11045830-0D6A6504-1798357156.jpg?resize=1920%2C1440",
+      "categories": [
+        "conflict"
+      ],
+      "relevanceScore": 6,
+      "isAnalysis": false,
+      "tags": []
+    },
+    {
       "id": "rfe-0bd4e0439187",
       "title": "Ukraine, Russia Allege Truce Violations As New Year Arrives In Region",
       "description": "As the calendar flipped into 2027 in the region and another prisoner of war exchange was completed, Ukraine and Russia both accused the other of multiple violations of the New Year's cease-fire, with Kyiv saying at least three people were killed in attacks since 48-hour truce began.",
       "url": "https://www.rferl.org/a/ukraine-russia-holiday-ceasefire-violations-prisoner-exchange/33931418.html",
       "source": "RFE/RL",
       "publishedAt": "2026-12-31T23:24:39Z",
-      "image": "https://gdb.rferl.org/7d4c2ac2-b122-4802-99ed-bb9d5992401f_cx0_cy10_cw0_w800_h450.jpg",
+      "image": "https://gdb.rferl.org/537ae65f-a656-49a4-912b-4286be00a613_cx0_cy12_cw0_w800_h450.jpg",
       "categories": [
         "conflict",
         "analysis"
@@ -68,21 +98,6 @@
       "tags": []
     },
     {
-      "id": "ans-119e086151ae",
-      "title": "Kiev, tre morti e 11 feriti in violazioni della tregua da parte dei russi",
-      "description": "Le forze armate ucraine riportano di diversi attacchi con droni e artiglieria",
-      "url": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/31/kiev-3-morti-e-11-feriti-in-violazioni-della-tregua-da-parte-dei-russi_d4e0aba8-b397-4c3b-8458-adf5208d585a.html",
-      "source": "ANSA",
-      "publishedAt": "2026-12-31T20:30:35Z",
-      "image": "https://www.ansa.it/webimages/img_1280x720/2026/12/29/7f0c9d0ec47211424f962098af323d78.jpg",
-      "categories": [
-        "conflict"
-      ],
-      "relevanceScore": 4,
-      "isAnalysis": false,
-      "tags": []
-    },
-    {
       "id": "bbc-201de138a446",
       "title": "Russia and Ukraine exchange more prisoners as new year ceasefire holds despite claims of violations",
       "description": "The 48-hour truce appears to be largely holding despite claims of violations from both sides, as Ukraine says three people were killed in the first day.",
@@ -94,21 +109,6 @@
         "conflict"
       ],
       "relevanceScore": 10,
-      "isAnalysis": false,
-      "tags": []
-    },
-    {
-      "id": "al -2be14665fe19",
-      "title": "2026 in review: Wars, elections and the year’s biggest stories",
-      "description": "From the US raid in Venezuela to its strike on Cuba, the war involving Iran, ongoing genocide in Gaza and the Ukraine.",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/2026-year-in-review-biggest-world-news-stories?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "2026-12-31T17:06:28Z",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798736726.jpg?resize=1920%2C1080&amp;quality=80",
-      "categories": [
-        "conflict"
-      ],
-      "relevanceScore": 11,
       "isAnalysis": false,
       "tags": []
     },

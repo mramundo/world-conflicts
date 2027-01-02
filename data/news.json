@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T22:35:16Z",
+  "updated": "2027-01-02T03:09:07Z",
   "source": "Public RSS — international outlets (strict filter)",
   "feedsOk": 13,
   "feedsTotal": 15,
@@ -10,7 +10,7 @@
       "description": "",
       "url": "https://asia.nikkei.com/spotlight/comment/icj-s-genocide-ruling-pushes-myanmar-away-from-return-to-asean",
       "source": "Nikkei Asia",
-      "publishedAt": "2027-01-01T22:35:14Z",
+      "publishedAt": "2027-01-02T03:09:05Z",
       "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fcms-image-bucket-productionv3-ap-northeast-1-a7d2.s3.ap-northeast-1.amazonaws.com%2Fimages%2F7%2F3%2F2%2F6%2F13646237-1-eng-GB%2Fbd9efa34e6fe-photo_SXM2026122000006510.jpg?fit=cover&amp;gravity=faces&amp;dpr=2&amp;quality=medium&amp;source=nar-cms&amp;format=jpg&amp;width=1260&amp;height=630",
       "categories": [
         "conflict",
@@ -19,6 +19,21 @@
       ],
       "relevanceScore": 8,
       "isAnalysis": true,
+      "tags": []
+    },
+    {
+      "id": "le -451865227ea5",
+      "title": "'Father Frost,' Russia's Santa Claus, tours Africa for the first time",
+      "description": "From Congo to Madagascar, the character traveled to Russian Houses across the continent and met with Africa Corps soldiers. The charm offensive targeted not only troops but also the populations of African countries where Moscow is seeking to boost its influence.",
+      "url": "https://www.lemonde.fr/en/le-monde-africa/article/2027/01/02/father-frost-russia-s-santa-claus-tours-africa-for-the-first-time_6816902_124.html",
+      "source": "Le Monde (EN)",
+      "publishedAt": "2027-01-02T02:30:06Z",
+      "image": "https://img.lemde.fr/2026/12/22/645/0/7743/3871/644/322/60/0/64f33b5_ftp-1-74hezql0vh5s-207a560b5d304f05b47b241920d89ed5-1-051c8db51c1743f485a4658bb7fa11ed.jpg",
+      "categories": [
+        "conflict"
+      ],
+      "relevanceScore": 9,
+      "isAnalysis": false,
       "tags": []
     },
     {
@@ -139,21 +154,6 @@
         "conflict"
       ],
       "relevanceScore": 6,
-      "isAnalysis": false,
-      "tags": []
-    },
-    {
-      "id": "le -99a5901012cd",
-      "title": "Russia-Ukraine New Year truce appears to hold",
-      "description": "The 48-hour pause in the war came into effect on Wednesday night, and is the second of three US-brokered Christmas and New Year ceasefires.",
-      "url": "https://www.lemonde.fr/en/international/article/2026/12/31/ukraine-and-russia-observe-new-year-s-truce-despite-russian-claims-of-violations_6816832_4.html",
-      "source": "Le Monde (EN)",
-      "publishedAt": "2026-12-31T11:44:05Z",
-      "image": "https://img.lemde.fr/2026/12/30/0/0/4116/2058/644/322/60/0/b38579f_ftp-1-vpfdnu36okcu-2026-12-30t125214z-10254614-rc2aipa59zfc-rtrmadp-3-ukraine-crisis-attack-kyiv.JPG",
-      "categories": [
-        "conflict"
-      ],
-      "relevanceScore": 7,
       "isAnalysis": false,
       "tags": []
     },
